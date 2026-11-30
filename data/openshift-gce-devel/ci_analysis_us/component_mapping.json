@@ -121842,22 +121842,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:83a1e21e48238ac171b745d9cf4f2e2d",
-    "Name": "TestBrokerConformance/Prerequisite/#00/Setup/install_broker_\"broker-xzgrdyyu\"",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:831e2b58edb1966f784d0be753d4a8d3",
     "Name": "TestBrokerConformance/Prerequisite/#00/Setup/install_broker_\"broker-ycweegbw\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -133170,22 +133154,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:c391427c5aad8f447a25923f1eb56d7c",
-    "Name": "TestBrokerSupportsAuthZ/Prerequisite/#00/Setup/install_broker_\"broker-gifvgcan\"",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:db38cd54517a47836f352ac7b4a6db2a",
     "Name": "TestBrokerSupportsAuthZ/Prerequisite/#00/Setup/install_broker_\"broker-giqtzldh\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -139957,22 +139925,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:2d1f9594b547229543c5dfb871a2e1c1",
     "Name": "TestBrokerSupportsOIDC/Prerequisite/#00/Setup/install_broker_\"broker-pyafmpod\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:9c7fef9f8f7b34795122652e1df1a938",
-    "Name": "TestBrokerSupportsOIDC/Prerequisite/#00/Setup/install_broker_\"broker-pzhyukfq\"",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -149554,22 +149506,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:f4553a84c57bb617efc6456bf9d8e500",
-    "Name": "TestChannelBasedBrokerToKsvc/Prerequisite/#00/Setup/install_broker_\"broker-pnjyfrcl\"",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/eventinge2erekt:697cc4cacd6c8d3a8ad35675a7b94759",
     "Name": "TestChannelBasedBrokerToKsvc/Prerequisite/#00/Setup/install_broker_\"broker-pomwgrwk\"",
     "Suite": "lp-ocp-compat--Serverless--test/eventinge2erekt",
@@ -158389,22 +158325,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new_channel:7caf9cbd7b51432eb89378d0eb7559a5",
     "Name": "TestChannelWithBackingKafkaChannelSupportsAuthZ/Prerequisite/Channel_goes_ready./Setup/install_a_Channel_named_\"channel-dbpiuphh\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new_channel",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:79cf77fe73502a1f14f3ad1ab0c971ef",
-    "Name": "TestChannelWithBackingKafkaChannelSupportsAuthZ/Prerequisite/Channel_goes_ready./Setup/install_a_Channel_named_\"channel-dcajoleb\"",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -193250,22 +193170,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:6305fe5806437707b85425c0570260cf",
-    "Name": "TestKafkaChannelOIDC/Prerequisite/ChannelImpl_goes_ready./Setup/install_a_KafkaChannel_named_\"kafka-channel-ojhplzzo\"",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new_channel:9a1588df799bfc48cc01e6597f91d25b",
     "Name": "TestKafkaChannelOIDC/Prerequisite/ChannelImpl_goes_ready./Setup/install_a_KafkaChannel_named_\"kafka-channel-ojimigmf\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new_channel",
@@ -198994,22 +198898,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:ef6cf29549558bf7f8b209277a01aea5",
-    "Name": "TestKafkaChannelSupportsAuthZ/Prerequisite/ChannelImpl_goes_ready./Setup/install_a_KafkaChannel_named_\"kafkachannel-pnsowiqa\"",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new_channel:6523d482fad2a516e9f5350366ce8037",
     "Name": "TestKafkaChannelSupportsAuthZ/Prerequisite/ChannelImpl_goes_ready./Setup/install_a_KafkaChannel_named_\"kafkachannel-poywputb\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new_channel",
@@ -203684,22 +203572,6 @@
     "Kind": "TestOwnership",
     "ID": "Serverless-lp-interop:2ff077203c0b3aa5c87031a5314e8f15",
     "Name": "TestKafkaSinkSupportsAuthZ/Prerequisite#01/#00/Setup/install_KafkaSink_\"kafkasink-lmjjzokg\"",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:bdab366bd8ca2e43fbc8249171be76e8",
-    "Name": "TestKafkaSinkSupportsAuthZ/Prerequisite#01/#00/Setup/install_KafkaSink_\"kafkasink-lvcmwqxo\"",
     "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
@@ -209058,22 +208930,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:ea76f61d78a6053d60c69851944784b7",
-    "Name": "TestKafkaSinkSupportsAuthZ/Prerequisite/#00/Setup/install_Topic_\"topic-xrgtrkau\"",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Serverless-lp-interop:9c45e88864ea14ad19c2fca9ff526a6a",
     "Name": "TestKafkaSinkSupportsAuthZ/Prerequisite/#00/Setup/install_Topic_\"topic-xrtecjmj\"",
     "Suite": "Serverless-lp-interop",
@@ -211717,22 +211573,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:590198d7b5767d64ecfacbdb0c2f8d79",
     "Name": "TestKafkaSinkSupportsOIDC/Prerequisite#01/#00/Setup/install_KafkaSink_\"kafkasink-dagbbapw\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:9e6e743c830e3002722af26e8eaee6c2",
-    "Name": "TestKafkaSinkSupportsOIDC/Prerequisite#01/#00/Setup/install_KafkaSink_\"kafkasink-dbzyindl\"",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -216613,22 +216453,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:227e92056182c420ff30e9fbc1ccbcda",
     "Name": "TestKafkaSinkSupportsOIDC/Prerequisite/#00/Setup/install_Topic_\"topic-jutuvjyy\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:46d3e2c853321b8fc0085ee6e4abab69",
-    "Name": "TestKafkaSinkSupportsOIDC/Prerequisite/#00/Setup/install_Topic_\"topic-juuqptxk\"",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -244354,22 +244178,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:9c5b03ba985948527c3941ef8cce86e7",
-    "Name": "TestNamespacedBrokerNamespaceDeletion/delete_namespace/Assert/wait_for_namespace_test-namespaced-broker-vaqihrfc_to_be_deleted",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Serverless-lp-interop:4a31226d109a7623bc47b7a1306e1fd8",
     "Name": "TestNamespacedBrokerNamespaceDeletion/delete_namespace/Assert/wait_for_namespace_test-namespaced-broker-vbuhtpla_to_be_deleted",
     "Suite": "Serverless-lp-interop",
@@ -248213,22 +248021,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:c6b857bc9f3ac439a25799645eaccb07",
     "Name": "TestNamespacedBrokerNamespaceDeletion/delete_namespace/Setup/delete_namespace_test-namespaced-broker-vamylboc",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:2143652dcb7902dfc55883950f3cd1cf",
-    "Name": "TestNamespacedBrokerNamespaceDeletion/delete_namespace/Setup/delete_namespace_test-namespaced-broker-vaqihrfc",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -252181,22 +251973,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:5e4250c17788ffcd55438955f0cc18b3",
     "Name": "TestNamespacedBrokerNamespaceDeletion/setup_namespace/Setup/install_namespace_test-namespaced-broker-vamylboc",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:d40d7c28edd220bf54eaa2247ef624d4",
-    "Name": "TestNamespacedBrokerNamespaceDeletion/setup_namespace/Setup/install_namespace_test-namespaced-broker-vaqihrfc",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -257922,22 +257698,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:8552e2660f1445ba8a5f52b65bea096c",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-hyxvdtjn",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:a2d706576e987dcfa3236b7f13e82c26",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-hyyydrgs",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -262482,22 +262242,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:00998215fdbdfb70c1491c284c413d7d",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-pktwddja",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:91da8838aae9862c1e67e5c8a3dca995",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-pnvwyyjc",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -263906,22 +263650,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:9a60cf86b889981bfafcf8d160de6d4e",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-rvclmlmr",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:159b7662d248be29412db3c2a802fb19",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-rwiyruyy",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -265205,22 +264933,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:6910903ae4ed6649a062a42b0f194fb9",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-ugscqttw",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:010b2dc2f5896137b41bdda98f1c646d",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-uhakthqe",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -280354,22 +280066,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:f0596d99ade34fe82b002b0cc3a6bb24",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-nfscojid",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:f5fa0186b2c8bb9c69bcbc45ad7ebb22",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-ngmtawpd",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -280501,22 +280197,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:81e0c1a5459dd7b8fccb83cf65bd2256",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-nmmgoigq",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:11982291e5539058fe0b0b3d70a64923",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-nncjolrn",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -282229,22 +281909,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:670aa9c8d0270b16d71303a7eb359a31",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-pmzfajgy",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:3518af119c394ca7bb58fd3d155666a0",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-pnjinmfx",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -284660,22 +284324,6 @@
     "Kind": "TestOwnership",
     "ID": "Serverless-lp-interop:46bf15d0acce08d33bb47b5f100e7ca7",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-smcgdzau",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:28485674d16600ea061ba685e4b74de5",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-smngkniu",
     "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
@@ -290162,22 +289810,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:27641cc0d56d92d26a2ca416d389d3af",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-zcfyhann",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:8e13478abd86a580bf14af32eb4076f8",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-zcrokdqv",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -290725,22 +290357,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:704215da917029baaad251c57e3dc8a9",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-zskfousw",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:974291c51755743df4c74d9f00d8bb25",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-zsrmeygf",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -295074,22 +294690,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:f73f92c35b40ddf53ac3039a9d292478",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/CloudEvents_SQL_filter/Requirement/Install_event_sender_sender-mxbjpzej",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:21afd82cb2cc8c629af02bf94e779467",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/CloudEvents_SQL_filter/Requirement/Install_event_sender_sender-mxbkdjbb",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -297090,22 +296690,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:35e42d9fdc3a42e8848964515fede1f4",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/CloudEvents_SQL_filter/Requirement/Install_event_sender_sender-uqzmxhqq",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Serverless-lp-interop:b2f7445b3f553e3fb5b6f566a6d4e828",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/CloudEvents_SQL_filter/Requirement/Install_event_sender_sender-uthodhma",
     "Suite": "Serverless-lp-interop",
@@ -298948,22 +298532,6 @@
     "Kind": "TestOwnership",
     "ID": "Serverless-lp-interop:ea2dd94522bbef6dcf6182b767ca4a91",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Exact_filter/Requirement",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:f2e3c5f3d7e063f6c03dcd867d293d19",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Exact_filter/Requirement/Install_event_sender_sender-aadeears",
     "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
@@ -301620,22 +301188,6 @@
     "Kind": "TestOwnership",
     "ID": "Serverless-lp-interop:8fff2a07e2aac2d5470c1fb4bf1b3eab",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Exact_filter/Requirement/Install_event_sender_sender-jxshpukb",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:a15bfafdaf23a79f34069443fdd37ab6",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Exact_filter/Requirement/Install_event_sender_sender-jyfkogxm",
     "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
@@ -309394,22 +308946,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:2a5559462c85bb489856a3786b296490",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/FilterAttributeWithEmptyFiltersFeature/Requirement/Install_event_sender_sender-jqkqjehy",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:cccba85441a96a0e6dcf05c1dedcdee2",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/FilterAttributeWithEmptyFiltersFeature/Requirement/Install_event_sender_sender-jrmutcwz",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -313058,22 +312594,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:41bb69f57b2741aaccca644253b3fac7",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/FilterAttributeWithEmptyFiltersFeature/Requirement/Install_event_sender_sender-wofbtunj",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:c3b0a8eb8f74be590f1d003ac0cf0c84",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/FilterAttributeWithEmptyFiltersFeature/Requirement/Install_event_sender_sender-wotdpssk",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -316626,22 +316146,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:9b508dc260f862a18cc9de3856f1e84a",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/FiltersOverrideAttributeFilterFeature/Requirement/Install_event_sender_sender-ixpnpknm",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:e39a26597c4b3b8a3e9630e0ce1f1b4f",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/FiltersOverrideAttributeFilterFeature/Requirement/Install_event_sender_sender-izibiqub",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -318389,22 +317893,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:1d18fd5f799e6ec66d74635f46c31758",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/FiltersOverrideAttributeFilterFeature/Requirement/Install_event_sender_sender-oshmvnua",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:88acaacbfb3d081ca4405d2b4ff07dca",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/FiltersOverrideAttributeFilterFeature/Requirement/Install_event_sender_sender-osncxvdz",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -326562,22 +326050,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:c8f1ec3320336293fb9a55e322f5b7bb",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MissingAttributesFeature/Requirement/Install_event_sender_sender-qsaaojvi",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:d5fd6332fb2f765fbc92e41a28ec71e2",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MissingAttributesFeature/Requirement/Install_event_sender_sender-quomtdsy",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -328658,22 +328130,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:88940bf6ba7084acb78e583dc6f360df",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MissingAttributesFeature/Requirement/Install_event_sender_sender-xraonesq",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:5715dcd54ae27b991a0896246f3a54bf",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MissingAttributesFeature/Requirement/Install_event_sender_sender-xtadwozc",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -330581,22 +330037,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:6dd2ce2243ec7e8ec2c951a0bbf76277",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-bptnysmv",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:0f7a5c1f82be6a0d82effc4ad8904b6a",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-bpwmqnmt",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -340914,22 +340354,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:ee24cc8995297ff9c90f996215cedab3",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-tpubbhoa",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:763ed8369b01126702689c09efd5f7be",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-tqbyjjcp",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -340997,22 +340421,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:4294ad52e13003d29feeefc6d4cca5b6",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-tswkbkln",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:8c8b589dcada7ba6f5d0a5ad896af275",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-ttcomdcm",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -343378,22 +342786,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:255f9b5fb085b526076e0c95277a7089",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-xyaxrtws",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:7c5ef8d8d587768fe42253e2681dd2c4",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-xyvmaahi",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -345058,22 +344450,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:3a409783eb780129b7dd6f6b4944199e",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-abqrtzkm",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Serverless-lp-interop:1da167815c38dc9507f0b52874f13081",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-abxgdupf",
     "Suite": "Serverless-lp-interop",
@@ -345124,22 +344500,6 @@
     "Kind": "TestOwnership",
     "ID": "Serverless-lp-interop:dfb7f39e6583429a10d29e540912611d",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-adyytyun",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:1e1451f3d4d606a34bd68dd1b2c76576",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-aemlzlay",
     "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
@@ -347397,22 +346757,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:16e4b62519f42d50df011b0f6d2ffce5",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-cgojcvty",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:ab2ebbbf6b603994ef1650373e7d5995",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-cgvpsezd",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -355394,22 +354738,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:ed4a6b5ea597d10006683baafafd37b0",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-iyyiffvw",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Serverless-lp-interop:82f04f69d746f3edbf182c195638b43c",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-izgrrixv",
     "Suite": "Serverless-lp-interop",
@@ -356757,22 +356085,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:ae9e768e194b527397048dee48850699",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-kbjbvrvx",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:a39adeeb9cdfd1f3c0dd28278e2964e5",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-kbolfokv",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -359365,22 +358677,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:6563ea0cdff90a1b1cd54bb0f2fb11f0",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-mfwyfsip",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:0a672d087f6f22131688cec4a7110f3c",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-mgdrzbpi",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -363396,22 +362692,6 @@
     "Kind": "TestOwnership",
     "ID": "Serverless-lp-interop:f86120fbe5e66f53aa05e8c72ee11657",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-pscobvec",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:1e04c40fd2b13498df3d0641caccc736",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-psekpoej",
     "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
@@ -374450,22 +373730,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:4198bb6e316ec6782b2ad2ec26e05159",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-zyjbexta",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:e5bd8f1fbe7152e27ae52585ccba695a",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-zynskmly",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -374949,22 +374213,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:60ad81e6e838fd6937118c5489d19e10",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Prefix_filter/Requirement/Install_event_sender_sender-afvlpfth",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:ed8aa24ad292cb39c48b5678b31405bd",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Prefix_filter/Requirement/Install_event_sender_sender-ahctdbrh",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -380994,22 +380242,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:4a48f2d0769125cab0d796d3c155d76e",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Prefix_filter/Requirement/Install_event_sender_sender-uwcallpb",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:e6d2c92524e99e461db3370d7e89da31",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Prefix_filter/Requirement/Install_event_sender_sender-uxkgawhg",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -382642,22 +381874,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:cebd1df9c08e651bdb10403c237f9560",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Suffix_filter/Requirement/Install_event_sender_sender-aqcfjzgl",
-    "Suite": "Serverless-lp-interop",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:ebfae076d2233b1c3f85cb2580c1e3d4",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Suffix_filter/Requirement/Install_event_sender_sender-avabedry",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
@@ -384085,22 +383301,6 @@
     "ID": "lp-ocp-compat--Serverless--test/e2e_new:99296a837da160b2150a8742c5ed31f8",
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Suffix_filter/Requirement/Install_event_sender_sender-exzuhufl",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Serverless",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Serverless",
-    "JIRAComponentID": "14812"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Serverless-lp-interop:ffcdcefadf512063c2d1ae1c20141e8c",
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Suffix_filter/Requirement/Install_event_sender_sender-eyszjgqn",
-    "Suite": "Serverless-lp-interop",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -392610,22 +391810,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:b21e0b09e022cec503d8453358820217",
-    "Name": "TestNodePool/HostedCluster1/EnsureHostedCluster/EnsureNodeTuningOperatorMetricsEndpoint",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "hypershift-e2e:7d3f4be39be5c1f3910a24b0ef4d9f04",
     "Name": "TestNodePool/HostedCluster1/EnsureHostedCluster/EnsurePayloadArchSetCorrectly",
     "Suite": "hypershift-e2e",
@@ -392644,38 +391828,6 @@
     "Kind": "TestOwnership",
     "ID": "hypershift-e2e:4ad563547e32916d4a34d7edbfaa8e2b",
     "Name": "TestNodePool/HostedCluster1/EnsureHostedCluster/EnsurePodsWithEmptyDirPVsHaveSafeToEvictAnnotations",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:4b9cfb06a350ad79d57e8da4b8f007e4",
-    "Name": "TestNodePool/HostedCluster1/EnsureHostedCluster/EnsureReadOnlyRootFilesystem",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:4ccafc9ee9d4199317cc43cfa37e601c",
-    "Name": "TestNodePool/HostedCluster1/EnsureHostedCluster/EnsureReadOnlyRootFilesystemTmpDirMount",
     "Suite": "hypershift-e2e",
     "Product": "OpenShift",
     "Priority": 0,
@@ -438995,6 +438147,86 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:8d2e38394cb2f4b27c7cc3d1c4553374",
+    "Name": "[Feature:NetworkPolicy][ovn-kubernetes-ote][sig-network] ACL Logging for NetworkPolicy the logs have the expected log level [Suite:ovn-kubernetes/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkPolicy"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:15fbe5dad9cd3347e41890b4421a7566",
+    "Name": "[Feature:NetworkPolicy][ovn-kubernetes-ote][sig-network] ACL Logging for NetworkPolicy when the namespace's ACL allow and deny logging annotations are set to invalid values ACL logging is disabled [Suite:ovn-kubernetes/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkPolicy"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:c4f7158eab1ff11c3f69246347d5af54",
+    "Name": "[Feature:NetworkPolicy][ovn-kubernetes-ote][sig-network] ACL Logging for NetworkPolicy when the namespace's ACL logging annotation is removed ACL logging is disabled [Suite:ovn-kubernetes/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkPolicy"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:5105d805a5c860a6a1dff44456369469",
+    "Name": "[Feature:NetworkPolicy][ovn-kubernetes-ote][sig-network] ACL Logging for NetworkPolicy when the namespace's ACL logging annotation is updated the ACL logs are updated accordingly [Suite:ovn-kubernetes/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkPolicy"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:4e3fe905d6ab6440de58c8bda9466f87",
+    "Name": "[Feature:NetworkPolicy][ovn-kubernetes-ote][sig-network] Network Policy: ICMP bypass allows ICMP between pods with default deny policy on the default network [Suite:ovn-kubernetes/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkPolicy"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:da484460c1db1db3379c28c8f148468c",
     "Name": "[Feature:NetworkSegmentation][Feature:PersistentIPs][ovn-kubernetes-ote][sig-network] Network Segmentation: Default network multus annotation when added with static IP and MAC to a pod belonging to primary UDN should create the pod with the specified static IP and MAC address with persistent IPAM [Suite:ovn-kubernetes/conformance/parallel]",
     "Suite": "openshift-tests",
@@ -439005,6 +438237,262 @@
     "Capabilities": [
       "NetworkSegmentation",
       "PersistentIPs"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:fd26cebcc9e4c7b50a8c20eff284388b",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled ages out the CDN-triggered binding on every gateway router once traffic stops [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:bbb5b1f7b08088652025c67c138f9514",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled ages out the CDN-triggered binding on every gateway router once traffic stops [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:2488a3dcc84003808115b0104b7cbc33",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled ages out the UDN-triggered binding on every gateway router once traffic stops [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:46084fb70de21f0b845a99e5c7189709",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled ages out the UDN-triggered binding on every gateway router once traffic stops [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:1a01bdfdcd95135f45be0c7f1fdfbc1b",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled binds node IPs statically on the UDNs instead of mirroring them [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:c5c294eaf67742c82c0e925dbc65289b",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled binds node IPs statically on the UDNs instead of mirroring them [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:fa01af8285a6a4112523ea5d50db86bf",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled does not leak the bindings into the other nodes' zones [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:75b269d7549bd86d2887997287a2456d",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled does not leak the bindings into the other nodes' zones [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:df3682a8663fd75483290ba2f885bda4",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled has no MAC bindings for the external containers before any traffic [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:90ba7ca6d30340253ab62fbaab9fc5b6",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled has no MAC bindings for the external containers before any traffic [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:a3595d6aec457966c08a7699ee0605a2",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled mirrors a binding triggered by a UDN pod to the CDN and every other UDN [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:b6b02e9c82411ee01e9ed4ca158de037",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled mirrors a binding triggered by a UDN pod to the CDN and every other UDN [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:83ea42c8e0bb9d0357600370624766b1",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled mirrors the binding learned by the CDN gateway router to every UDN [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:f1804000f343519dc0ed79bb66ad4930",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled mirrors the binding learned by the CDN gateway router to every UDN [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:dd55a0973b75f1d30d150a985458135e",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled never adds a static MAC binding to the default network gateway router [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:b8989ca6b8e597d11276bce3adc46236",
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled never adds a static MAC binding to the default network gateway router [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "NetworkSegmentation"
     ],
     "JIRAComponent": "Networking / ovn-kubernetes",
     "JIRAComponentID": "14951"
@@ -671266,6 +670754,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:d6c585852b520b28c386facaa185f18f",
+    "Name": "[OTP][sig-installer][Suite:openshift/openstack][cloud-network-config][OCPFeatureGate:OpenStackMaxAllowedAddressPairs] The Infrastructure API should configure CNCC with custom max_allowed_address_pairs and update on change",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Installer / OpenShift on OpenStack",
+    "Capabilities": [
+      "OCPFeatureGate:OpenStackMaxAllowedAddressPairs"
+    ],
+    "JIRAComponent": "Installer / OpenShift on OpenStack",
+    "JIRAComponentID": "14784"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:287aaed1060123bfe506b0f509280fd6",
     "Name": "[OTP][sig-installer][Suite:openshift/openstack][egressip] An egressIP attached to a floating IP should be kept after EgressIP node failover with OVN-Kubernetes NetworkType",
     "Suite": "openshift-tests",
@@ -810248,6 +809752,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:9c8dce5e3dfd44543843e0012e100f1f",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress component route hostname is RFC compliant [Serial] [Suite:openshift/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:567aa110d2d985e918950b9a2f231205",
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress different router deployment with same route using subdomain [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests",
@@ -810280,6 +809800,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:d7e13ddf7dacdefea291f8e14e79e9f6",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress router rejects invalid certificate content on ingress [Serial] [Suite:openshift/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:ec56694dbccfa8d6f8a97f53b47b17f7",
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress use IngressClass controller for ingress-to-route [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests",
@@ -810298,6 +809834,22 @@
     "Kind": "TestOwnership",
     "ID": "openshift-tests:249b369388e858a31c93b79ff4b35187",
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress-Operator Cluster ingress health checks and routes fail on swapping application router between public and private [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:7169e45442e0f1976090763d38671801",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress-Operator Ingress Controller sets allowPrivilegeEscalation on the haproxy container in the router deployment [Serial] [Suite:openshift/conformance/serial]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,
@@ -810426,6 +809978,22 @@
     "Kind": "TestOwnership",
     "ID": "openshift-tests:aecaace94ad980b7183514955e64b593",
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress-Operator misc tests for ingress operator [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:76c2c3671bc5caa3784db043a4a3b88f",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress-Operator openshift ingress operator is failing to update router-certs [Serial] [Suite:openshift/conformance/serial]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,
@@ -810986,6 +810554,230 @@
     "Kind": "TestOwnership",
     "ID": "openshift-tests:61d9158bac30e0cc7b308ff56c1cf259",
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Router use IngressClass controller for ingress-to-route [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:3de07dbc6b970edda5d909a7cbc6c620",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-CLB AWS NLB allocates and updates Elastic IP allocations [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:5700fbf64c51f4f550f62dd4841a9af2",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-CLB AWS NLB supports selecting subnets [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:55ff94eb8b19354a1196ad8c0c0dc180",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-CLB IngressController sets the expected endpoint publishing strategy for the cluster platform [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:6855319c87406d34ff10bf93792734d9",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-CLB IngressController supports multiple CIDR blocks in one Azure NSG rule [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:5d8939f172a0cdc58c99c4f73916d77a",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-CLB Switching an AWS load balancer between Classic and NLB requires service recreation [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:5c92ecf9b6d9e153692cc5c215069078",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning Default HAProxy maxconn is 50000 [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:5c82cb0d5ea606c239dfa059926f4323",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning IngressController tuningOptions configure HAProxy header buffers [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:a875e8c37417458e4c4fc79e29d02801",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning The threadCount parameter controls HAProxy nbthread [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:c4e55b9b94a042f269df1050d97db1c2",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning TuningOptions configure HAProxy reload interval [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:8a9afd41e7f7c6fa57b8045a2582de15",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning TuningOptions configure HTTP keep-alive timeout [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:f27f694ba0af2abf8009f4fbbc6830ed",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning TuningOptions configure ROUTER_MAX_CONNECTIONS [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:e100bf9fd67cb0db2c87a1b7b3181357",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning TuningOptions configure TCP client and server timeouts [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:efa0281231725afd4a6d25e557ac5674",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning TuningOptions configure TLS inspect delay [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:ad2d94fbbabc1e9b344c1261b3f207a8",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning TuningOptions configure router backend check interval [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,
@@ -1121056,6 +1120848,22 @@
     ],
     "JIRAComponent": "Unknown",
     "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--CNV--ACM+Virt--pytest:abf2ab9a5984863af3c3e41672e7d65b",
+    "Name": "cluster_sanity_checks_failed",
+    "Suite": "lp-interop--CNV--ACM+Virt--pytest",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--CNV",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--CNV",
+    "JIRAComponentID": "14663"
   },
   {
     "APIVersion": "v1",
