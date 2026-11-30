@@ -243,7 +243,9 @@ func TestPriorityResolution(t *testing.T) {
 // components through Suite-scoped IncludeAny matchers. 8 runtime-first rows
 // plus 8 canonical rows. These rows graduated from knownOPPMisroutes when
 // the INTEROP-9630 matchers landed; the us field keeps them under the same
-// US reachability guard as the pin lists.
+// US reachability guard as the pin lists. These rows intentionally carry the
+// default Other capability, not OPP: the OPP capability is reserved for the
+// product-component matchers, so this fixture asserts routing only.
 var oppPlatformInfraTests = []struct {
 	suite     string
 	name      string
