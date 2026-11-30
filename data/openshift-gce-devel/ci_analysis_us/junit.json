@@ -29580,10 +29580,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
-    "Name": "TestBrokerConformance/Prerequisite/#00/Setup/install_broker_\"broker-xzgrdyyu\"",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestBrokerConformance/Prerequisite/#00/Setup/install_broker_\"broker-ycweegbw\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -32412,10 +32408,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
-    "Name": "TestBrokerSupportsAuthZ/Prerequisite/#00/Setup/install_broker_\"broker-gifvgcan\"",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestBrokerSupportsAuthZ/Prerequisite/#00/Setup/install_broker_\"broker-giqtzldh\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -34110,10 +34102,6 @@
   {
     "Name": "TestBrokerSupportsOIDC/Prerequisite/#00/Setup/install_broker_\"broker-pyafmpod\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestBrokerSupportsOIDC/Prerequisite/#00/Setup/install_broker_\"broker-pzhyukfq\"",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestBrokerSupportsOIDC/Prerequisite/#00/Setup/install_broker_\"broker-pzzyfrru\"",
@@ -36508,10 +36496,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/eventinge2erekt"
   },
   {
-    "Name": "TestChannelBasedBrokerToKsvc/Prerequisite/#00/Setup/install_broker_\"broker-pnjyfrcl\"",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestChannelBasedBrokerToKsvc/Prerequisite/#00/Setup/install_broker_\"broker-pomwgrwk\"",
     "Suite": "lp-ocp-compat--Serverless--test/eventinge2erekt"
   },
@@ -38718,10 +38702,6 @@
   {
     "Name": "TestChannelWithBackingKafkaChannelSupportsAuthZ/Prerequisite/Channel_goes_ready./Setup/install_a_Channel_named_\"channel-dbpiuphh\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new_channel"
-  },
-  {
-    "Name": "TestChannelWithBackingKafkaChannelSupportsAuthZ/Prerequisite/Channel_goes_ready./Setup/install_a_Channel_named_\"channel-dcajoleb\"",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestChannelWithBackingKafkaChannelSupportsAuthZ/Prerequisite/Channel_goes_ready./Setup/install_a_Channel_named_\"channel-dcseslvj\"",
@@ -47432,10 +47412,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new_channel"
   },
   {
-    "Name": "TestKafkaChannelOIDC/Prerequisite/ChannelImpl_goes_ready./Setup/install_a_KafkaChannel_named_\"kafka-channel-ojhplzzo\"",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestKafkaChannelOIDC/Prerequisite/ChannelImpl_goes_ready./Setup/install_a_KafkaChannel_named_\"kafka-channel-ojimigmf\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new_channel"
   },
@@ -48868,10 +48844,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new_channel"
   },
   {
-    "Name": "TestKafkaChannelSupportsAuthZ/Prerequisite/ChannelImpl_goes_ready./Setup/install_a_KafkaChannel_named_\"kafkachannel-pnsowiqa\"",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestKafkaChannelSupportsAuthZ/Prerequisite/ChannelImpl_goes_ready./Setup/install_a_KafkaChannel_named_\"kafkachannel-poywputb\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new_channel"
   },
@@ -50041,10 +50013,6 @@
   },
   {
     "Name": "TestKafkaSinkSupportsAuthZ/Prerequisite#01/#00/Setup/install_KafkaSink_\"kafkasink-lmjjzokg\"",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
-    "Name": "TestKafkaSinkSupportsAuthZ/Prerequisite#01/#00/Setup/install_KafkaSink_\"kafkasink-lvcmwqxo\"",
     "Suite": "Serverless-lp-interop"
   },
   {
@@ -51384,10 +51352,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
-    "Name": "TestKafkaSinkSupportsAuthZ/Prerequisite/#00/Setup/install_Topic_\"topic-xrgtrkau\"",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestKafkaSinkSupportsAuthZ/Prerequisite/#00/Setup/install_Topic_\"topic-xrtecjmj\"",
     "Suite": "Serverless-lp-interop"
   },
@@ -52050,10 +52014,6 @@
   {
     "Name": "TestKafkaSinkSupportsOIDC/Prerequisite#01/#00/Setup/install_KafkaSink_\"kafkasink-dagbbapw\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestKafkaSinkSupportsOIDC/Prerequisite#01/#00/Setup/install_KafkaSink_\"kafkasink-dbzyindl\"",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestKafkaSinkSupportsOIDC/Prerequisite#01/#00/Setup/install_KafkaSink_\"kafkasink-dfdeuxdt\"",
@@ -53274,10 +53234,6 @@
   {
     "Name": "TestKafkaSinkSupportsOIDC/Prerequisite/#00/Setup/install_Topic_\"topic-jutuvjyy\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestKafkaSinkSupportsOIDC/Prerequisite/#00/Setup/install_Topic_\"topic-juuqptxk\"",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestKafkaSinkSupportsOIDC/Prerequisite/#00/Setup/install_Topic_\"topic-jzcvkyjj\"",
@@ -60208,10 +60164,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
-    "Name": "TestNamespacedBrokerNamespaceDeletion/delete_namespace/Assert/wait_for_namespace_test-namespaced-broker-vaqihrfc_to_be_deleted",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNamespacedBrokerNamespaceDeletion/delete_namespace/Assert/wait_for_namespace_test-namespaced-broker-vbuhtpla_to_be_deleted",
     "Suite": "Serverless-lp-interop"
   },
@@ -61174,10 +61126,6 @@
   {
     "Name": "TestNamespacedBrokerNamespaceDeletion/delete_namespace/Setup/delete_namespace_test-namespaced-broker-vamylboc",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestNamespacedBrokerNamespaceDeletion/delete_namespace/Setup/delete_namespace_test-namespaced-broker-vaqihrfc",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestNamespacedBrokerNamespaceDeletion/delete_namespace/Setup/delete_namespace_test-namespaced-broker-vbuhtpla",
@@ -62166,10 +62114,6 @@
   {
     "Name": "TestNamespacedBrokerNamespaceDeletion/setup_namespace/Setup/install_namespace_test-namespaced-broker-vamylboc",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestNamespacedBrokerNamespaceDeletion/setup_namespace/Setup/install_namespace_test-namespaced-broker-vaqihrfc",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestNamespacedBrokerNamespaceDeletion/setup_namespace/Setup/install_namespace_test-namespaced-broker-vbuhtpla",
@@ -63600,10 +63544,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-hyxvdtjn",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-hyyydrgs",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -64740,10 +64680,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-pktwddja",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-pnvwyyjc",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -65096,10 +65032,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-rvclmlmr",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-rwiyruyy",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -65422,10 +65354,6 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-ugscqttw",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-uhakthqe",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-uhbqajqb",
@@ -69208,10 +69136,6 @@
     "Suite": "Serverless-lp-interop"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-nfscojid",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-ngmtawpd",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -69246,10 +69170,6 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-nmmgoigq",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-nncjolrn",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-nnidwjav",
@@ -69678,10 +69598,6 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-pmzfajgy",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-pnjinmfx",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-poiffezb",
@@ -70285,10 +70201,6 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-smcgdzau",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-smngkniu",
     "Suite": "Serverless-lp-interop"
   },
   {
@@ -71660,10 +71572,6 @@
     "Suite": "Serverless-lp-interop"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-zcfyhann",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-zcrokdqv",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -71802,10 +71710,6 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-zskfousw",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-zsrmeygf",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-zsusdkcz",
@@ -72888,10 +72792,6 @@
     "Suite": "Serverless-lp-interop"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/CloudEvents_SQL_filter/Requirement/Install_event_sender_sender-mxbjpzej",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/CloudEvents_SQL_filter/Requirement/Install_event_sender_sender-mxbkdjbb",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -73392,10 +73292,6 @@
     "Suite": "Serverless-lp-interop"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/CloudEvents_SQL_filter/Requirement/Install_event_sender_sender-uqzmxhqq",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/CloudEvents_SQL_filter/Requirement/Install_event_sender_sender-uthodhma",
     "Suite": "Serverless-lp-interop"
   },
@@ -73857,10 +73753,6 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Exact_filter/Requirement",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Exact_filter/Requirement/Install_event_sender_sender-aadeears",
     "Suite": "Serverless-lp-interop"
   },
   {
@@ -74525,10 +74417,6 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Exact_filter/Requirement/Install_event_sender_sender-jxshpukb",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Exact_filter/Requirement/Install_event_sender_sender-jyfkogxm",
     "Suite": "Serverless-lp-interop"
   },
   {
@@ -76468,10 +76356,6 @@
     "Suite": "Serverless-lp-interop"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/FilterAttributeWithEmptyFiltersFeature/Requirement/Install_event_sender_sender-jqkqjehy",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/FilterAttributeWithEmptyFiltersFeature/Requirement/Install_event_sender_sender-jrmutcwz",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -77384,10 +77268,6 @@
     "Suite": "Serverless-lp-interop"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/FilterAttributeWithEmptyFiltersFeature/Requirement/Install_event_sender_sender-wofbtunj",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/FilterAttributeWithEmptyFiltersFeature/Requirement/Install_event_sender_sender-wotdpssk",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -78276,10 +78156,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/FiltersOverrideAttributeFilterFeature/Requirement/Install_event_sender_sender-ixpnpknm",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/FiltersOverrideAttributeFilterFeature/Requirement/Install_event_sender_sender-izibiqub",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -78718,10 +78594,6 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/FiltersOverrideAttributeFilterFeature/Requirement/Install_event_sender_sender-oshmvnua",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/FiltersOverrideAttributeFilterFeature/Requirement/Install_event_sender_sender-osncxvdz",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/FiltersOverrideAttributeFilterFeature/Requirement/Install_event_sender_sender-oydsrywc",
@@ -80760,10 +80632,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MissingAttributesFeature/Requirement/Install_event_sender_sender-qsaaojvi",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MissingAttributesFeature/Requirement/Install_event_sender_sender-quomtdsy",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -81284,10 +81152,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MissingAttributesFeature/Requirement/Install_event_sender_sender-xraonesq",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MissingAttributesFeature/Requirement/Install_event_sender_sender-xtadwozc",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -81766,10 +81630,6 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-bptnysmv",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-bpwmqnmt",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-bqekcchu",
@@ -84348,10 +84208,6 @@
     "Suite": "Serverless-lp-interop"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-tpubbhoa",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-tqbyjjcp",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -84370,10 +84226,6 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-tswkbkln",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-ttcomdcm",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-twcydtdy",
@@ -84964,10 +84816,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-xyaxrtws",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-xyvmaahi",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -85384,10 +85232,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-abqrtzkm",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-abxgdupf",
     "Suite": "Serverless-lp-interop"
   },
@@ -85401,10 +85245,6 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-adyytyun",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-aemlzlay",
     "Suite": "Serverless-lp-interop"
   },
   {
@@ -85970,10 +85810,6 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-cgojcvty",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-cgvpsezd",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-chiclywb",
@@ -87968,10 +87804,6 @@
     "Suite": "Serverless-lp-interop"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-iyyiffvw",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-izgrrixv",
     "Suite": "Serverless-lp-interop"
   },
@@ -88310,10 +88142,6 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-kbjbvrvx",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-kbolfokv",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-kcvubbfn",
@@ -88962,10 +88790,6 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-mfwyfsip",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-mgdrzbpi",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-mggfujow",
@@ -89969,10 +89793,6 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-pscobvec",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-psekpoej",
     "Suite": "Serverless-lp-interop"
   },
   {
@@ -92732,10 +92552,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-zyjbexta",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-zynskmly",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -92858,10 +92674,6 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Prefix_filter/Requirement/Install_event_sender_sender-afvlpfth",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Prefix_filter/Requirement/Install_event_sender_sender-ahctdbrh",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Prefix_filter/Requirement/Install_event_sender_sender-aisasidf",
@@ -94368,10 +94180,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Prefix_filter/Requirement/Install_event_sender_sender-uwcallpb",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Prefix_filter/Requirement/Install_event_sender_sender-uxkgawhg",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -94780,10 +94588,6 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Suffix_filter/Requirement/Install_event_sender_sender-aqcfjzgl",
-    "Suite": "Serverless-lp-interop"
-  },
-  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Suffix_filter/Requirement/Install_event_sender_sender-avabedry",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -95142,10 +94946,6 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Suffix_filter/Requirement/Install_event_sender_sender-exzuhufl",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
-  },
-  {
-    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Suffix_filter/Requirement/Install_event_sender_sender-eyszjgqn",
-    "Suite": "Serverless-lp-interop"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Suffix_filter/Requirement/Install_event_sender_sender-eyxhlbyg",
@@ -97272,23 +97072,11 @@
     "Suite": "hypershift-e2e"
   },
   {
-    "Name": "TestNodePool/HostedCluster1/EnsureHostedCluster/EnsureNodeTuningOperatorMetricsEndpoint",
-    "Suite": "hypershift-e2e"
-  },
-  {
     "Name": "TestNodePool/HostedCluster1/EnsureHostedCluster/EnsurePayloadArchSetCorrectly",
     "Suite": "hypershift-e2e"
   },
   {
     "Name": "TestNodePool/HostedCluster1/EnsureHostedCluster/EnsurePodsWithEmptyDirPVsHaveSafeToEvictAnnotations",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestNodePool/HostedCluster1/EnsureHostedCluster/EnsureReadOnlyRootFilesystem",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestNodePool/HostedCluster1/EnsureHostedCluster/EnsureReadOnlyRootFilesystemTmpDirMount",
     "Suite": "hypershift-e2e"
   },
   {
@@ -108780,7 +108568,91 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "[Feature:NetworkPolicy][ovn-kubernetes-ote][sig-network] ACL Logging for NetworkPolicy the logs have the expected log level [Suite:ovn-kubernetes/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkPolicy][ovn-kubernetes-ote][sig-network] ACL Logging for NetworkPolicy when the namespace's ACL allow and deny logging annotations are set to invalid values ACL logging is disabled [Suite:ovn-kubernetes/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkPolicy][ovn-kubernetes-ote][sig-network] ACL Logging for NetworkPolicy when the namespace's ACL logging annotation is removed ACL logging is disabled [Suite:ovn-kubernetes/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkPolicy][ovn-kubernetes-ote][sig-network] ACL Logging for NetworkPolicy when the namespace's ACL logging annotation is updated the ACL logs are updated accordingly [Suite:ovn-kubernetes/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkPolicy][ovn-kubernetes-ote][sig-network] Network Policy: ICMP bypass allows ICMP between pods with default deny policy on the default network [Suite:ovn-kubernetes/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "[Feature:NetworkSegmentation][Feature:PersistentIPs][ovn-kubernetes-ote][sig-network] Network Segmentation: Default network multus annotation when added with static IP and MAC to a pod belonging to primary UDN should create the pod with the specified static IP and MAC address with persistent IPAM [Suite:ovn-kubernetes/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled ages out the CDN-triggered binding on every gateway router once traffic stops [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled ages out the CDN-triggered binding on every gateway router once traffic stops [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled ages out the UDN-triggered binding on every gateway router once traffic stops [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled ages out the UDN-triggered binding on every gateway router once traffic stops [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled binds node IPs statically on the UDNs instead of mirroring them [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled binds node IPs statically on the UDNs instead of mirroring them [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled does not leak the bindings into the other nodes' zones [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled does not leak the bindings into the other nodes' zones [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled has no MAC bindings for the external containers before any traffic [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled has no MAC bindings for the external containers before any traffic [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled mirrors a binding triggered by a UDN pod to the CDN and every other UDN [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled mirrors a binding triggered by a UDN pod to the CDN and every other UDN [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled mirrors the binding learned by the CDN gateway router to every UDN [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled mirrors the binding learned by the CDN gateway router to every UDN [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled never adds a static MAC binding to the default network gateway router [Serial] [Suite:ovn-kubernetes/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Feature:NetworkSegmentation][Serial][ovn-kubernetes-ote][sig-network] Network Segmentation: MAC binding mirroring with ARP/NDP flood disabled never adds a static MAC binding to the default network gateway router [Suite:ovn-kubernetes/conformance/serial]",
     "Suite": "openshift-tests"
   },
   {
@@ -166844,6 +166716,10 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "[OTP][sig-installer][Suite:openshift/openstack][cloud-network-config][OCPFeatureGate:OpenStackMaxAllowedAddressPairs] The Infrastructure API should configure CNCC with custom max_allowed_address_pairs and update on change",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "[OTP][sig-installer][Suite:openshift/openstack][egressip] An egressIP attached to a floating IP should be kept after EgressIP node failover with OVN-Kubernetes NetworkType",
     "Suite": "openshift-tests"
   },
@@ -201508,6 +201384,10 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress component route hostname is RFC compliant [Serial] [Suite:openshift/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress different router deployment with same route using subdomain [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests"
   },
@@ -201516,11 +201396,19 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress router rejects invalid certificate content on ingress [Serial] [Suite:openshift/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress use IngressClass controller for ingress-to-route [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests"
   },
   {
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress-Operator Cluster ingress health checks and routes fail on swapping application router between public and private [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress-Operator Ingress Controller sets allowPrivilegeEscalation on the haproxy container in the router deployment [Serial] [Suite:openshift/conformance/serial]",
     "Suite": "openshift-tests"
   },
   {
@@ -201553,6 +201441,10 @@
   },
   {
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress-Operator misc tests for ingress operator [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress-Operator openshift ingress operator is failing to update router-certs [Serial] [Suite:openshift/conformance/serial]",
     "Suite": "openshift-tests"
   },
   {
@@ -201693,6 +201585,62 @@
   },
   {
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Router use IngressClass controller for ingress-to-route [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-CLB AWS NLB allocates and updates Elastic IP allocations [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-CLB AWS NLB supports selecting subnets [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-CLB IngressController sets the expected endpoint publishing strategy for the cluster platform [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-CLB IngressController supports multiple CIDR blocks in one Azure NSG rule [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-CLB Switching an AWS load balancer between Classic and NLB requires service recreation [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning Default HAProxy maxconn is 50000 [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning IngressController tuningOptions configure HAProxy header buffers [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning The threadCount parameter controls HAProxy nbthread [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning TuningOptions configure HAProxy reload interval [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning TuningOptions configure HTTP keep-alive timeout [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning TuningOptions configure ROUTER_MAX_CONNECTIONS [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning TuningOptions configure TCP client and server timeouts [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning TuningOptions configure TLS inspect delay [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router][apigroup:config.openshift.io][apigroup:operator.openshift.io] Network_Edge Component_Route-Tuning TuningOptions configure router backend check interval [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests"
   },
   {
@@ -277734,6 +277682,10 @@
   {
     "Name": "cluster-health",
     "Suite": "lp-interop--OPP--smoke"
+  },
+  {
+    "Name": "cluster_sanity_checks_failed",
+    "Suite": "lp-interop--CNV--ACM+Virt--pytest"
   },
   {
     "Name": "cpu-hog",
