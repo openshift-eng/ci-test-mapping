@@ -177805,7 +177805,15 @@
   },
   {
     "Name": "[sig-arch] all containers in ns/openshift-cluster-api must have terminationMessagePolicy=FallbackToLogsOnError",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[sig-arch] all containers in ns/openshift-cluster-api must have terminationMessagePolicy=FallbackToLogsOnError",
     "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-arch] all containers in ns/openshift-cluster-api-operator must have terminationMessagePolicy=FallbackToLogsOnError",
+    "Suite": "openshift-tests-upgrade"
   },
   {
     "Name": "[sig-arch] all containers in ns/openshift-cluster-api-operator must have terminationMessagePolicy=FallbackToLogsOnError",
@@ -181129,7 +181137,15 @@
   },
   {
     "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api should not exit a moderate amount of times",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api should not exit a moderate amount of times",
     "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api should not exit an excessive amount of times",
+    "Suite": "openshift-tests-upgrade"
   },
   {
     "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api should not exit an excessive amount of times",
@@ -181137,7 +181153,15 @@
   },
   {
     "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api should not fail to start",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api should not fail to start",
     "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api-operator should not exit a moderate amount of times",
+    "Suite": "openshift-tests-upgrade"
   },
   {
     "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api-operator should not exit a moderate amount of times",
@@ -181145,7 +181169,15 @@
   },
   {
     "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api-operator should not exit an excessive amount of times",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api-operator should not exit an excessive amount of times",
     "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api-operator should not fail to start",
+    "Suite": "openshift-tests-upgrade"
   },
   {
     "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api-operator should not fail to start",
@@ -184093,7 +184125,15 @@
   },
   {
     "Name": "[sig-auth] all workloads in ns/openshift-cluster-api must set the 'openshift.io/required-scc' annotation",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[sig-auth] all workloads in ns/openshift-cluster-api must set the 'openshift.io/required-scc' annotation",
     "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-auth] all workloads in ns/openshift-cluster-api-operator must set the 'openshift.io/required-scc' annotation",
+    "Suite": "openshift-tests-upgrade"
   },
   {
     "Name": "[sig-auth] all workloads in ns/openshift-cluster-api-operator must set the 'openshift.io/required-scc' annotation",
@@ -198412,6 +198452,90 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-acs skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-acs-central-ca-bundle skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-acs-central-status skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-acs-monitor-certs skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-acs-operator-central skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-acs-sync-resources skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-advanced-managed-cluster-security skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-advanced-managed-cluster-status skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-compliance-operator-install skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-config-quay skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-hub-quay-bridge skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-install-quay skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-observability-operator skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-observability-storage skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-observability-storage-status skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-odf skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-odf-cluster skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-odf-noobaa skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-odf-status skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-quay-bridge skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-quay-status skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies"
+  },
+  {
     "Name": "[sig-kubevirt] migration when running openshift cluster on KubeVirt virtual machines and live migrate hosted control plane workers [Early] should maintain node readiness [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests-upgrade"
   },
@@ -200804,6 +200928,10 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route Route spec path that have specail characters should not cause HaProxy error and ingress degraded [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route Service endpoint can be work well if the mapping pod ip is updated",
     "Suite": "openshift-tests"
   },
@@ -200821,6 +200949,10 @@
   },
   {
     "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route The path specified in route can work well for reencrypt terminated",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route UnmanagedRoutes metric should filter ingress by both name and namespace [Serial]",
     "Suite": "openshift-tests"
   },
   {
@@ -200900,7 +201032,59 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Check whether required ENV variables are configured after enabling Dynamic Configuration Manager [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Dynamic Configuration Manager for edge route [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Dynamic Configuration Manager for passthrough route [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Dynamic Configuration Manager for plain HTTP route [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Dynamic Configuration Manager for reencrypt route [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Enable ALPN for reencrypt routes when DCM is enabled [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Map entries added in the end when DCM is enabled [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Traffic test for dynamic servers [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-HSTS Global HSTS policy can be enforced strictly on a specific namespace using namespaceSelector for given domain pattern filtering [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-HSTS The Maxage HSTS policy strictly adheres to validation of route based on largestMaxAge and smallestMaxAge parameter [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-HSTS The PreloadPolicy option can be set to be enforced strictly to be present or absent in HSTS preload header checks [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-HSTS The edge/reencrypt route supports HSTS but unsecure/passthrough route does not",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-HSTS The includeSubDomainsPolicy and PreloadPolicy option can be configured to be permissive with NoOpinion flag [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-HSTS The includeSubDomainsPolicy parameter can configure subdomain policy to inherit the HSTS policy of parent domain [Serial]",
     "Suite": "openshift-tests"
   },
   {
@@ -201388,6 +201572,14 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress destination-ca-certificate-secret annotation uses a TLS destination CA certificate [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress destination-ca-certificate-secret annotation uses an Opaque destination CA certificate [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress different router deployment with same route using subdomain [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests"
   },
@@ -201465,6 +201657,18 @@
   },
   {
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Route-CLB Switching an AWS load balancer between Classic and NLB requires service recreation [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Route-TLS IngressController tlsSecurityProfile can be set to Modern TLSv1.3 [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Route-TLS IngressController tlsSecurityProfile can be updated [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Route-TLS ROUTER_CURVES configures post-quantum cryptography curves [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests"
   },
   {
@@ -204092,6 +204296,10 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "[sig-network] Services should have session affinity timeout work for NodePort service [LinuxOnly] [Skipped:Network/OVNKuberenetes] [Suite:openshift/conformance/parallel] [Suite:k8s]",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "[sig-network] Services should have session affinity timeout work for NodePort service [LinuxOnly] [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests"
   },
@@ -204109,6 +204317,10 @@
   },
   {
     "Name": "[sig-network] Services should have session affinity timeout work for service with type clusterIP [LinuxOnly] [Conformance] [Suite:openshift/conformance/parallel/minimal] [Suite:k8s]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network] Services should have session affinity timeout work for service with type clusterIP [LinuxOnly] [Skipped:Network/OVNKuberenetes] [Suite:openshift/conformance/parallel] [Suite:k8s]",
     "Suite": "openshift-tests"
   },
   {
@@ -277620,6 +277832,10 @@
     "Suite": "lp-interop--OPP--smoke"
   },
   {
+    "Name": "acs-deploy",
+    "Suite": "lp-interop--OPP--acs-deploy"
+  },
+  {
     "Name": "acs-sensors",
     "Suite": "lp-interop--OPP--smoke"
   },
@@ -277654,6 +277870,10 @@
   {
     "Name": "cephcluster-health",
     "Suite": "lp-interop--OPP--odf-health"
+  },
+  {
+    "Name": "cluster-api-reachable",
+    "Suite": "lp-interop--OPP--interop-opp-wait-for-api"
   },
   {
     "Name": "cluster-config-operator should expose metrics endpoint for monitoring [apigroup:monitoring.coreos.com][Operator][Parallel]",
@@ -278285,7 +278505,15 @@
   },
   {
     "Name": "objects in ns/openshift-cluster-api should have generation increasing monotonically",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "objects in ns/openshift-cluster-api should have generation increasing monotonically",
     "Suite": "openshift-tests"
+  },
+  {
+    "Name": "objects in ns/openshift-cluster-api should not have too many generations",
+    "Suite": "openshift-tests-upgrade"
   },
   {
     "Name": "objects in ns/openshift-cluster-api should not have too many generations",
@@ -278293,7 +278521,15 @@
   },
   {
     "Name": "objects in ns/openshift-cluster-api-operator should have generation increasing monotonically",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "objects in ns/openshift-cluster-api-operator should have generation increasing monotonically",
     "Suite": "openshift-tests"
+  },
+  {
+    "Name": "objects in ns/openshift-cluster-api-operator should not have too many generations",
+    "Suite": "openshift-tests-upgrade"
   },
   {
     "Name": "objects in ns/openshift-cluster-api-operator should not have too many generations",
@@ -279909,7 +280145,15 @@
   },
   {
     "Name": "operators in in ns/openshift-cluster-api should not submit invalid apply statements",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "operators in in ns/openshift-cluster-api should not submit invalid apply statements",
     "Suite": "openshift-tests"
+  },
+  {
+    "Name": "operators in in ns/openshift-cluster-api-operator should not submit invalid apply statements",
+    "Suite": "openshift-tests-upgrade"
   },
   {
     "Name": "operators in in ns/openshift-cluster-api-operator should not submit invalid apply statements",
@@ -282245,7 +282489,15 @@
   },
   {
     "Name": "users in ns/openshift-cluster-api must not produce too many applies",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "users in ns/openshift-cluster-api must not produce too many applies",
     "Suite": "openshift-tests"
+  },
+  {
+    "Name": "users in ns/openshift-cluster-api must not produce too many invalid \"apply\" requests",
+    "Suite": "openshift-tests-upgrade"
   },
   {
     "Name": "users in ns/openshift-cluster-api must not produce too many invalid \"apply\" requests",
@@ -282253,7 +282505,15 @@
   },
   {
     "Name": "users in ns/openshift-cluster-api must not produce too many invalid \"create\" requests",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "users in ns/openshift-cluster-api must not produce too many invalid \"create\" requests",
     "Suite": "openshift-tests"
+  },
+  {
+    "Name": "users in ns/openshift-cluster-api must not produce too many invalid \"patch\" requests",
+    "Suite": "openshift-tests-upgrade"
   },
   {
     "Name": "users in ns/openshift-cluster-api must not produce too many invalid \"patch\" requests",
@@ -282261,7 +282521,15 @@
   },
   {
     "Name": "users in ns/openshift-cluster-api must not produce too many invalid \"update\" requests",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "users in ns/openshift-cluster-api must not produce too many invalid \"update\" requests",
     "Suite": "openshift-tests"
+  },
+  {
+    "Name": "users in ns/openshift-cluster-api-operator must not produce too many applies",
+    "Suite": "openshift-tests-upgrade"
   },
   {
     "Name": "users in ns/openshift-cluster-api-operator must not produce too many applies",
@@ -282269,7 +282537,15 @@
   },
   {
     "Name": "users in ns/openshift-cluster-api-operator must not produce too many invalid \"apply\" requests",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "users in ns/openshift-cluster-api-operator must not produce too many invalid \"apply\" requests",
     "Suite": "openshift-tests"
+  },
+  {
+    "Name": "users in ns/openshift-cluster-api-operator must not produce too many invalid \"create\" requests",
+    "Suite": "openshift-tests-upgrade"
   },
   {
     "Name": "users in ns/openshift-cluster-api-operator must not produce too many invalid \"create\" requests",
@@ -282277,7 +282553,15 @@
   },
   {
     "Name": "users in ns/openshift-cluster-api-operator must not produce too many invalid \"patch\" requests",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "users in ns/openshift-cluster-api-operator must not produce too many invalid \"patch\" requests",
     "Suite": "openshift-tests"
+  },
+  {
+    "Name": "users in ns/openshift-cluster-api-operator must not produce too many invalid \"update\" requests",
+    "Suite": "openshift-tests-upgrade"
   },
   {
     "Name": "users in ns/openshift-cluster-api-operator must not produce too many invalid \"update\" requests",

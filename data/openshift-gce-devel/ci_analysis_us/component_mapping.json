@@ -715282,9 +715282,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:399b36bb1e35b8601ba6488673d7b064",
+    "Name": "[sig-arch] all containers in ns/openshift-cluster-api must have terminationMessagePolicy=FallbackToLogsOnError",
+    "Suite": "openshift-tests-upgrade",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:399b36bb1e35b8601ba6488673d7b064",
     "Name": "[sig-arch] all containers in ns/openshift-cluster-api must have terminationMessagePolicy=FallbackToLogsOnError",
     "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:a053bfaff2895dd0bd6bc3dfcf61c24c",
+    "Name": "[sig-arch] all containers in ns/openshift-cluster-api-operator must have terminationMessagePolicy=FallbackToLogsOnError",
+    "Suite": "openshift-tests-upgrade",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -728580,9 +728612,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:61c2aefa0557c688fdf75728626e4908",
+    "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api should not exit a moderate amount of times",
+    "Suite": "openshift-tests-upgrade",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:61c2aefa0557c688fdf75728626e4908",
     "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api should not exit a moderate amount of times",
     "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:2fb5b1d3fc2727d8591a6d1a8f72ca50",
+    "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api should not exit an excessive amount of times",
+    "Suite": "openshift-tests-upgrade",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -728612,9 +728676,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:f360249bed553b4d9b918b08476e1d23",
+    "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api should not fail to start",
+    "Suite": "openshift-tests-upgrade",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:f360249bed553b4d9b918b08476e1d23",
     "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api should not fail to start",
     "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:e401d2724bcf8c89e16b3976abf83e54",
+    "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api-operator should not exit a moderate amount of times",
+    "Suite": "openshift-tests-upgrade",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -728644,9 +728740,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:bc434542a90e6c45f761bbd3c29cda33",
+    "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api-operator should not exit an excessive amount of times",
+    "Suite": "openshift-tests-upgrade",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:bc434542a90e6c45f761bbd3c29cda33",
     "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api-operator should not exit an excessive amount of times",
     "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:b300eeb7b45331df4e14636fbb13db0f",
+    "Name": "[sig-architecture] platform pods in ns/openshift-cluster-api-operator should not fail to start",
+    "Suite": "openshift-tests-upgrade",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -740494,9 +740622,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:916264a440ab58e282548d948c3bb89e",
+    "Name": "[sig-auth] all workloads in ns/openshift-cluster-api must set the 'openshift.io/required-scc' annotation",
+    "Suite": "openshift-tests-upgrade",
+    "Product": "OpenShift",
+    "Priority": -1,
+    "StaffApprovedObsolete": false,
+    "Component": "oauth-apiserver",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "oauth-apiserver",
+    "JIRAComponentID": "14859"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:916264a440ab58e282548d948c3bb89e",
     "Name": "[sig-auth] all workloads in ns/openshift-cluster-api must set the 'openshift.io/required-scc' annotation",
     "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": -1,
+    "StaffApprovedObsolete": false,
+    "Component": "oauth-apiserver",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "oauth-apiserver",
+    "JIRAComponentID": "14859"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:d01ae8524a6dd95e00b139a5c6093da1",
+    "Name": "[sig-auth] all workloads in ns/openshift-cluster-api-operator must set the 'openshift.io/required-scc' annotation",
+    "Suite": "openshift-tests-upgrade",
     "Product": "OpenShift",
     "Priority": -1,
     "StaffApprovedObsolete": false,
@@ -797809,6 +797969,342 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:e9d49cafbcc2f5189d1c7c658aacd54b",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-acs skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:a535fed1a173f8bc6c877257fa33073d",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-acs-central-ca-bundle skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:340719d965e18af5fa5c67de32739399",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-acs-central-status skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:4b16d4a0b4bf7c44a10f3a219866c92b",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-acs-monitor-certs skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:ae9328b3032eb14f9e6e8a88113074d0",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-acs-operator-central skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:24df9149a84ef4be8d1a38c16e408bb3",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-acs-sync-resources skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:1054596adac21ea67725e4fc4bed72f3",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-advanced-managed-cluster-security skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:cd6ae80ed79e4b9a55cf04004c0c30ae",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-advanced-managed-cluster-status skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:0ae021fe101bc04e3b7acb9e92eef911",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-compliance-operator-install skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:82b0f00f4d2535fd7293476be5775b58",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-config-quay skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:0ed703b126d049c0c20f4e13a6e3a7d8",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-hub-quay-bridge skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:6efab86d50ccb36eec2050d4ef9adb5e",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-install-quay skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:a289c67b8e71746c207ad6cc7eb048b7",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-observability-operator skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:99a3be74b4998bb5a4914be25a1648d8",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-observability-storage skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:42c2aa5f3f963b9fcad6a1a1cbef1ede",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-observability-storage-status skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:12f7304177f31501148e59f2b6f3c70d",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-odf skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:a6ab922982fa3f15d83a4b349d842892",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-odf-cluster skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:2adae3cac7d8e75557aa8da1a1b8cc4a",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-odf-noobaa skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:7936aa8401d9fdd5b75f253a04df5c39",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-odf-status skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:61bd560adf2abf002839af5946505e84",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-quay-bridge skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--policies:eea47ecda023268ba31b6443c6ff6831",
+    "Name": "[sig-interop][Jira:INTEROP][Feature:OPP] policy-quay-status skipped by SKIP_POLICIES",
+    "Suite": "lp-interop--OPP--policies",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests-upgrade:8089f721fa62d7ed014a5e74ee9d82ce",
     "Name": "[sig-kubevirt] migration when running openshift cluster on KubeVirt virtual machines and live migrate hosted control plane workers [Early] should maintain node readiness [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests-upgrade",
@@ -807388,6 +807884,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:e1361ff3f2d53baa341cbe66c5987d70",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route Route spec path that have specail characters should not cause HaProxy error and ingress degraded [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:eac7a45fb053161ac3fbd28a3bcfc8a1",
     "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route Service endpoint can be work well if the mapping pod ip is updated",
     "Suite": "openshift-tests",
@@ -807454,6 +807966,22 @@
     "Kind": "TestOwnership",
     "ID": "openshift-tests:b346dfc351840dcfe809f0bc880cf933",
     "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route The path specified in route can work well for reencrypt terminated",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:4489e37462eb7fffaaba4fa1643031dc",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route UnmanagedRoutes metric should filter ingress by both name and namespace [Serial]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,
@@ -807772,8 +808300,216 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:e44cad1a9b1799a24d6641084c426bd1",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Check whether required ENV variables are configured after enabling Dynamic Configuration Manager [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:47eda1c4287b80f48e86d28cbbd3c578",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Dynamic Configuration Manager for edge route [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:fc349beba0b47ab8c3eab9bf758766ee",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Dynamic Configuration Manager for passthrough route [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:fb9d9cb240d7079e69cee2cea61981c3",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Dynamic Configuration Manager for plain HTTP route [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:194c44765543125cc284dcb95b4e5e17",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Dynamic Configuration Manager for reencrypt route [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:21c4e8bb390bbf2ca402ab7fb5af8fd6",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Enable ALPN for reencrypt routes when DCM is enabled [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:b543687afdac35bd835c3f446c367f08",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Map entries added in the end when DCM is enabled [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:3b3a34c54ab91e68db3c0b3f838340c4",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-DCM Traffic test for dynamic servers [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:ce0e381145e824fc2a14636d50f949b1",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-HSTS Global HSTS policy can be enforced strictly on a specific namespace using namespaceSelector for given domain pattern filtering [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:a3c01417ccd6ed6326c0e1cf0567407c",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-HSTS The Maxage HSTS policy strictly adheres to validation of route based on largestMaxAge and smallestMaxAge parameter [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:5370d1133172d0bb083cdbbe3af90d84",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-HSTS The PreloadPolicy option can be set to be enforced strictly to be present or absent in HSTS preload header checks [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:b64624bf5fdf002299de27fb9e98f5c8",
     "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-HSTS The edge/reencrypt route supports HSTS but unsecure/passthrough route does not",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:19ca695f6f4eb6074f1bc5440e4495be",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-HSTS The includeSubDomainsPolicy and PreloadPolicy option can be configured to be permissive with NoOpinion flag [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:fa139c7bfd29e3fdec0cb29dc1fc61d9",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-HSTS The includeSubDomainsPolicy parameter can configure subdomain policy to inherit the HSTS policy of parent domain [Serial]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,
@@ -809768,6 +810504,38 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:6055bc069d6d69fc86b157a65011f7ea",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress destination-ca-certificate-secret annotation uses a TLS destination CA certificate [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:e569439bd8183cf00dd830a0a2e9188d",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress destination-ca-certificate-secret annotation uses an Opaque destination CA certificate [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:567aa110d2d985e918950b9a2f231205",
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress different router deployment with same route using subdomain [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests",
@@ -810074,6 +810842,54 @@
     "Kind": "TestOwnership",
     "ID": "openshift-tests:3f6fe2022ef603f6e594a7046d088fb9",
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Route-CLB Switching an AWS load balancer between Classic and NLB requires service recreation [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:a0b88d815d06f103b09f51fa61e9c9e1",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Route-TLS IngressController tlsSecurityProfile can be set to Modern TLSv1.3 [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:66200b05fa7e07021ba43ff6d6eb76b7",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Route-TLS IngressController tlsSecurityProfile can be updated [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:f687092ff81450ddc18707e7288d7e04",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Route-TLS ROUTER_CURVES configures post-quantum cryptography curves [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,
@@ -820587,6 +821403,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:3c44737afbd3b06922d3b33c7871cb74",
+    "Name": "[sig-network] Services should have session affinity timeout work for NodePort service [LinuxOnly] [Skipped:Network/OVNKuberenetes] [Suite:openshift/conformance/parallel] [Suite:k8s]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / openshift-sdn",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / openshift-sdn",
+    "JIRAComponentID": "14763"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:36a552f8a8eba1045498f5e8a8f6b5a3",
     "Name": "[sig-network] Services should have session affinity timeout work for NodePort service [LinuxOnly] [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests",
@@ -820663,6 +821495,22 @@
     ],
     "JIRAComponent": "Networking / cluster-network-operator",
     "JIRAComponentID": "14922"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:8266c9f7f0d59c0f5808ef28b64dd2c5",
+    "Name": "[sig-network] Services should have session affinity timeout work for service with type clusterIP [LinuxOnly] [Skipped:Network/OVNKuberenetes] [Suite:openshift/conformance/parallel] [Suite:k8s]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / openshift-sdn",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / openshift-sdn",
+    "JIRAComponentID": "14763"
   },
   {
     "APIVersion": "v1",
@@ -1120596,6 +1121444,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--acs-deploy:fc664c01cd0c4fda82eed35cfb1b4841",
+    "Name": "acs-deploy",
+    "Suite": "lp-interop--OPP--acs-deploy",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACS",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "LP--ACS",
+    "JIRAComponentID": "14702"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--OPP--smoke:b8fb4f9d44888b5dacf09f6e383176fa",
     "Name": "acs-sensors",
     "Suite": "lp-interop--OPP--smoke",
@@ -1120736,6 +1121600,22 @@
     ],
     "JIRAComponent": "LP--ODF",
     "JIRAComponentID": "14867"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--OPP--interop-opp-wait-for-api:da66177b3c0960295ce015cec0428266",
+    "Name": "cluster-api-reachable",
+    "Suite": "lp-interop--OPP--interop-opp-wait-for-api",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
   },
   {
     "APIVersion": "v1",
@@ -1123252,9 +1124132,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:f0d30df36721442157fc2a393ba9097e",
+    "Name": "objects in ns/openshift-cluster-api should have generation increasing monotonically",
+    "Suite": "openshift-tests-upgrade",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:f0d30df36721442157fc2a393ba9097e",
     "Name": "objects in ns/openshift-cluster-api should have generation increasing monotonically",
     "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:2e1dcb8eedf583ceebc453755a600b03",
+    "Name": "objects in ns/openshift-cluster-api should not have too many generations",
+    "Suite": "openshift-tests-upgrade",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -1123284,9 +1124196,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:a5eb7808eba9fd7cb9b3b223075291f7",
+    "Name": "objects in ns/openshift-cluster-api-operator should have generation increasing monotonically",
+    "Suite": "openshift-tests-upgrade",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:a5eb7808eba9fd7cb9b3b223075291f7",
     "Name": "objects in ns/openshift-cluster-api-operator should have generation increasing monotonically",
     "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:e45303008ffeccc7e3485ca843847fd7",
+    "Name": "objects in ns/openshift-cluster-api-operator should not have too many generations",
+    "Suite": "openshift-tests-upgrade",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -1129748,9 +1130692,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:ba351cc7bcbffa3363c731a9de7a2dd7",
+    "Name": "operators in in ns/openshift-cluster-api should not submit invalid apply statements",
+    "Suite": "openshift-tests-upgrade",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:ba351cc7bcbffa3363c731a9de7a2dd7",
     "Name": "operators in in ns/openshift-cluster-api should not submit invalid apply statements",
     "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:e949a6d5c6d7f385d550a435ad86aa64",
+    "Name": "operators in in ns/openshift-cluster-api-operator should not submit invalid apply statements",
+    "Suite": "openshift-tests-upgrade",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -1139092,9 +1140068,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:a9d682644b5bfcda8df652f916649d13",
+    "Name": "users in ns/openshift-cluster-api must not produce too many applies",
+    "Suite": "openshift-tests-upgrade",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:a9d682644b5bfcda8df652f916649d13",
     "Name": "users in ns/openshift-cluster-api must not produce too many applies",
     "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:ad5370f41f23a88c9675292f057c7834",
+    "Name": "users in ns/openshift-cluster-api must not produce too many invalid \"apply\" requests",
+    "Suite": "openshift-tests-upgrade",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -1139124,9 +1140132,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:3d721aa903adba3f5238318b8812e612",
+    "Name": "users in ns/openshift-cluster-api must not produce too many invalid \"create\" requests",
+    "Suite": "openshift-tests-upgrade",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:3d721aa903adba3f5238318b8812e612",
     "Name": "users in ns/openshift-cluster-api must not produce too many invalid \"create\" requests",
     "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:4d7246f52568549992a854bb682d0ca2",
+    "Name": "users in ns/openshift-cluster-api must not produce too many invalid \"patch\" requests",
+    "Suite": "openshift-tests-upgrade",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -1139156,9 +1140196,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:de8921e4d7a4dec6337386561b0d3e11",
+    "Name": "users in ns/openshift-cluster-api must not produce too many invalid \"update\" requests",
+    "Suite": "openshift-tests-upgrade",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:de8921e4d7a4dec6337386561b0d3e11",
     "Name": "users in ns/openshift-cluster-api must not produce too many invalid \"update\" requests",
     "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:0b7a202cf349bfc9471a198196fd12ca",
+    "Name": "users in ns/openshift-cluster-api-operator must not produce too many applies",
+    "Suite": "openshift-tests-upgrade",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -1139188,9 +1140260,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:cba8561bf024f4b0f1da61650582b8f3",
+    "Name": "users in ns/openshift-cluster-api-operator must not produce too many invalid \"apply\" requests",
+    "Suite": "openshift-tests-upgrade",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:cba8561bf024f4b0f1da61650582b8f3",
     "Name": "users in ns/openshift-cluster-api-operator must not produce too many invalid \"apply\" requests",
     "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:735bfa4bd0b1135cd2ea05adccf8d3ab",
+    "Name": "users in ns/openshift-cluster-api-operator must not produce too many invalid \"create\" requests",
+    "Suite": "openshift-tests-upgrade",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -1139220,9 +1140324,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:411880b5af04aced55384c3bcf90a7e9",
+    "Name": "users in ns/openshift-cluster-api-operator must not produce too many invalid \"patch\" requests",
+    "Suite": "openshift-tests-upgrade",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:411880b5af04aced55384c3bcf90a7e9",
     "Name": "users in ns/openshift-cluster-api-operator must not produce too many invalid \"patch\" requests",
     "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests-upgrade:b1e0d313d698cee85a36aad333049221",
+    "Name": "users in ns/openshift-cluster-api-operator must not produce too many invalid \"update\" requests",
+    "Suite": "openshift-tests-upgrade",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
