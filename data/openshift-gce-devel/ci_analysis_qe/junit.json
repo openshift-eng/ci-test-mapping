@@ -48836,10 +48836,6 @@
     "Suite": "tests/e2e/smoke-init-containers"
   },
   {
-    "Name": "smoke-ip-families-policies",
-    "Suite": "tests/e2e/smoke-ip-families"
-  },
-  {
     "Name": "smoke-pod-annotations",
     "Suite": "tests/e2e/smoke-pod-annotations"
   },

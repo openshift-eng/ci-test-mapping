@@ -1121588,9 +1121588,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ODF--OPP--odf-health:9135fc1c8bc713259f034ff0c95b8592",
+    "Name": "ceph-health-detail",
+    "Suite": "lp-interop--ODF--OPP--odf-health",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ODF",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "LP--ODF",
+    "JIRAComponentID": "14867"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--OPP--odf-health:a12fcdfe4ff57d4323848aa21503b2e3",
     "Name": "cephcluster-health",
     "Suite": "lp-interop--OPP--odf-health",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ODF",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "LP--ODF",
+    "JIRAComponentID": "14867"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ODF--OPP--odf-health:a12fcdfe4ff57d4323848aa21503b2e3",
+    "Name": "cephcluster-health",
+    "Suite": "lp-interop--ODF--OPP--odf-health",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -1122535,6 +1122567,22 @@
     "ID": "lp-interop--OPP--odf-health:78e4786a2b1e586c35b885ce1d999bbf",
     "Name": "noobaa-s3-functional",
     "Suite": "lp-interop--OPP--odf-health",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ODF",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "LP--ODF",
+    "JIRAComponentID": "14867"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ODF--OPP--odf-health:78e4786a2b1e586c35b885ce1d999bbf",
+    "Name": "noobaa-s3-functional",
+    "Suite": "lp-interop--ODF--OPP--odf-health",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -1129220,6 +1129268,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ODF--OPP--odf-health:eaff25e8097b07f96021e9ebfdc8a70a",
+    "Name": "odf-csv-phase",
+    "Suite": "lp-interop--ODF--OPP--odf-health",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ODF",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "LP--ODF",
+    "JIRAComponentID": "14867"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--OPP--acm-obs-odf:5481a9c540da48470930a3d0952907e8",
     "Name": "odf-storage-ready",
     "Suite": "lp-interop--OPP--acm-obs-odf",
@@ -1133588,9 +1133652,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ODF--OPP--odf-health:a4b86fecd945d89145f6d0e044c0dfce",
+    "Name": "pvc-provision-cephfs",
+    "Suite": "lp-interop--ODF--OPP--odf-health",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ODF",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "LP--ODF",
+    "JIRAComponentID": "14867"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--OPP--odf-health:e46274d6f6c73c22cfe67296e7a8a6a5",
     "Name": "pvc-provision-rbd",
     "Suite": "lp-interop--OPP--odf-health",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ODF",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "LP--ODF",
+    "JIRAComponentID": "14867"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ODF--OPP--odf-health:e46274d6f6c73c22cfe67296e7a8a6a5",
+    "Name": "pvc-provision-rbd",
+    "Suite": "lp-interop--ODF--OPP--odf-health",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -1133732,9 +1133828,41 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ODF--OPP--odf-health:7a056fb088024f2867765c40394e6e25",
+    "Name": "storageclasses-available",
+    "Suite": "lp-interop--ODF--OPP--odf-health",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ODF",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "LP--ODF",
+    "JIRAComponentID": "14867"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--OPP--odf-health:efa864b1cc63e438dea6d1c82602afe2",
     "Name": "storagecluster-ready",
     "Suite": "lp-interop--OPP--odf-health",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ODF",
+    "Capabilities": [
+      "OPP"
+    ],
+    "JIRAComponent": "LP--ODF",
+    "JIRAComponentID": "14867"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ODF--OPP--odf-health:efa864b1cc63e438dea6d1c82602afe2",
+    "Name": "storagecluster-ready",
+    "Suite": "lp-interop--ODF--OPP--odf-health",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,

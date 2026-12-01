@@ -277868,8 +277868,16 @@
     "Suite": "lp-interop--OPP--odf-health"
   },
   {
+    "Name": "ceph-health-detail",
+    "Suite": "lp-interop--ODF--OPP--odf-health"
+  },
+  {
     "Name": "cephcluster-health",
     "Suite": "lp-interop--OPP--odf-health"
+  },
+  {
+    "Name": "cephcluster-health",
+    "Suite": "lp-interop--ODF--OPP--odf-health"
   },
   {
     "Name": "cluster-api-reachable",
@@ -278106,6 +278114,10 @@
   {
     "Name": "noobaa-s3-functional",
     "Suite": "lp-interop--OPP--odf-health"
+  },
+  {
+    "Name": "noobaa-s3-functional",
+    "Suite": "lp-interop--ODF--OPP--odf-health"
   },
   {
     "Name": "obc-bound",
@@ -279776,6 +279788,10 @@
     "Suite": "lp-interop--OPP--odf-health"
   },
   {
+    "Name": "odf-csv-phase",
+    "Suite": "lp-interop--ODF--OPP--odf-health"
+  },
+  {
     "Name": "odf-storage-ready",
     "Suite": "lp-interop--OPP--acm-obs-odf"
   },
@@ -280868,8 +280884,16 @@
     "Suite": "lp-interop--OPP--odf-health"
   },
   {
+    "Name": "pvc-provision-cephfs",
+    "Suite": "lp-interop--ODF--OPP--odf-health"
+  },
+  {
     "Name": "pvc-provision-rbd",
     "Suite": "lp-interop--OPP--odf-health"
+  },
+  {
+    "Name": "pvc-provision-rbd",
+    "Suite": "lp-interop--ODF--OPP--odf-health"
   },
   {
     "Name": "pvc-scenario",
@@ -280904,8 +280928,16 @@
     "Suite": "lp-interop--OPP--odf-health"
   },
   {
+    "Name": "storageclasses-available",
+    "Suite": "lp-interop--ODF--OPP--odf-health"
+  },
+  {
     "Name": "storagecluster-ready",
     "Suite": "lp-interop--OPP--odf-health"
+  },
+  {
+    "Name": "storagecluster-ready",
+    "Suite": "lp-interop--ODF--OPP--odf-health"
   },
   {
     "Name": "syn-flood",

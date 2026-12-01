@@ -195368,22 +195368,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "tests/e2e/smoke-ip-families:552a0642a37eb31998c8f6c07e3343d8",
-    "Name": "smoke-ip-families-policies",
-    "Suite": "tests/e2e/smoke-ip-families",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "tests/e2e/smoke-pod-annotations:6a8c5ce1567500d37c6a7573d02d1407",
     "Name": "smoke-pod-annotations",
     "Suite": "tests/e2e/smoke-pod-annotations",
