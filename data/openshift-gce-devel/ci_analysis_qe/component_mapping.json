@@ -153275,22 +153275,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Network_Observability:6f33666deb35defed9637d536463c0d1",
-    "Name": "OCP-81410:aramesha:Network_Observability:[sig-netobserv] Network_Observability NetObserv with eBPF manager [Serial][Slow]",
-    "Suite": "Network_Observability",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / NetObserv",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / NetObserv",
-    "JIRAComponentID": "14957"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Network_Observability:0d13ca1f82cc1a15b812ba0b3daee03a",
     "Name": "OCP-81410:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki NetObserv with eBPF manager [Serial][Slow]",
     "Suite": "Network_Observability",
@@ -153511,22 +153495,6 @@
     ],
     "JIRAComponent": "cert-manager",
     "JIRAComponentID": "14833"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Network_Observability:1d62e575f6076e01ea2fdde0acee5c8b",
-    "Name": "OCP-81677:aramesha:Network_Observability:[sig-netobserv] Network_Observability Validate UDN with NetObserv [Serial]",
-    "Suite": "Network_Observability",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / NetObserv",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / NetObserv",
-    "JIRAComponentID": "14957"
   },
   {
     "APIVersion": "v1",
@@ -156377,22 +156345,6 @@
     ],
     "JIRAComponent": "HyperShift",
     "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Network_Observability:6cbbdf7861d8a4d08efe2288664ac174",
-    "Name": "OCP-85887:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify UDN with VMs [Disruptive] [Serial][Slow]",
-    "Suite": "Network_Observability",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / NetObserv",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / NetObserv",
-    "JIRAComponentID": "14957"
   },
   {
     "APIVersion": "v1",
@@ -188202,22 +188154,6 @@
     "Kind": "TestOwnership",
     "ID": "Overall CI (test step):ef0af1c8e30342492e44e7a3376c823e",
     "Name": "ipi-conf-network-c2s",
-    "Suite": "Overall CI (test step)",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Overall CI (test step):d99a2a180b65951de8a79e58b3056bac",
-    "Name": "ipi-conf-network-mtu",
     "Suite": "Overall CI (test step)",
     "Product": "OpenShift",
     "Priority": 0,
