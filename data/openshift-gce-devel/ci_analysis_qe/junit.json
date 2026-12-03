@@ -38316,10 +38316,6 @@
     "Suite": "MCO"
   },
   {
-    "Name": "OCP-81410:aramesha:Network_Observability:[sig-netobserv] Network_Observability NetObserv with eBPF manager [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-81410:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki NetObserv with eBPF manager [Serial][Slow]",
     "Suite": "Network_Observability"
   },
@@ -38374,10 +38370,6 @@
   {
     "Name": "OCP-81666:jitli:OAP:[sig-oap] OAP eso Check ESO decoding strategies",
     "Suite": "OAP"
-  },
-  {
-    "Name": "OCP-81677:aramesha:Network_Observability:[sig-netobserv] Network_Observability Validate UDN with NetObserv [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-81677:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Validate UDN with NetObserv [Serial]",
@@ -39090,10 +39082,6 @@
   {
     "Name": "OCP-85848:lgao:Hypershift:[sig-hypershift] Hypershift Hypershift-nodes created before additional-pull-secret get updates by strategy [Serial]",
     "Suite": "Hypershift"
-  },
-  {
-    "Name": "OCP-85887:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify UDN with VMs [Disruptive] [Serial][Slow]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-85887:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with VMs Verify UDN with VMs [Disruptive] [Serial][Slow]",
@@ -47045,10 +47033,6 @@
   },
   {
     "Name": "ipi-conf-network-c2s",
-    "Suite": "Overall CI (test step)"
-  },
-  {
-    "Name": "ipi-conf-network-mtu",
     "Suite": "Overall CI (test step)"
   },
   {
