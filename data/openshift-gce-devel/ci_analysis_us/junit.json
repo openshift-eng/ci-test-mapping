@@ -29136,6 +29136,10 @@
     "Suite": "Serverless-lp-interop"
   },
   {
+    "Name": "TestBrokerConformance/Prerequisite/#00/Setup/install_broker_\"broker-ggrogged\"",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestBrokerConformance/Prerequisite/#00/Setup/install_broker_\"broker-gpydjvzx\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -32488,6 +32492,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestBrokerSupportsAuthZ/Prerequisite/#00/Setup/install_broker_\"broker-cxdobdfk\"",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestBrokerSupportsAuthZ/Prerequisite/#00/Setup/install_broker_\"broker-cydrjqkv\"",
     "Suite": "Serverless-lp-interop"
   },
@@ -33929,6 +33937,10 @@
   },
   {
     "Name": "TestBrokerSupportsOIDC/Prerequisite/#00/Setup/install_broker_\"broker-eyookvqo\"",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
+    "Name": "TestBrokerSupportsOIDC/Prerequisite/#00/Setup/install_broker_\"broker-eyvqqiit\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
@@ -36360,6 +36372,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/eventinge2erekt"
   },
   {
+    "Name": "TestChannelBasedBrokerToKsvc/Prerequisite/#00/Setup/install_broker_\"broker-hijqssmt\"",
+    "Suite": "lp-ocp-compat--Serverless--test/eventinge2erekt"
+  },
+  {
     "Name": "TestChannelBasedBrokerToKsvc/Prerequisite/#00/Setup/install_broker_\"broker-hjsttaci\"",
     "Suite": "lp-ocp-compat--Serverless--test/eventinge2erekt"
   },
@@ -36509,6 +36525,10 @@
   },
   {
     "Name": "TestChannelBasedBrokerToKsvc/Prerequisite/#00/Setup/install_broker_\"broker-lxaibgzw\"",
+    "Suite": "lp-ocp-compat--Serverless--test/eventinge2erekt"
+  },
+  {
+    "Name": "TestChannelBasedBrokerToKsvc/Prerequisite/#00/Setup/install_broker_\"broker-lxfgazfi\"",
     "Suite": "lp-ocp-compat--Serverless--test/eventinge2erekt"
   },
   {
@@ -39398,6 +39418,10 @@
   {
     "Name": "TestChannelWithBackingKafkaChannelSupportsAuthZ/Prerequisite/Channel_goes_ready./Setup/install_a_Channel_named_\"channel-roushwon\"",
     "Suite": "Serverless-lp-interop"
+  },
+  {
+    "Name": "TestChannelWithBackingKafkaChannelSupportsAuthZ/Prerequisite/Channel_goes_ready./Setup/install_a_Channel_named_\"channel-rqfqhzpg\"",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new_channel"
   },
   {
     "Name": "TestChannelWithBackingKafkaChannelSupportsAuthZ/Prerequisite/Channel_goes_ready./Setup/install_a_Channel_named_\"channel-rtohrrta\"",
@@ -47368,6 +47392,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new_channel"
   },
   {
+    "Name": "TestKafkaChannelOIDC/Prerequisite/ChannelImpl_goes_ready./Setup/install_a_KafkaChannel_named_\"kafka-channel-gkfsqzbu\"",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new_channel"
+  },
+  {
     "Name": "TestKafkaChannelOIDC/Prerequisite/ChannelImpl_goes_ready./Setup/install_a_KafkaChannel_named_\"kafka-channel-gmjehnyl\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new_channel"
   },
@@ -49040,6 +49068,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new_channel"
   },
   {
+    "Name": "TestKafkaChannelSupportsAuthZ/Prerequisite/ChannelImpl_goes_ready./Setup/install_a_KafkaChannel_named_\"kafkachannel-pnoakgzc\"",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new_channel"
+  },
+  {
     "Name": "TestKafkaChannelSupportsAuthZ/Prerequisite/ChannelImpl_goes_ready./Setup/install_a_KafkaChannel_named_\"kafkachannel-poywputb\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new_channel"
   },
@@ -50161,6 +50193,10 @@
   },
   {
     "Name": "TestKafkaSinkSupportsAuthZ/Prerequisite#01/#00/Setup/install_KafkaSink_\"kafkasink-jyzyuosb\"",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
+    "Name": "TestKafkaSinkSupportsAuthZ/Prerequisite#01/#00/Setup/install_KafkaSink_\"kafkasink-kfadkhlr\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
@@ -51513,6 +51549,10 @@
   },
   {
     "Name": "TestKafkaSinkSupportsAuthZ/Prerequisite/#00/Setup/install_Topic_\"topic-wmhzarza\"",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
+    "Name": "TestKafkaSinkSupportsAuthZ/Prerequisite/#00/Setup/install_Topic_\"topic-wpjuxxor\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
@@ -52888,6 +52928,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestKafkaSinkSupportsOIDC/Prerequisite#01/#00/Setup/install_KafkaSink_\"kafkasink-wygrojnk\"",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestKafkaSinkSupportsOIDC/Prerequisite#01/#00/Setup/install_KafkaSink_\"kafkasink-xatriaer\"",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -53262,6 +53306,10 @@
   {
     "Name": "TestKafkaSinkSupportsOIDC/Prerequisite/#00/Setup/install_Topic_\"topic-fwyimupy\"",
     "Suite": "Serverless-lp-interop"
+  },
+  {
+    "Name": "TestKafkaSinkSupportsOIDC/Prerequisite/#00/Setup/install_Topic_\"topic-fxzzzhvf\"",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
     "Name": "TestKafkaSinkSupportsOIDC/Prerequisite/#00/Setup/install_Topic_\"topic-fyigkrzy\"",
@@ -60244,6 +60292,10 @@
     "Suite": "Serverless-lp-interop"
   },
   {
+    "Name": "TestNamespacedBrokerNamespaceDeletion/delete_namespace/Assert/wait_for_namespace_test-namespaced-broker-sjedslhx_to_be_deleted",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNamespacedBrokerNamespaceDeletion/delete_namespace/Assert/wait_for_namespace_test-namespaced-broker-soyqxvqb_to_be_deleted",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -61206,6 +61258,10 @@
   {
     "Name": "TestNamespacedBrokerNamespaceDeletion/delete_namespace/Setup/delete_namespace_test-namespaced-broker-sicqjtkv",
     "Suite": "Serverless-lp-interop"
+  },
+  {
+    "Name": "TestNamespacedBrokerNamespaceDeletion/delete_namespace/Setup/delete_namespace_test-namespaced-broker-sjedslhx",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
     "Name": "TestNamespacedBrokerNamespaceDeletion/delete_namespace/Setup/delete_namespace_test-namespaced-broker-soyqxvqb",
@@ -62194,6 +62250,10 @@
   {
     "Name": "TestNamespacedBrokerNamespaceDeletion/setup_namespace/Setup/install_namespace_test-namespaced-broker-sicqjtkv",
     "Suite": "Serverless-lp-interop"
+  },
+  {
+    "Name": "TestNamespacedBrokerNamespaceDeletion/setup_namespace/Setup/install_namespace_test-namespaced-broker-sjedslhx",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
     "Name": "TestNamespacedBrokerNamespaceDeletion/setup_namespace/Setup/install_namespace_test-namespaced-broker-soyqxvqb",
@@ -63256,6 +63316,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-elekixqq",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-emhxcolj",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -63389,6 +63453,10 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-fmiiuwlu",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-fmrthxsr",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
@@ -65124,6 +65192,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-rfessrop",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-rfvjisjx",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -65446,6 +65518,10 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-thuzbkka",
     "Suite": "Serverless-lp-interop"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-tjagfjsj",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AllFilterFeature/Requirement/Install_event_sender_sender-tkejatqb",
@@ -66917,6 +66993,10 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-cjwiofny",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-ckdalsxm",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
@@ -69452,6 +69532,10 @@
     "Suite": "Serverless-lp-interop"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-nwqkxxfm",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-nwtefssv",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -70340,6 +70424,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-sfnggpps",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-sfqxlada",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -70430,6 +70518,10 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-soskirov",
     "Suite": "Serverless-lp-interop"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-soxvkfmo",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-spnbgnnm",
@@ -70557,6 +70649,10 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-tgwjhfcz",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-thcraagq",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
@@ -71290,6 +71386,10 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-wvanquai",
     "Suite": "Serverless-lp-interop"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-wvcnqrzl",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/AnyFilterFeature/Requirement/Install_event_sender_sender-wvkxhsbd",
@@ -72772,6 +72872,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/CloudEvents_SQL_filter/Requirement/Install_event_sender_sender-jrzplouv",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/CloudEvents_SQL_filter/Requirement/Install_event_sender_sender-jstatpsb",
     "Suite": "Serverless-lp-interop"
   },
@@ -73238,6 +73342,10 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/CloudEvents_SQL_filter/Requirement/Install_event_sender_sender-qobepzqi",
     "Suite": "Serverless-lp-interop"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/CloudEvents_SQL_filter/Requirement/Install_event_sender_sender-qpgjnuyq",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/CloudEvents_SQL_filter/Requirement/Install_event_sender_sender-qqzclyeh",
@@ -74760,6 +74868,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Exact_filter/Requirement/Install_event_sender_sender-mbrcqjfh",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Exact_filter/Requirement/Install_event_sender_sender-mdfpzpep",
     "Suite": "Serverless-lp-interop"
   },
@@ -75181,6 +75293,10 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Exact_filter/Requirement/Install_event_sender_sender-rocfwjjw",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Exact_filter/Requirement/Install_event_sender_sender-rqvgeeim",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
@@ -77320,6 +77436,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/FilterAttributeWithEmptyFiltersFeature/Requirement/Install_event_sender_sender-utzbamnj",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/FilterAttributeWithEmptyFiltersFeature/Requirement/Install_event_sender_sender-uvkigzlf",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -77701,6 +77821,10 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/FilterAttributeWithEmptyFiltersFeature/Requirement/Install_event_sender_sender-zxsqrbwh",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/FilterAttributeWithEmptyFiltersFeature/Requirement/Install_event_sender_sender-zyyykvhc",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
@@ -78792,6 +78916,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/FiltersOverrideAttributeFilterFeature/Requirement/Install_event_sender_sender-oxjpaxrd",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/FiltersOverrideAttributeFilterFeature/Requirement/Install_event_sender_sender-oydsrywc",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -78906,6 +79034,10 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/FiltersOverrideAttributeFilterFeature/Requirement/Install_event_sender_sender-qnizipxd",
     "Suite": "Serverless-lp-interop"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/FiltersOverrideAttributeFilterFeature/Requirement/Install_event_sender_sender-qqvvwdgl",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/FiltersOverrideAttributeFilterFeature/Requirement/Install_event_sender_sender-qsplaqrq",
@@ -80176,6 +80308,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MissingAttributesFeature/Requirement/Install_event_sender_sender-hjonqiyq",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MissingAttributesFeature/Requirement/Install_event_sender_sender-hlelvdxt",
     "Suite": "Serverless-lp-interop"
   },
@@ -80749,6 +80885,10 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MissingAttributesFeature/Requirement/Install_event_sender_sender-plnjfrdq",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MissingAttributesFeature/Requirement/Install_event_sender_sender-pnafhhhl",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
@@ -83404,6 +83544,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-mjkvnxbu",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-mjlvynod",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -83956,6 +84100,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-pwgigcgk",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-pwvugsyc",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -84368,6 +84516,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-tizcgzhu",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-tizecnhp",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -84469,6 +84621,10 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-uezakzlu",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleFiltersFeature/Requirement/Install_event_sender_sender-ufcjbcqz",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
@@ -85469,6 +85625,10 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-agkemqhe",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-aglkwfrg",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
@@ -87140,6 +87300,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-fvopbsis",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-fvyqqfva",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -87988,6 +88152,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-ixwsrkcp",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-iynvocmk",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -88197,6 +88365,10 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-jpwpjcvz",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-jqfflusy",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
@@ -90528,6 +90700,10 @@
     "Suite": "Serverless-lp-interop"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-rvdwjoqs",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-rvouzgai",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -91400,6 +91576,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-vgyahpum",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-vhfusnzx",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -91542,6 +91722,10 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-vwnkklsq",
     "Suite": "Serverless-lp-interop"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-vwohfggt",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-vwuxuhee",
@@ -92560,6 +92744,10 @@
     "Suite": "Serverless-lp-interop"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-zdfmalrn",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/MultipleTriggersAndSinksFeature/Requirement/Install_event_sender_sender-zeaeufdl",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -93161,6 +93349,10 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Prefix_filter/Requirement/Install_event_sender_sender-epfaiygk",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Prefix_filter/Requirement/Install_event_sender_sender-equaapvf",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
@@ -94318,6 +94510,10 @@
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Prefix_filter/Requirement/Install_event_sender_sender-tuipvewg",
     "Suite": "Serverless-lp-interop"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Prefix_filter/Requirement/Install_event_sender_sender-txjewxvy",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Prefix_filter/Requirement/Install_event_sender_sender-tybllnrz",
@@ -96052,6 +96248,10 @@
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Suffix_filter/Requirement/Install_event_sender_sender-shbivcsn",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Suffix_filter/Requirement/Install_event_sender_sender-sigoyjgc",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
@@ -96369,6 +96569,10 @@
   },
   {
     "Name": "TestNewTriggerFilters/New_Trigger_Filters/Suffix_filter/Requirement/Install_event_sender_sender-wrolqalj",
+    "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
+  },
+  {
+    "Name": "TestNewTriggerFilters/New_Trigger_Filters/Suffix_filter/Requirement/Install_event_sender_sender-wrvlgwjb",
     "Suite": "lp-ocp-compat--Serverless--test/e2e_new"
   },
   {
@@ -110028,6 +110232,62 @@
     "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
   },
   {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.30.8 when IstioCNI becomes unhealthy should make IstioRevision show IstioCNINotHealthy [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.30.8 when IstioCNI becomes unhealthy should make IstioRevision show IstioCNINotHealthy [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.30.8 when IstioCNI is created should transition from IstioCNINotFound to ZTunnelNotFound [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.30.8 when IstioCNI is created should transition from IstioCNINotFound to ZTunnelNotFound [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.30.8 when IstioRevision with ambient profile is created before IstioCNI exists should show IstioCNINotFound reason in DependenciesHealthy condition [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.30.8 when IstioRevision with ambient profile is created before IstioCNI exists should show IstioCNINotFound reason in DependenciesHealthy condition [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.30.8 when ZTunnel becomes unhealthy should make IstioRevision show ZTunnelNotHealthy [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.30.8 when ZTunnel becomes unhealthy should make IstioRevision show ZTunnelNotHealthy [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.30.8 when ZTunnel is created should make DependenciesHealthy condition True [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.30.8 when ZTunnel is created should make DependenciesHealthy condition True [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.30.8 when ZTunnel is created should make IstioRevision Ready [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.30.8 when ZTunnel is created should make IstioRevision Ready [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.30.8 when dependencies are restored should make IstioRevision healthy again [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.30.8 when dependencies are restored should make IstioRevision healthy again [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
     "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.1 when IstioCNI becomes unhealthy should make IstioRevision show IstioCNINotHealthy [ambient, ambient-dependency]",
     "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
   },
@@ -110081,6 +110341,62 @@
   },
   {
     "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.1 when dependencies are restored should make IstioRevision healthy again [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.4 when IstioCNI becomes unhealthy should make IstioRevision show IstioCNINotHealthy [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.4 when IstioCNI becomes unhealthy should make IstioRevision show IstioCNINotHealthy [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.4 when IstioCNI is created should transition from IstioCNINotFound to ZTunnelNotFound [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.4 when IstioCNI is created should transition from IstioCNINotFound to ZTunnelNotFound [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.4 when IstioRevision with ambient profile is created before IstioCNI exists should show IstioCNINotFound reason in DependenciesHealthy condition [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.4 when IstioRevision with ambient profile is created before IstioCNI exists should show IstioCNINotFound reason in DependenciesHealthy condition [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.4 when ZTunnel becomes unhealthy should make IstioRevision show ZTunnelNotHealthy [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.4 when ZTunnel becomes unhealthy should make IstioRevision show ZTunnelNotHealthy [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.4 when ZTunnel is created should make DependenciesHealthy condition True [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.4 when ZTunnel is created should make DependenciesHealthy condition True [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.4 when ZTunnel is created should make IstioRevision Ready [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.4 when ZTunnel is created should make IstioRevision Ready [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.4 when dependencies are restored should make IstioRevision healthy again [ambient, ambient-dependency]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Dependency Management Dependency Detection and Health Propagation Istio version 1.31.4 when dependencies are restored should make IstioRevision healthy again [ambient, ambient-dependency]",
     "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
   },
   {
@@ -110880,6 +111196,110 @@
     "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
   },
   {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when Istio version is updated should reconcile and remain Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when Istio version is updated should reconcile and remain Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when Istio version is updated should update the istiod deployment [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when Istio version is updated should update the istiod deployment [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when IstioCNI version is updated should reconcile and remain Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when IstioCNI version is updated should reconcile and remain Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when IstioCNI version is updated should update the DaemonSet [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when IstioCNI version is updated should update the DaemonSet [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when IstioCNI version is updated workloads maintain connectivity after IstioCNI update [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when IstioCNI version is updated workloads maintain connectivity after IstioCNI update [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when ZTunnel version is updated should reconcile and remain Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when ZTunnel version is updated should reconcile and remain Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when ZTunnel version is updated should update the DaemonSet [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when ZTunnel version is updated should update the DaemonSet [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when ZTunnel version is updated workloads have connectivity and use new ZTunnel version [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when ZTunnel version is updated workloads have connectivity and use new ZTunnel version [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when all components are created with base version should have Istio Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when all components are created with base version should have Istio Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when all components are created with base version should have IstioCNI Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when all components are created with base version should have IstioCNI Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when all components are created with base version should have ZTunnel Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when all components are created with base version should have ZTunnel Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when all components are created with base version should have istiod deployment running [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when all components are created with base version should have istiod deployment running [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when workloads are deployed in ambient mode should have connectivity with base version components [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle In-Place Updates Updating from 1.30.8 to 1.31.4 when workloads are deployed in ambient mode should have connectivity with base version components [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
     "Name": "[It] Ambient Update \u0026 Lifecycle Lifecycle Transitions Spec changes and finalizers when CR is deleted should cleanup resources when deleted [ambient, update, slow]",
     "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
   },
@@ -111165,6 +111585,78 @@
   },
   {
     "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.5 to 1.31.1 when workloads are deployed in ambient mode should have connectivity [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when Istio CR is created with base version (default revision) should become Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when Istio CR is created with base version (default revision) should become Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when Istio CR is created with base version (default revision) should make ZTunnel Ready now that istiod is running [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when Istio CR is created with base version (default revision) should make ZTunnel Ready now that istiod is running [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when canary IstioRevision is created with new version connectivity works with both revisions present [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when canary IstioRevision is created with new version connectivity works with both revisions present [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when canary IstioRevision is created with new version should become Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when canary IstioRevision is created with new version should become Ready [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when canary IstioRevision is created with new version should coexist with default revision [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when canary IstioRevision is created with new version should coexist with default revision [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when shared dependencies are verified should have IstioCNI and ZTunnel at base version [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when shared dependencies are verified should have IstioCNI and ZTunnel at base version [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when shared dependencies are verified should have only one IstioCNI DaemonSet [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when shared dependencies are verified should have only one IstioCNI DaemonSet [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when shared dependencies are verified should have only one ZTunnel DaemonSet [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when shared dependencies are verified should have only one ZTunnel DaemonSet [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when workloads are deployed in ambient mode should have connectivity [ambient, update, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient Update \u0026 Lifecycle Revision-Based Updates Canary update from 1.30.8 to 1.31.4 when workloads are deployed in ambient mode should have connectivity [ambient, update, slow]",
     "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
   },
   {
@@ -112788,6 +113280,150 @@
     "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
   },
   {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when sample apps are deployed in the cluster can access the httpbin service from the sleep pod [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when sample apps are deployed in the cluster can access the httpbin service from the sleep pod [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when sample apps are deployed in the cluster has the ztunnel proxy sockets configured in the pod network namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when sample apps are deployed in the cluster has the ztunnel proxy sockets configured in the pod network namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when sample apps are deployed in the cluster updates the status of pods to Running [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when sample apps are deployed in the cluster updates the status of pods to Running [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the Istio CR is deleted removes everything from the namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the Istio CR is deleted removes everything from the namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the IstioCNI CR is deleted removes everything from the CNI namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the IstioCNI CR is deleted removes everything from the CNI namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ZTunnel CR is deleted removes everything from the ztunnel namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ZTunnel CR is deleted removes everything from the ztunnel namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed deploys istiod [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed deploys istiod [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed deploys the CNI DaemonSet [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed deploys the CNI DaemonSet [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed deploys the ZTunnel DaemonSet [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed deploys the ZTunnel DaemonSet [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed has istiod with appropriate env variables set [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed has istiod with appropriate env variables set [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed has ztunnel running with appropriate env variables set [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed has ztunnel running with appropriate env variables set [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed updates the Istio CR status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed updates the Istio CR status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed updates the Istio CR status to Reconciled [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed updates the Istio CR status to Reconciled [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed updates the IstioCNI CR status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed updates the IstioCNI CR status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed updates the IstioRevision status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed updates the IstioRevision status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed updates the ZTunnel CR status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed updates the ZTunnel CR status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed uses the configured values in the istio-cni-config config map [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed uses the configured values in the istio-cni-config config map [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed uses the correct image [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.30.8 when the ambient components are deployed uses the correct image [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
     "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.1 when sample apps are deployed in the cluster can access the httpbin service from the sleep pod [smoke, ambient]",
     "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
   },
@@ -112929,6 +113565,150 @@
   },
   {
     "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.1 when the ambient components are deployed uses the correct image [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when sample apps are deployed in the cluster can access the httpbin service from the sleep pod [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when sample apps are deployed in the cluster can access the httpbin service from the sleep pod [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when sample apps are deployed in the cluster has the ztunnel proxy sockets configured in the pod network namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when sample apps are deployed in the cluster has the ztunnel proxy sockets configured in the pod network namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when sample apps are deployed in the cluster updates the status of pods to Running [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when sample apps are deployed in the cluster updates the status of pods to Running [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the Istio CR is deleted removes everything from the namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the Istio CR is deleted removes everything from the namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the IstioCNI CR is deleted removes everything from the CNI namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the IstioCNI CR is deleted removes everything from the CNI namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ZTunnel CR is deleted removes everything from the ztunnel namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ZTunnel CR is deleted removes everything from the ztunnel namespace [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed deploys istiod [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed deploys istiod [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed deploys the CNI DaemonSet [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed deploys the CNI DaemonSet [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed deploys the ZTunnel DaemonSet [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed deploys the ZTunnel DaemonSet [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed has istiod with appropriate env variables set [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed has istiod with appropriate env variables set [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed has ztunnel running with appropriate env variables set [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed has ztunnel running with appropriate env variables set [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed updates the Istio CR status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed updates the Istio CR status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed updates the Istio CR status to Reconciled [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed updates the Istio CR status to Reconciled [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed updates the IstioCNI CR status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed updates the IstioCNI CR status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed updates the IstioRevision status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed updates the IstioRevision status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed updates the ZTunnel CR status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed updates the ZTunnel CR status to Ready [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed uses the configured values in the istio-cni-config config map [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed uses the configured values in the istio-cni-config config map [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed uses the correct image [smoke, ambient]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Ambient configuration  for supported versions Istio version 1.31.4 when the ambient components are deployed uses the correct image [smoke, ambient]",
     "Suite": "lp-ocp-compat--ServiceMesh--Ambient Test Suite"
   },
   {
@@ -114864,6 +115644,222 @@
     "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
   },
   {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when custom resource for the IstioCSR is created has IstioCSR pods running [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when custom resource for the IstioCSR is created has IstioCSR pods running [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when root CA issuer for the IstioCSR agent is created creates certificate Issuer [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when root CA issuer for the IstioCSR agent is created creates certificate Issuer [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when sample apps are deployed in the cluster can access the httpbin service from the sleep pod [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when sample apps are deployed in the cluster can access the httpbin service from the sleep pod [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when sample apps are deployed in the cluster has the ztunnel proxy sockets configured in the pod network namespace [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when sample apps are deployed in the cluster has the ztunnel proxy sockets configured in the pod network namespace [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when sample apps are deployed in the cluster updates the status of pods to Running [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when sample apps are deployed in the cluster updates the status of pods to Running [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when sample apps are deployed in the cluster waits for sample pods to be ready [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when sample apps are deployed in the cluster waits for sample pods to be ready [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Cert Manager Operator is deployed should have subscription created successfully [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Cert Manager Operator is deployed should have subscription created successfully [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Cert Manager Operator is deployed verifies all cert-manager pods are Ready [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Cert Manager Operator is deployed verifies all cert-manager pods are Ready [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Cert Manager Operator is deployed waits for the operator deployment to be created by OLM [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Cert Manager Operator is deployed waits for the operator deployment to be created by OLM [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is created deploys istiod [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is created deploys istiod [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is created doesn't continuously reconcile the Istio CR [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is created doesn't continuously reconcile the Istio CR [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is created updates the Istio CR status to Ready [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is created updates the Istio CR status to Ready [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is created with ambient profile deploys istiod [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is created with ambient profile deploys istiod [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is created with ambient profile has istiod with appropriate env variables set [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is created with ambient profile has istiod with appropriate env variables set [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is created with ambient profile updates the Istio CR status to Ready [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is created with ambient profile updates the Istio CR status to Ready [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is created with ambient profile updates the Istio CR status to Reconciled [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is created with ambient profile updates the Istio CR status to Reconciled [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is deleted removes everything from the namespace [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the Istio CR is deleted removes everything from the namespace [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the IstioCNI CR is created doesn't continuously reconcile the IstioCNI CR [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the IstioCNI CR is created doesn't continuously reconcile the IstioCNI CR [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the IstioCNI CR is created updates the status to Ready [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the IstioCNI CR is created updates the status to Ready [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the IstioCNI CR is created with ambient profile deploys the CNI DaemonSet [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the IstioCNI CR is created with ambient profile deploys the CNI DaemonSet [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the IstioCNI CR is created with ambient profile uses the configured values in the istio-cni-config config map [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the IstioCNI CR is created with ambient profile uses the configured values in the istio-cni-config config map [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the IstioCNI CR is deleted removes everything from the CNI namespace [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the IstioCNI CR is deleted removes everything from the CNI namespace [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the IstioCSR is deleted removes cert-manager-istio-csr resources from the cluster [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the IstioCSR is deleted removes cert-manager-istio-csr resources from the cluster [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the ZTunnel CR is created deploys the ZTunnel DaemonSet [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the ZTunnel CR is created deploys the ZTunnel DaemonSet [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the ZTunnel CR is created has ztunnel running with appropriate env variables set [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the ZTunnel CR is created has ztunnel running with appropriate env variables set [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the cert-manager-operator resources are deleted removes operatorgroup from the cert-manager-operator namespace [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the cert-manager-operator resources are deleted removes operatorgroup from the cert-manager-operator namespace [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the cert-manager-operator resources are deleted removes subscription from the cert-manager-operator namespace [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Cert-manager Installation Istio version: v1.31.4 when the cert-manager-operator resources are deleted removes subscription from the cert-manager-operator namespace [smoke, cert-manager, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Cert Manager Test Suite"
+  },
+  {
     "Name": "[It] Cluster API AWS MachineSet should be able to run a machine using KMS keys [capi, disruptive, qe-only]",
     "Suite": "Machine Suite"
   },
@@ -116540,6 +117536,118 @@
     "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
   },
   {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when sample pod is deployed has sidecars with the correct istio version [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when sample pod is deployed has sidecars with the correct istio version [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when sample pod is deployed updates the pods status to Running [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when sample pod is deployed updates the pods status to Running [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the Istio CR is created deploys istiod [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the Istio CR is created deploys istiod [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the Istio CR is created doesn't continuously reconcile the Istio CR [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the Istio CR is created doesn't continuously reconcile the Istio CR [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the Istio CR is created updates the Istio CR status to Ready [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the Istio CR is created updates the Istio CR status to Ready [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the Istio CR is created updates the Istio CR status to Reconciled [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the Istio CR is created updates the Istio CR status to Reconciled [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the Istio CR is created uses the correct image [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the Istio CR is created uses the correct image [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the Istio CR is deleted removes everything from the namespace [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the Istio CR is deleted removes everything from the namespace [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the IstioCNI CR is created deploys the CNI DaemonSet [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the IstioCNI CR is created deploys the CNI DaemonSet [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the IstioCNI CR is created doesn't continuously reconcile the IstioCNI CR [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the IstioCNI CR is created doesn't continuously reconcile the IstioCNI CR [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the IstioCNI CR is created updates the status to Ready [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the IstioCNI CR is created updates the status to Ready [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the IstioCNI CR is created updates the status to Reconciled [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the IstioCNI CR is created updates the status to Reconciled [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the IstioCNI CR is created uses the correct image [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the IstioCNI CR is created uses the correct image [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the IstioCNI CR is deleted removes everything from the CNI namespace [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.30.8 when the IstioCNI CR is deleted removes everything from the CNI namespace [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
     "Name": "[It] Control Plane Installation given Istio version v1.31.1 when sample pod is deployed has sidecars with the correct istio version [smoke, control-plane, sidecar]",
     "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
   },
@@ -116652,6 +117760,118 @@
     "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
   },
   {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when sample pod is deployed has sidecars with the correct istio version [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when sample pod is deployed has sidecars with the correct istio version [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when sample pod is deployed updates the pods status to Running [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when sample pod is deployed updates the pods status to Running [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the Istio CR is created deploys istiod [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the Istio CR is created deploys istiod [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the Istio CR is created doesn't continuously reconcile the Istio CR [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the Istio CR is created doesn't continuously reconcile the Istio CR [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the Istio CR is created updates the Istio CR status to Ready [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the Istio CR is created updates the Istio CR status to Ready [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the Istio CR is created updates the Istio CR status to Reconciled [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the Istio CR is created updates the Istio CR status to Reconciled [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the Istio CR is created uses the correct image [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the Istio CR is created uses the correct image [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the Istio CR is deleted removes everything from the namespace [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the Istio CR is deleted removes everything from the namespace [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the IstioCNI CR is created deploys the CNI DaemonSet [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the IstioCNI CR is created deploys the CNI DaemonSet [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the IstioCNI CR is created doesn't continuously reconcile the IstioCNI CR [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the IstioCNI CR is created doesn't continuously reconcile the IstioCNI CR [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the IstioCNI CR is created updates the status to Ready [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the IstioCNI CR is created updates the status to Ready [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the IstioCNI CR is created updates the status to Reconciled [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the IstioCNI CR is created updates the status to Reconciled [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the IstioCNI CR is created uses the correct image [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the IstioCNI CR is created uses the correct image [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the IstioCNI CR is deleted removes everything from the CNI namespace [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane Installation given Istio version v1.31.4 when the IstioCNI CR is deleted removes everything from the CNI namespace [smoke, control-plane, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
     "Name": "[It] Control Plane updates In-Place Updates Updating from  to  when Istio CR is created with InPlace updateStrategy for version  should deploy istiod and become Ready [control-plane, update, slow, sidecar]",
     "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
   },
@@ -116662,6 +117882,14 @@
   {
     "Name": "[It] Control Plane updates In-Place Updates Updating from  to  when Istio CR is created with InPlace updateStrategy for version  should deploy istiod and become Ready [control-plane, update, slow, sidecar]",
     "Suite": "ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates In-Place Updates Updating from  to  when Istio CR version is updated should not disrupt traffic between running workloads [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates In-Place Updates Updating from  to  when Istio CR version is updated should not disrupt traffic between running workloads [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
   },
   {
     "Name": "[It] Control Plane updates In-Place Updates Updating from  to  when Istio CR version is updated should reconcile and remain Ready [control-plane, update, slow, sidecar]",
@@ -116808,6 +118036,118 @@
     "Suite": "ServiceMesh-lp-interop"
   },
   {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when sample pods are deployed injects sidecars of the oldest version [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when sample pods are deployed injects sidecars of the oldest version [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the Istio CR is created with RevisionBased updateStrategy for the oldest version v1.28.10 deploys istiod and pod is Ready [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the Istio CR is created with RevisionBased updateStrategy for the oldest version v1.28.10 deploys istiod and pod is Ready [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the Istio CR is updated to the newest version in a single step creates a second IstioRevision for the newest version [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the Istio CR is updated to the newest version in a single step creates a second IstioRevision for the newest version [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the Istio CR is updated to the newest version in a single step keeps the proxies of running workloads on the oldest version [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the Istio CR is updated to the newest version in a single step keeps the proxies of running workloads on the oldest version [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the Istio CR is updated to the newest version in a single step rolls out a second istiod and becomes Ready [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the Istio CR is updated to the newest version in a single step rolls out a second istiod and becomes Ready [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the Istio CR is updated to the newest version in a single step should not disrupt traffic between running workloads [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the Istio CR is updated to the newest version in a single step should not disrupt traffic between running workloads [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the IstioCNI is updated to the newest version becomes Ready at the newest version [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the IstioCNI is updated to the newest version becomes Ready at the newest version [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the IstioCNI is updated to the newest version keeps the sample pods running [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the IstioCNI is updated to the newest version keeps the sample pods running [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the IstioCNI is updated to the newest version rolls out the istio-cni-node DaemonSet [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the IstioCNI is updated to the newest version rolls out the istio-cni-node DaemonSet [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the IstioCNI is updated to the newest version should not disrupt traffic between running workloads [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the IstioCNI is updated to the newest version should not disrupt traffic between running workloads [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the IstioCNI is updated to the newest version still serves traffic once the whole update is complete [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the IstioCNI is updated to the newest version still serves traffic once the whole update is complete [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the sample pods are restarted points the IstioRevisionTag at the IstioRevision of the newest version [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the sample pods are restarted points the IstioRevisionTag at the IstioRevision of the newest version [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the sample pods are restarted prunes the IstioRevision and istiod pod of the oldest version [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the sample pods are restarted prunes the IstioRevision and istiod pod of the oldest version [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the sample pods are restarted updates the proxy version to the newest Istio version [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates skipping intermediate versions updating from v1.28.10 to v1.31.4 in a single step when the sample pods are restarted updates the proxy version to the newest Istio version [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
+  },
+  {
     "Name": "[It] Control Plane updates using IstioRevisionTag updating from  to  when sample pod are restarted IstioRevisionTag revision name is equal to the IstionRevision name of the new Istio version [control-plane, update, slow, sidecar]",
     "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
   },
@@ -116902,6 +118242,14 @@
   {
     "Name": "[It] Control Plane updates using IstioRevisionTag updating from  to  when the Istio CR is updated to the new Istio version proxy version on sample pods still is base version [control-plane, update, slow, sidecar]",
     "Suite": "ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates using IstioRevisionTag updating from  to  when the Istio CR is updated to the new Istio version should not disrupt traffic between running workloads [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Control Plane updates using IstioRevisionTag updating from  to  when the Istio CR is updated to the new Istio version should not disrupt traffic between running workloads [control-plane, update, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Control Plane Test Suite"
   },
   {
     "Name": "[It] Control Plane updates using IstioRevisionTag updating from  to  when the Istio CR is updated to the new Istio version there is one IstionRevision for each version [control-plane, update, slow, sidecar]",
@@ -119820,6 +121168,270 @@
     "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
   },
   {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when L7 policies are deployed for sidecar mode deploys AuthorizationPolicy for httpbin [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when L7 policies are deployed for sidecar mode deploys AuthorizationPolicy for httpbin [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when L7 policies are deployed for sidecar mode deploys VirtualService for httpbin [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when L7 policies are deployed for sidecar mode deploys VirtualService for httpbin [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when L7 policies are deployed for sidecar mode verifies L7 AuthorizationPolicy is enforced in sidecar mode [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when L7 policies are deployed for sidecar mode verifies L7 AuthorizationPolicy is enforced in sidecar mode [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when L7 policies are deployed for sidecar mode verifies L7 traffic routing works in sidecar mode [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when L7 policies are deployed for sidecar mode verifies L7 traffic routing works in sidecar mode [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when configures Istio and IstioCNI in ambient mode creates ZTunnel CR [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when configures Istio and IstioCNI in ambient mode creates ZTunnel CR [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when configures Istio and IstioCNI in ambient mode updates Istio to ambient profile [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when configures Istio and IstioCNI in ambient mode updates Istio to ambient profile [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when configures Istio and IstioCNI in ambient mode updates IstioCNI to ambient profile [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when configures Istio and IstioCNI in ambient mode updates IstioCNI to ambient profile [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when configures Istio and IstioCNI in ambient mode verifies ZTunnel DaemonSet is running [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when configures Istio and IstioCNI in ambient mode verifies ZTunnel DaemonSet is running [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when configures Istio and IstioCNI in ambient mode waits for Istio to reconcile with ambient profile [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when configures Istio and IstioCNI in ambient mode waits for Istio to reconcile with ambient profile [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when configures Istio and IstioCNI in ambient mode waits for IstioCNI to reconcile with ambient profile [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when configures Istio and IstioCNI in ambient mode waits for IstioCNI to reconcile with ambient profile [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when configures Istio and IstioCNI in ambient mode waits for ZTunnel to be Ready [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when configures Istio and IstioCNI in ambient mode waits for ZTunnel to be Ready [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when namespace is switched to ambient mode removes sidecar injection label and adds ambient label [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when namespace is switched to ambient mode removes sidecar injection label and adds ambient label [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when namespace is switched to ambient mode restarts httpbin pods to remove sidecars [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when namespace is switched to ambient mode restarts httpbin pods to remove sidecars [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when namespace is switched to ambient mode restarts sleep deployment to remove sidecars [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when namespace is switched to ambient mode restarts sleep deployment to remove sidecars [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when namespace is switched to ambient mode verifies CNI redirection is configured for workload pods [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when namespace is switched to ambient mode verifies CNI redirection is configured for workload pods [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when namespace is switched to ambient mode verifies L4 connectivity in ambient mode [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when namespace is switched to ambient mode verifies L4 connectivity in ambient mode [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when namespace is switched to ambient mode waits for pods to be ready in ambient mode without sidecar [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when namespace is switched to ambient mode waits for pods to be ready in ambient mode without sidecar [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when waypoint is activated for L7 processing labels namespace to activate waypoint [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when waypoint is activated for L7 processing labels namespace to activate waypoint [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when waypoint is activated for L7 processing verifies L7 AuthorizationPolicy is enforced via waypoint [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when waypoint is activated for L7 processing verifies L7 AuthorizationPolicy is enforced via waypoint [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when waypoint is activated for L7 processing verifies VirtualService routing works via waypoint [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when waypoint is activated for L7 processing verifies VirtualService routing works via waypoint [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when waypoint is deployed for L7 processing deploys waypoint Gateway [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when waypoint is deployed for L7 processing deploys waypoint Gateway [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when waypoint is deployed for L7 processing updates AuthorizationPolicy to target waypoint [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when waypoint is deployed for L7 processing updates AuthorizationPolicy to target waypoint [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when waypoint is deployed for L7 processing verifies waypoint is not yet processing traffic (dormant) [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when waypoint is deployed for L7 processing verifies waypoint is not yet processing traffic (dormant) [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when waypoint is deployed for L7 processing waits for waypoint deployment to be ready [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when waypoint is deployed for L7 processing waits for waypoint deployment to be ready [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are deployed with sidecar injection has sidecars injected [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are deployed with sidecar injection has sidecars injected [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are deployed with sidecar injection updates the pods status to Running [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are deployed with sidecar injection updates the pods status to Running [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are deployed with sidecar injection verifies L4 connectivity in sidecar mode [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are deployed with sidecar injection verifies L4 connectivity in sidecar mode [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are restarted to get HBONE-aware sidecars restarts deployments to get HBONE-aware sidecars [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are restarted to get HBONE-aware sidecars restarts deployments to get HBONE-aware sidecars [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are restarted to get HBONE-aware sidecars verifies HBONE capability is enabled in sidecars [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are restarted to get HBONE-aware sidecars verifies HBONE capability is enabled in sidecars [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are restarted to get HBONE-aware sidecars verifies L4 connectivity works with HBONE-aware sidecars [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are restarted to get HBONE-aware sidecars verifies L4 connectivity works with HBONE-aware sidecars [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are restarted to get HBONE-aware sidecars verifies sidecars are present after switching to ambient profile [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are restarted to get HBONE-aware sidecars verifies sidecars are present after switching to ambient profile [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are restarted to get HBONE-aware sidecars waits for pods to be ready after restart [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are restarted to get HBONE-aware sidecars waits for pods to be ready after restart [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are restarted to get HBONE-aware sidecars waits for sidecar injector webhook to be recreated [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Procedure Validation Migration from sidecar to ambient with Istio 1.31.4 version Sidecar to Ambient Migration when workloads are restarted to get HBONE-aware sidecars waits for sidecar injector webhook to be recreated [migration, migration-procedure, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
     "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.30.3 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic deploys ZTunnel while traffic is running [migration, migration-coexistence, slow]",
     "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
   },
@@ -120237,6 +121849,126 @@
   },
   {
     "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.1 Sidecar-Ambient Coexistence with Continuous Traffic when server workloads are deployed in sidecar mode waits for httpbin pod to be ready with sidecar [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic deploys ZTunnel while traffic is running [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic deploys ZTunnel while traffic is running [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic migrates Istio to ambient profile while traffic is running [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic migrates Istio to ambient profile while traffic is running [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic migrates IstioCNI to ambient profile while traffic is running [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic migrates IstioCNI to ambient profile while traffic is running [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic removes revision label and adds ambient label while traffic is running [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic removes revision label and adds ambient label while traffic is running [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic restarts httpbin server to apply pure ambient mode while traffic is running [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic restarts httpbin server to apply pure ambient mode while traffic is running [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic restarts httpbin to get HBONE-aware sidecars while traffic is running [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic restarts httpbin to get HBONE-aware sidecars while traffic is running [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic starts continuous traffic from stable client [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic starts continuous traffic from stable client [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic updates server namespace to revision-based injection for HBONE-aware sidecars [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic updates server namespace to revision-based injection for HBONE-aware sidecars [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic verifies cross-mode communication works [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic verifies cross-mode communication works [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic verifies traffic recovers after brief disruption during migration [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic verifies traffic recovers after brief disruption during migration [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic waits for httpbin server to be ready in ambient mode [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when namespace is switched to ambient mode during traffic waits for httpbin server to be ready in ambient mode [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when server workloads are deployed in sidecar mode creates and labels namespace for sidecar injection [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when server workloads are deployed in sidecar mode creates and labels namespace for sidecar injection [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when server workloads are deployed in sidecar mode deploys httpbin server in sidecar mode [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when server workloads are deployed in sidecar mode deploys httpbin server in sidecar mode [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when server workloads are deployed in sidecar mode verifies initial traffic works from stable client [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when server workloads are deployed in sidecar mode verifies initial traffic works from stable client [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when server workloads are deployed in sidecar mode waits for httpbin pod to be ready with sidecar [migration, migration-coexistence, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Migration Sidecar-Ambient Coexistence Validation Migration testing with Istio 1.31.4 Sidecar-Ambient Coexistence with Continuous Traffic when server workloads are deployed in sidecar mode waits for httpbin pod to be ready with sidecar [migration, migration-coexistence, slow]",
     "Suite": "lp-ocp-compat--ServiceMesh--Migration Test Suite"
   },
   {
@@ -121432,6 +123164,118 @@
     "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
   },
   {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Deploys applications App 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Deploys applications App 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Deploys applications App 2a [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Deploys applications App 2a [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Deploys applications App 2b [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Deploys applications App 2b [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Installs IstioCNI [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Installs IstioCNI [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Installs Istios Mesh 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Installs Istios Mesh 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Installs Istios Mesh 2 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Installs Istios Mesh 2 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Sets up namespaces [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Sets up namespaces [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Waits for Istios Mesh 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Waits for Istios Mesh 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Waits for Istios Mesh 2 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Waits for Istios Mesh 2 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Waits for apps to be ready App 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Waits for apps to be ready App 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Waits for apps to be ready App 2a [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Waits for apps to be ready App 2a [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Waits for apps to be ready App 2b [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Installation Waits for apps to be ready App 2b [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Verification Verifies app2a can connect to app2b [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Verification Verifies app2a can connect to app2b [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Verification Verifies app2a cannot connect to app1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.30.8 Verification Verifies app2a cannot connect to app1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
     "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.1 Installation Deploys applications App 1 [multi-control-plane, slow, sidecar]",
     "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
   },
@@ -121541,6 +123385,118 @@
   },
   {
     "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.1 Verification Verifies app2a cannot connect to app1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Deploys applications App 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Deploys applications App 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Deploys applications App 2a [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Deploys applications App 2a [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Deploys applications App 2b [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Deploys applications App 2b [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Installs IstioCNI [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Installs IstioCNI [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Installs Istios Mesh 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Installs Istios Mesh 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Installs Istios Mesh 2 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Installs Istios Mesh 2 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Sets up namespaces [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Sets up namespaces [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Waits for Istios Mesh 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Waits for Istios Mesh 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Waits for Istios Mesh 2 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Waits for Istios Mesh 2 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Waits for apps to be ready App 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Waits for apps to be ready App 1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Waits for apps to be ready App 2a [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Waits for apps to be ready App 2a [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Waits for apps to be ready App 2b [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Installation Waits for apps to be ready App 2b [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Verification Verifies app2a can connect to app2b [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Verification Verifies app2a can connect to app2b [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Verification Verifies app2a cannot connect to app1 [multi-control-plane, slow, sidecar]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] Multi control plane deployment model for supported versions Istio version 1.31.4 Verification Verifies app2a cannot connect to app1 [multi-control-plane, slow, sidecar]",
     "Suite": "lp-ocp-compat--ServiceMesh--Multiple Control Planes Test Suite"
   },
   {
@@ -122369,6 +124325,134 @@
   },
   {
     "Name": "[It] ZTWIM Installation Istio version: v1.31.1 when the ZTWIM Operator is deployed waits for the operator deployment to be created by OLM [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when SPIFFE sample app namespace is deleted removes the SPIFFE sample app namespace [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when SPIFFE sample app namespace is deleted removes the SPIFFE sample app namespace [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when SPIFFE-enabled curl and httpbin are deployed and mTLS is enforced allows HTTP access after STRICT mTLS is enabled [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when SPIFFE-enabled curl and httpbin are deployed and mTLS is enforced allows HTTP access after STRICT mTLS is enabled [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when SPIFFE-enabled curl and httpbin are deployed and mTLS is enforced allows HTTP access before mTLS is enforced [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when SPIFFE-enabled curl and httpbin are deployed and mTLS is enforced allows HTTP access before mTLS is enforced [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when Spiffe CSI Driver Deployed waits for spire-spiffe-csi-driver daemonset and rollout completes [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when Spiffe CSI Driver Deployed waits for spire-spiffe-csi-driver daemonset and rollout completes [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when Spire Agent Deployed waits for Spire Agent daemonset and rollout completes [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when Spire Agent Deployed waits for Spire Agent daemonset and rollout completes [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when Spire OIDC Discovery Provider Deployed waits for spire-spiffe-oidc-discovery-provider deployment to be available [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when Spire OIDC Discovery Provider Deployed waits for spire-spiffe-oidc-discovery-provider deployment to be available [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when ZTWIM Operands Deployed restarts spire-server and waits for rollout to complete [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when ZTWIM Operands Deployed restarts spire-server and waits for rollout to complete [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when ZTWIM namespace is deleted removes the ZTWIM namespace [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when ZTWIM namespace is deleted removes the ZTWIM namespace [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when ZTWIM operands are deleted It checkes ZTWIM operator deployment to be fully removed [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when ZTWIM operands are deleted It checkes ZTWIM operator deployment to be fully removed [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when ZTWIM operator is deleted removes subscription from the ZTWIM namespace [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when ZTWIM operator is deleted removes subscription from the ZTWIM namespace [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when the Istio CR is deleted removes everything from the namespace [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when the Istio CR is deleted removes everything from the namespace [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when the IstioCNI CR is created updates the status to Ready [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when the IstioCNI CR is created updates the status to Ready [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when the IstioCNI CR is deleted removes everything from the CNI namespace [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when the IstioCNI CR is deleted removes everything from the CNI namespace [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when the ZTWIM Operator is deployed should have subscription created successfully [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when the ZTWIM Operator is deployed should have subscription created successfully [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when the ZTWIM Operator is deployed verifies all ZTWIM pods are Ready [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when the ZTWIM Operator is deployed verifies all ZTWIM pods are Ready [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when the ZTWIM Operator is deployed waits for the operator deployment to be created by OLM [smoke, ztwim, slow]",
+    "Suite": "lp-ocp-compat--ServiceMesh--Zero Trust Workload Identity Manager Test Suite"
+  },
+  {
+    "Name": "[It] ZTWIM Installation Istio version: v1.31.4 when the ZTWIM Operator is deployed waits for the operator deployment to be created by OLM [smoke, ztwim, slow]",
     "Suite": "lp-ocp-compat--ServiceMesh--ServiceMesh-lp-interop"
   },
   {
