@@ -1116566,12 +1116566,12 @@
     "Product": "OpenShift",
     "Priority": 1,
     "StaffApprovedObsolete": false,
-    "Component": "Node / Kubelet",
+    "Component": "Test Framework",
     "Capabilities": [
       "Other"
     ],
-    "JIRAComponent": "Node / Kubelet",
-    "JIRAComponentID": "14851"
+    "JIRAComponent": "Test Framework",
+    "JIRAComponentID": "14911"
   },
   {
     "APIVersion": "v1",
@@ -1146582,12 +1146582,12 @@
     "Product": "OpenShift",
     "Priority": 1,
     "StaffApprovedObsolete": false,
-    "Component": "Cloud Compute / Machine API Providers",
+    "Component": "Test Framework",
     "Capabilities": [
       "Other"
     ],
-    "JIRAComponent": "Cloud Compute / Machine API Providers",
-    "JIRAComponentID": "14845"
+    "JIRAComponent": "Test Framework",
+    "JIRAComponentID": "14911"
   },
   {
     "APIVersion": "v1",
@@ -1147268,14 +1147268,14 @@
     "Name": "verify the cluster readiness and stability",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
-    "Priority": 0,
+    "Priority": 1,
     "StaffApprovedObsolete": false,
-    "Component": "Cluster Version Operator",
+    "Component": "Test Framework",
     "Capabilities": [
       "Other"
     ],
-    "JIRAComponent": "Cluster Version Operator",
-    "JIRAComponentID": "14665"
+    "JIRAComponent": "Test Framework",
+    "JIRAComponentID": "14911"
   },
   {
     "APIVersion": "v1",

@@ -19,6 +19,24 @@ var TestFrameworkComponent = Component{
 				IncludeAll: []string{"Undiagnosed panic"},
 				Priority:   1,
 			},
+			// openshift-tests e2e-analysis readiness rows emitted by the
+			// gather-extra step after every successful install; no [sig-*] tag,
+			// so a suite-pinned name match is required.
+			{
+				Suite:      "openshift-tests",
+				IncludeAll: []string{"verify the cluster readiness and stability"},
+				Priority:   1,
+			},
+			{
+				Suite:      "openshift-tests",
+				IncludeAll: []string{"ensure 1 worker node at least gets ready"},
+				Priority:   1,
+			},
+			{
+				Suite:      "openshift-tests",
+				IncludeAll: []string{"verify all machines should be in Running state"},
+				Priority:   1,
+			},
 			{
 				SIG: "sig-trt",
 			},
