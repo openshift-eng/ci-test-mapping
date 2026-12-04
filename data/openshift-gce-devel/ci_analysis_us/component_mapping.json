@@ -1132126,14 +1132126,14 @@
     "Name": "ensure 1 worker node at least gets ready",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
-    "Priority": 0,
+    "Priority": 1,
     "StaffApprovedObsolete": false,
-    "Component": "Unknown",
+    "Component": "Test Framework",
     "Capabilities": [
       "Other"
     ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
+    "JIRAComponent": "Test Framework",
+    "JIRAComponentID": "14911"
   },
   {
     "APIVersion": "v1",
@@ -1162718,14 +1162718,14 @@
     "Name": "verify all machines should be in Running state",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
-    "Priority": 0,
+    "Priority": 1,
     "StaffApprovedObsolete": false,
-    "Component": "Unknown",
+    "Component": "Test Framework",
     "Capabilities": [
       "Other"
     ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
+    "JIRAComponent": "Test Framework",
+    "JIRAComponentID": "14911"
   },
   {
     "APIVersion": "v1",
@@ -1163406,14 +1163406,14 @@
     "Name": "verify the cluster readiness and stability",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
-    "Priority": 0,
+    "Priority": 1,
     "StaffApprovedObsolete": false,
-    "Component": "Unknown",
+    "Component": "Test Framework",
     "Capabilities": [
       "Other"
     ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
+    "JIRAComponent": "Test Framework",
+    "JIRAComponentID": "14911"
   },
   {
     "APIVersion": "v1",
