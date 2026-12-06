@@ -108,19 +108,11 @@
     "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
   },
   {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features \"after each\" hook: test for \"(OCP-53591, memodi, Network_Observability) should verify group Nodes+NS\"",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
-  },
-  {
     "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features \"after each\" hook: test for \"(OCP-53591, memodi, Network_Observability) should verify namespace scope\"",
     "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
   },
   {
     "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features \"before all\" hook: any test for \"(OCP-53591, memodi, Network_Observability) should verify namespace scope\"",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features \"before each\" hook: run before each test for \"(OCP-53591, memodi, Network_Observability) should verify group Nodes+NS\"",
     "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
   },
   {

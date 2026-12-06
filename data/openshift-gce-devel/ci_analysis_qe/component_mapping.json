@@ -434,22 +434,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "(OCP-53591 Network_Observability) Netflow Topology groups features:a53214122724b93cc94f6a1cb1c5ba82",
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features \"after each\" hook: test for \"(OCP-53591, memodi, Network_Observability) should verify group Nodes+NS\"",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "(OCP-53591 Network_Observability) Netflow Topology groups features:5c62cd6a6d325eee6e1ddd3a88d96dde",
     "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features \"after each\" hook: test for \"(OCP-53591, memodi, Network_Observability) should verify namespace scope\"",
     "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features",
@@ -468,22 +452,6 @@
     "Kind": "TestOwnership",
     "ID": "(OCP-53591 Network_Observability) Netflow Topology groups features:a96f1c52151f31ef785d330a02488b4a",
     "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features \"before all\" hook: any test for \"(OCP-53591, memodi, Network_Observability) should verify namespace scope\"",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "(OCP-53591 Network_Observability) Netflow Topology groups features:050f4a5f933fa76e98b0c6d573411d3d",
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features \"before each\" hook: run before each test for \"(OCP-53591, memodi, Network_Observability) should verify group Nodes+NS\"",
     "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features",
     "Product": "OpenShift",
     "Priority": 0,
