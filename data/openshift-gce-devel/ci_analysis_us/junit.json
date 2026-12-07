@@ -1548,6 +1548,10 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "External Storage [Driver: cinder.csi.openstack.org] [Testpattern: Dynamic PV (block volmode)] multiVolume should concurrently access the volume and restored snapshot from pods on the same node [LinuxOnly] [Feature:VolumeSnapshotDataSource] [Feature:VolumeSourceXFS] [Slow]",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "External Storage [Driver: cinder.csi.openstack.org] [Testpattern: Dynamic PV (block volmode)] provisioning should mount multiple PV pointing to the same storage on the same node",
     "Suite": "openshift-tests"
   },
@@ -2100,6 +2104,10 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "External Storage [Driver: cinder.csi.openstack.org] [Testpattern: Dynamic PV (ext4)] multiVolume should concurrently access the volume and restored snapshot from pods on the same node [LinuxOnly] [Feature:VolumeSnapshotDataSource] [Feature:VolumeSourceXFS] [Slow]",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "External Storage [Driver: cinder.csi.openstack.org] [Testpattern: Dynamic PV (ext4)] volumes should allow exec of files on the volume",
     "Suite": "openshift-tests"
   },
@@ -2177,6 +2185,10 @@
   },
   {
     "Name": "External Storage [Driver: cinder.csi.openstack.org] [Testpattern: Dynamic PV (filesystem volmode)] multiVolume should concurrently access the volume and its clone from pods on the same node [LinuxOnly] [Feature:VolumeSourceXFS] [Slow]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "External Storage [Driver: cinder.csi.openstack.org] [Testpattern: Dynamic PV (filesystem volmode)] multiVolume should concurrently access the volume and restored snapshot from pods on the same node [LinuxOnly] [Feature:VolumeSnapshotDataSource] [Feature:VolumeSourceXFS] [Slow]",
     "Suite": "openshift-tests"
   },
   {
@@ -2669,6 +2681,10 @@
   },
   {
     "Name": "External Storage [Driver: cinder.csi.openstack.org] [Testpattern: Dynamic PV (xfs)] multiVolume should concurrently access the volume and its clone from pods on the same node [LinuxOnly] [Feature:VolumeSourceXFS] [Slow]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "External Storage [Driver: cinder.csi.openstack.org] [Testpattern: Dynamic PV (xfs)] multiVolume should concurrently access the volume and restored snapshot from pods on the same node [LinuxOnly] [Feature:VolumeSnapshotDataSource] [Feature:VolumeSourceXFS] [Slow]",
     "Suite": "openshift-tests"
   },
   {
@@ -58200,54 +58216,6 @@
     "Suite": "hypershift-e2e"
   },
   {
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Check_if_GlobalPullSecret_secret_is_in_the_right_place_at_Dataplane",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Check_if_GlobalPullSecret_secret_is_updated_in_the_DataPlane",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Check_if_the_DaemonSet_is_present_in_the_DataPlane",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Check_if_the_GlobalPullSecret_secret_is_deleted_in_the_DataPlane",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Check_if_the_config.json_is_correct_in_all_of_the_nodes",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Create_a_pod_which_uses_the_restricted_image,_should_fail",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Create_a_pod_which_uses_the_restricted_image,_should_succeed",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Modify_the_additional-pull-secret_secret_in_the_DataPlane_by_adding_the_valid_pull_secret",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Wait_for_critical_DaemonSets_to_be_ready_-_first_check",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Wait_for_critical_DaemonSets_to_be_ready_-_second_check",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Wait_for_pull_secret_synchronization_to_stabilize_across_all_nodes",
-    "Suite": "hypershift-e2e"
-  },
-  {
     "Name": "TestKarpenter/EnsureHostedCluster/EnsureHCPContainersHaveResourceRequests",
     "Suite": "hypershift-e2e"
   },
@@ -58328,10 +58296,6 @@
     "Suite": "hypershift-e2e"
   },
   {
-    "Name": "TestKarpenter/Main/Arbitrary_subnet_propagation",
-    "Suite": "hypershift-e2e"
-  },
-  {
     "Name": "TestKarpenter/Main/AutoNode_enable/disable_lifecycle",
     "Suite": "hypershift-e2e"
   },
@@ -58340,31 +58304,11 @@
     "Suite": "hypershift-e2e"
   },
   {
-    "Name": "TestKarpenter/Main/Capacity_reservation_selector_propagation",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/Main/Control_plane_upgrade_and_Karpenter_Drift",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/Main/Instance_profile_annotation_propagation",
-    "Suite": "hypershift-e2e"
-  },
-  {
     "Name": "TestKarpenter/Main/Karpenter_consolidation_and_cluster_deletion_with_blocking_PDB",
     "Suite": "hypershift-e2e"
   },
   {
     "Name": "TestKarpenter/Main/Karpenter_operator_plumbing_and_smoketesting",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/Main/OpenshiftEC2NodeClass_version_field",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/Main/OpenshiftEC2NodeClass_with_version_exceeding_allowed_skew_sets_SupportedVersionSkew_condition",
     "Suite": "hypershift-e2e"
   },
   {
@@ -58393,18 +58337,6 @@
   },
   {
     "Name": "TestKarpenter/Main/Parallel_provisioning_tests/OpenshiftEC2NodeClass_version_field_and_MetadataOptions",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/Main/Test_ARM64_instance_provisioning",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/Main/Test_basic_provisioning_and_de-provisioning",
-    "Suite": "hypershift-e2e"
-  },
-  {
-    "Name": "TestKarpenter/Main/Test_basic_provisioning_and_deprovising",
     "Suite": "hypershift-e2e"
   },
   {

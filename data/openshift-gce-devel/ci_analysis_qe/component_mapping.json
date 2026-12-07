@@ -322,22 +322,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features:96a1747a2ce1ffcfbc2fded0ce0ed7c6",
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features \"before each\" hook: run before each test for \"(OCP-53591, memodi, Network_Observability) should verify group owners\"",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features:8bea69c95f3734f1b7fcc76d5c7b06cb",
     "Name": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features (OCP-53591, memodi, Network_Observability) should verify badges display/hidden",
     "Suite": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features",
@@ -452,22 +436,6 @@
     "Kind": "TestOwnership",
     "ID": "(OCP-53591 Network_Observability) Netflow Topology groups features:a96f1c52151f31ef785d330a02488b4a",
     "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features \"before all\" hook: any test for \"(OCP-53591, memodi, Network_Observability) should verify namespace scope\"",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "(OCP-53591 Network_Observability) Netflow Topology groups features:c912a65e398dced8d88e1746ebf021cc",
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features \"before each\" hook: run before each test for \"(OCP-53591, memodi, Network_Observability) should verify namespace scope\"",
     "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features",
     "Product": "OpenShift",
     "Priority": 0,
@@ -1090,22 +1058,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "(OCP-66141 Network_Observability) PacketDrop test:bcc0158f6301c256c33e9ccb9398d7a9",
-    "Name": "(OCP-66141 Network_Observability) PacketDrop test \"after all\" hook: Delete flowcollector for \"(OCP-66141, aramesha, Network_Observability) Verify packetDrop Query Options filters\"",
-    "Suite": "(OCP-66141 Network_Observability) PacketDrop test",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "(OCP-66141 Network_Observability) PacketDrop test:20be96e2200bfc351725aa998ce35753",
     "Name": "(OCP-66141 Network_Observability) PacketDrop test \"after all\" hook: Delete flowcollector for \"(OCP-66141, aramesha, Network_Observability) Verify packetDrop panels\"",
     "Suite": "(OCP-66141 Network_Observability) PacketDrop test",
@@ -1138,22 +1090,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "(OCP-66141 Network_Observability) PacketDrop test:ecad9449909768c442173f0bed06c7f8",
-    "Name": "(OCP-66141 Network_Observability) PacketDrop test \"after each\" hook: test for \"(OCP-66141, aramesha, Network_Observability) Verify packetDrop Query Options filters\"",
-    "Suite": "(OCP-66141 Network_Observability) PacketDrop test",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "(OCP-66141 Network_Observability) PacketDrop test:769e0dd5f90c18e188d74a89dba1abe9",
     "Name": "(OCP-66141 Network_Observability) PacketDrop test \"after each\" hook: test for \"(OCP-66141, aramesha, Network_Observability) Verify packetDrop panels\"",
     "Suite": "(OCP-66141 Network_Observability) PacketDrop test",
@@ -1172,22 +1108,6 @@
     "Kind": "TestOwnership",
     "ID": "(OCP-66141 Network_Observability) PacketDrop test:c614284d37f87d25dcb03007c48e3ed4",
     "Name": "(OCP-66141 Network_Observability) PacketDrop test \"before all\" hook: any test for \"(OCP-66141, aramesha, Network_Observability) Verify packetDrop panels\"",
-    "Suite": "(OCP-66141 Network_Observability) PacketDrop test",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "(OCP-66141 Network_Observability) PacketDrop test:db29cab524ad774b628dbd9a92547f56",
-    "Name": "(OCP-66141 Network_Observability) PacketDrop test \"before each\" hook: any packetDrop test for \"(OCP-66141, aramesha, Network_Observability) Verify packetDrop panels\"",
     "Suite": "(OCP-66141 Network_Observability) PacketDrop test",
     "Product": "OpenShift",
     "Priority": 0,
@@ -1970,22 +1890,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "(OCP-68246 Network_Observability) FlowRTT test:ddcea27d349f77d7af9b6060044c9aaa",
-    "Name": "(OCP-68246 Network_Observability) FlowRTT test \"before each\" hook: any flowRTT test for \"(OCP-68246, aramesha, Network_Observability) Verify flowRTT panels\"",
-    "Suite": "(OCP-68246 Network_Observability) FlowRTT test",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "(OCP-68246 Network_Observability) FlowRTT test:5536bea76838a4d92c6b61740042882a",
     "Name": "(OCP-68246 Network_Observability) FlowRTT test (OCP-68246, aramesha, Network_Observability) Validate flowRTT dashboards",
     "Suite": "(OCP-68246 Network_Observability) FlowRTT test",
@@ -2565,38 +2469,6 @@
     "ID": "(OCP-75874 Network_Observability) NetObserv developer view:5638ef1eca32f839dc912d99af568128",
     "Name": "(OCP-75874 Network_Observability) NetObserv developer view (OCP-75874, aramesha, Network_Observability) should verify developer view - Prom DataSource",
     "Suite": "(OCP-75874 Network_Observability) NetObserv developer view",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "(OCP-81751 Network_Observability) UDN test:8926af91d13725953ff92ed5486cf10e",
-    "Name": "(OCP-81751 Network_Observability) UDN test \"after all\" hook: all tests for \"(OCP-81751, aramesha) should verify default Network Name columns\"",
-    "Suite": "(OCP-81751 Network_Observability) UDN test",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "(OCP-81751 Network_Observability) UDN test:e8f7b4358e738e9c101af7f523508788",
-    "Name": "(OCP-81751 Network_Observability) UDN test \"before all\" hook: any test for \"(OCP-81751, aramesha) should verify default Network Name columns\"",
-    "Suite": "(OCP-81751 Network_Observability) UDN test",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -7458,70 +7330,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "NetObserv developer view:4aac9c9af28cdfaafd4eaf3fb6c4a4fc",
-    "Name": "NetObserv developer view \"after all\" hook: after all tests are done for \"(OCP-75874, aramesha, Network_Observability) should verify developer view - Loki DataSource\"",
-    "Suite": "NetObserv developer view",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "NetObserv developer view:12213f4f8bc4d087350e0e4e784d1df6",
-    "Name": "NetObserv developer view \"before all\" hook: any test for \"(OCP-75874, aramesha, Network_Observability) should verify developer view - Loki DataSource\"",
-    "Suite": "NetObserv developer view",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "NetObserv developer view:b78b130fe68a8f226b963c5f17dc78ae",
-    "Name": "NetObserv developer view (OCP-75874, OCP-73876 aramesha, Network_Observability) should verify developer view - Prom DataSource",
-    "Suite": "NetObserv developer view",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "NetObserv developer view:05db91f9a2317a7b9d6338071d2f1d50",
-    "Name": "NetObserv developer view (OCP-75874, aramesha, Network_Observability) should verify developer view - Loki DataSource",
-    "Suite": "NetObserv developer view",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Netflow Zone and multiCluster test:1a196eb2d0b9353e13b00d6cca720f36",
     "Name": "Netflow Zone and multiCluster test \"after all\" hook: delete flowcollector and NetObs Operator for \"(OCP-71525, aramesha, Network_Observability) should validate zone/multiCluster columns\"",
     "Suite": "Netflow Zone and multiCluster test",
@@ -7556,22 +7364,6 @@
     "Kind": "TestOwnership",
     "ID": "Netflow Zone and multiCluster test:ba72aa05abf309b50c4329b79e6f24e9",
     "Name": "Netflow Zone and multiCluster test \"before all\" hook: any test for \"(OCP-71525, aramesha, Network_Observability) should validate zone/multiCluster columns\"",
-    "Suite": "Netflow Zone and multiCluster test",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Netflow Zone and multiCluster test:27b6997b42605736949946c1f08b73dc",
-    "Name": "Netflow Zone and multiCluster test \"before each\" hook: any netflow zone and multiCluster test for \"(OCP-71525, aramesha, Network_Observability) should validate zone/multiCluster columns\"",
     "Suite": "Netflow Zone and multiCluster test",
     "Product": "OpenShift",
     "Priority": 0,
@@ -148886,22 +148678,6 @@
     ],
     "JIRAComponent": "Networking / openshift-sdn",
     "JIRAComponentID": "14763"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Network_Observability:b295a8f7a06cb7c17bde8ff735518685",
-    "Name": "OCP-77894:memodi:Network_Observability:[sig-netobserv] Network_Observability TechPreview Network Policies Correlation [Serial]",
-    "Suite": "Network_Observability",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / NetObserv",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / NetObserv",
-    "JIRAComponentID": "14957"
   },
   {
     "APIVersion": "v1",
