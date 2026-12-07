@@ -6206,6 +6206,24 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:9ef6dbafd99d6584e8e0a86029f4ce3c",
+    "Name": "External Storage [Driver: cinder.csi.openstack.org] [Testpattern: Dynamic PV (block volmode)] multiVolume should concurrently access the volume and restored snapshot from pods on the same node [LinuxOnly] [Feature:VolumeSnapshotDataSource] [Feature:VolumeSourceXFS] [Slow]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Storage / Kubernetes External Components",
+    "Capabilities": [
+      "Dynamic PV (block volmode)",
+      "VolumeSnapshotDataSource",
+      "VolumeSourceXFS"
+    ],
+    "JIRAComponent": "Storage / Kubernetes External Components",
+    "JIRAComponentID": "14777"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:0175cc0c8d358f6a6069346860a309fa",
     "Name": "External Storage [Driver: cinder.csi.openstack.org] [Testpattern: Dynamic PV (block volmode)] provisioning should mount multiple PV pointing to the same storage on the same node",
     "Suite": "openshift-tests",
@@ -8521,6 +8539,24 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:e9e91e8a093ea7da5fadada85621e9e6",
+    "Name": "External Storage [Driver: cinder.csi.openstack.org] [Testpattern: Dynamic PV (ext4)] multiVolume should concurrently access the volume and restored snapshot from pods on the same node [LinuxOnly] [Feature:VolumeSnapshotDataSource] [Feature:VolumeSourceXFS] [Slow]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Storage / Kubernetes External Components",
+    "Capabilities": [
+      "Dynamic PV (ext4)",
+      "VolumeSnapshotDataSource",
+      "VolumeSourceXFS"
+    ],
+    "JIRAComponent": "Storage / Kubernetes External Components",
+    "JIRAComponentID": "14777"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:2770aa66965a0dc9617ab50a0cc49570",
     "Name": "External Storage [Driver: cinder.csi.openstack.org] [Testpattern: Dynamic PV (ext4)] volumes should allow exec of files on the volume",
     "Suite": "openshift-tests",
@@ -8838,6 +8874,24 @@
     "Component": "Storage / Kubernetes External Components",
     "Capabilities": [
       "Dynamic PV (filesystem volmode)",
+      "VolumeSourceXFS"
+    ],
+    "JIRAComponent": "Storage / Kubernetes External Components",
+    "JIRAComponentID": "14777"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:0f278d30b5cd451c88752acc7700645d",
+    "Name": "External Storage [Driver: cinder.csi.openstack.org] [Testpattern: Dynamic PV (filesystem volmode)] multiVolume should concurrently access the volume and restored snapshot from pods on the same node [LinuxOnly] [Feature:VolumeSnapshotDataSource] [Feature:VolumeSourceXFS] [Slow]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Storage / Kubernetes External Components",
+    "Capabilities": [
+      "Dynamic PV (filesystem volmode)",
+      "VolumeSnapshotDataSource",
       "VolumeSourceXFS"
     ],
     "JIRAComponent": "Storage / Kubernetes External Components",
@@ -10944,6 +10998,24 @@
     "Component": "Storage / Kubernetes External Components",
     "Capabilities": [
       "Dynamic PV (xfs)",
+      "VolumeSourceXFS"
+    ],
+    "JIRAComponent": "Storage / Kubernetes External Components",
+    "JIRAComponentID": "14777"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:860a6a07936f92c905dd01fa867ebb68",
+    "Name": "External Storage [Driver: cinder.csi.openstack.org] [Testpattern: Dynamic PV (xfs)] multiVolume should concurrently access the volume and restored snapshot from pods on the same node [LinuxOnly] [Feature:VolumeSnapshotDataSource] [Feature:VolumeSourceXFS] [Slow]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Storage / Kubernetes External Components",
+    "Capabilities": [
+      "Dynamic PV (xfs)",
+      "VolumeSnapshotDataSource",
       "VolumeSourceXFS"
     ],
     "JIRAComponent": "Storage / Kubernetes External Components",
@@ -236338,198 +236410,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:a31cafa4406c1321c0b479a261d944e6",
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:a574fb67b516e726e2683c6114f4179e",
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Check_if_GlobalPullSecret_secret_is_in_the_right_place_at_Dataplane",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:b09cda79b9a281060ae49dd32602fdcf",
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Check_if_GlobalPullSecret_secret_is_updated_in_the_DataPlane",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:9897756d63dd6d144f5a024903c57153",
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Check_if_the_DaemonSet_is_present_in_the_DataPlane",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:4cc6aa6d1787af5bd26bee224276e0ed",
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Check_if_the_GlobalPullSecret_secret_is_deleted_in_the_DataPlane",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:802b97335f4f57ad52b56853d1b9c061",
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Check_if_the_config.json_is_correct_in_all_of_the_nodes",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:15e6fe1214e37f0c9aa68b310992b388",
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Create_a_pod_which_uses_the_restricted_image,_should_fail",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:4959961c98c131226ce678eba0e45f82",
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Create_a_pod_which_uses_the_restricted_image,_should_succeed",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:9e70bfa2f55995b621cd78c210777d1b",
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Modify_the_additional-pull-secret_secret_in_the_DataPlane_by_adding_the_valid_pull_secret",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:1fb36ad73d16e5d22d19eb3c426c261b",
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Wait_for_critical_DaemonSets_to_be_ready_-_first_check",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:412c95bc9367a6ae56458ffbc925b532",
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Wait_for_critical_DaemonSets_to_be_ready_-_second_check",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:01f201f1c734330758a684fafbc92fa3",
-    "Name": "TestKarpenter/EnsureHostedCluster/EnsureGlobalPullSecret/Wait_for_pull_secret_synchronization_to_stabilize_across_all_nodes",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "hypershift-e2e:7f49d40b283f14b19b59f0d2e6507c0b",
     "Name": "TestKarpenter/EnsureHostedCluster/EnsureHCPContainersHaveResourceRequests",
     "Suite": "hypershift-e2e",
@@ -236850,22 +236730,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:1c5e1aa4e22cf3963c1baf6a7a44b872",
-    "Name": "TestKarpenter/Main/Arbitrary_subnet_propagation",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "hypershift-e2e:580299d9cae9dadba52e278d7118fbb8",
     "Name": "TestKarpenter/Main/AutoNode_enable/disable_lifecycle",
     "Suite": "hypershift-e2e",
@@ -236898,54 +236762,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:2d58bfb288f3d8eb0d0e8161225dba75",
-    "Name": "TestKarpenter/Main/Capacity_reservation_selector_propagation",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:08819e539cbb9497e965fc3146075587",
-    "Name": "TestKarpenter/Main/Control_plane_upgrade_and_Karpenter_Drift",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:5b40b75a8a7da6ad3cc04dd08a457a56",
-    "Name": "TestKarpenter/Main/Instance_profile_annotation_propagation",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "hypershift-e2e:a2737f04e9e71107a7c613bcbad42421",
     "Name": "TestKarpenter/Main/Karpenter_consolidation_and_cluster_deletion_with_blocking_PDB",
     "Suite": "hypershift-e2e",
@@ -236964,38 +236780,6 @@
     "Kind": "TestOwnership",
     "ID": "hypershift-e2e:a8e94eafaa993acd2ac542af65259bb1",
     "Name": "TestKarpenter/Main/Karpenter_operator_plumbing_and_smoketesting",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:50ebb452d36105da4f27cdd4d2c032ac",
-    "Name": "TestKarpenter/Main/OpenshiftEC2NodeClass_version_field",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:4b4c084925457dfd7d01cab87f8090d1",
-    "Name": "TestKarpenter/Main/OpenshiftEC2NodeClass_with_version_exceeding_allowed_skew_sets_SupportedVersionSkew_condition",
     "Suite": "hypershift-e2e",
     "Product": "OpenShift",
     "Priority": 0,
@@ -237108,54 +236892,6 @@
     "Kind": "TestOwnership",
     "ID": "hypershift-e2e:0605566322795a8a3ae35a58252ef98a",
     "Name": "TestKarpenter/Main/Parallel_provisioning_tests/OpenshiftEC2NodeClass_version_field_and_MetadataOptions",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:158aba1842bab4c2b4a0d9c938ce937d",
-    "Name": "TestKarpenter/Main/Test_ARM64_instance_provisioning",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:b8947fd284ba0a69e7ae25cfc2a59f06",
-    "Name": "TestKarpenter/Main/Test_basic_provisioning_and_de-provisioning",
-    "Suite": "hypershift-e2e",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "hypershift-e2e:c83cda0399099f20f9afadf52b20ecd2",
-    "Name": "TestKarpenter/Main/Test_basic_provisioning_and_deprovising",
     "Suite": "hypershift-e2e",
     "Product": "OpenShift",
     "Priority": 0,
