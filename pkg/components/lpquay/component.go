@@ -21,6 +21,14 @@ var LPquayComponent = Component{
 			{SuiteRegEx: regexp.MustCompile(`^lp-chaos--Quay--`)},
 			//  LP Interop Test Suites: Capability is used to group Runtime Env.
 			{SuiteRegEx: regexp.MustCompile(`^lp-interop--Quay--OPP--`), Capabilities: []string{"OPP"}},
+			// Retiring live suite (INTEROP-9630): interop-tests-opp-quay-smoke emits
+			// without product prefix on the live 5.1 lane; keep exact during rollout
+			// then drop once 89653 renames it.
+			{Suite: "interop-tests-opp-quay-smoke", Capabilities: []string{"OPP"}},
+			// Incoming canonical Quay suite (INTEROP-9630, PR 89653): emitted as
+			// lp-interop--Quay--OPP--quay-smoke; widened regex above already covers
+			// it but exact is kept for transition visibility.
+			{Suite: "lp-interop--Quay--OPP--quay-smoke", Capabilities: []string{"OPP"}},
 			// Platform-infra smoke suite, routed to the existing Quay component
 			// (INTEROP-9630): both the runtime-first lp-interop--OPP--smoke and
 			// the canonical lp-interop--OCP--OPP--smoke forms carry the

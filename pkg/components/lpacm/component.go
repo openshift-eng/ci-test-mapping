@@ -51,6 +51,18 @@ var LPacmComponent = Component{
 			// together with the exclusion narrowing once that step migrates
 			// (INTEROP-9629).
 			{Suite: "lp-interop--OPP--acm-obs-odf", Capabilities: []string{"OPP"}},
+			// Bare CLC suites from acm/tests suites (INTEROP-9630): when MAP_TESTS is
+			// false or the carrier is empty they emit without the lp-interop prefix,
+			// so no prefix regex can catch them. Exact match avoids Unknown.
+			{Suite: "acm-tests-clc-smoke", Capabilities: []string{"OPP"}},
+			{Suite: "acm-tests-clc-create", Capabilities: []string{"OPP"}},
+			// Cross-gate platform-infra suites (INTEROP-9630): lp-interop--OPP--policies
+			// asserts ACM policy governance (21 cases) and lp-interop--OPP--skip-gate
+			// is the program-level skip-ratio gate; both pre-date OPP product-prefix
+			// renaming and have no narrow platform owner, so they route to the
+			// existing LP--ACM component rather than minting a new one.
+			{Suite: "lp-interop--OPP--policies", Capabilities: []string{"OPP"}},
+			{Suite: "lp-interop--OPP--skip-gate", Capabilities: []string{"OPP"}},
 		},
 	},
 }
