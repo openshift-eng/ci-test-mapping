@@ -32,10 +32,6 @@
     "Suite": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests"
   },
   {
-    "Name": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests \"after each\" hook: test for \"(OCP-50532, memodi, Network_Observability) should validate filters\"",
-    "Suite": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests"
-  },
-  {
     "Name": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests \"after each\" hook: test for \"(OCP-50532, memodi, Network_Observability) should validate netflow table features\"",
     "Suite": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests"
   },
@@ -228,10 +224,6 @@
     "Suite": "(OCP-56222 Network_Observability) Quick Filters test"
   },
   {
-    "Name": "(OCP-56222 Network_Observability) Quick Filters test \"before each\" hook: any netflow table test for \"(OCP-56222, memodi, Network_Observability) should verify quick filters add\"",
-    "Suite": "(OCP-56222 Network_Observability) Quick Filters test"
-  },
-  {
     "Name": "(OCP-56222 Network_Observability) Quick Filters test (OCP-56222, memodi, Network_Observability) should verify quick filters add",
     "Suite": "(OCP-56222 Network_Observability) Quick Filters test"
   },
@@ -316,10 +308,6 @@
     "Suite": "(OCP-67087 Network_Observability) DNSTracking test"
   },
   {
-    "Name": "(OCP-67087 Network_Observability) DNSTracking test \"before all\" hook: any test for \"(OCP-67087, aramesha, Network_Observability) Validate DNS over TCP and UDP\"",
-    "Suite": "(OCP-67087 Network_Observability) DNSTracking test"
-  },
-  {
     "Name": "(OCP-67087 Network_Observability) DNSTracking test \"before all\" hook: any test for \"(OCP-67087, aramesha, Network_Observability) Validate DNSLatencies edge label and Query Summary stats\"",
     "Suite": "(OCP-67087 Network_Observability) DNSTracking test"
   },
@@ -366,10 +354,6 @@
   {
     "Name": "(OCP-67615, OCP-72874 Network_Observability) Return external traffic and custom subnet labels test (OCP-67615, aramesha, Network_Observability) External traffic and custom subnet label",
     "Suite": "(OCP-67615, OCP-72874 Network_Observability) Return external traffic and custom subnet labels test"
-  },
-  {
-    "Name": "(OCP-67617 Network_Observability) User in group with cluster-admin role \"after all\" hook for \"(OCP-67617, aramesha, Network_Observability) should verify user NOT in group with cluster-admin role is NOT able to access flows\"",
-    "Suite": "(OCP-67617 Network_Observability) User in group with cluster-admin role"
   },
   {
     "Name": "(OCP-67617 Network_Observability) User in group with cluster-admin role \"after all\" hook: all tests for \"(OCP-67617, aramesha, Network_Observability) should verify user in group with cluster-admin role is able to access flows\"",
@@ -480,10 +464,6 @@
     "Suite": "(OCP-68246 Network_Observability) FlowRTT test"
   },
   {
-    "Name": "(OCP-68246 Network_Observability) FlowRTT test (OCP-68246, aramesha, Network_Observability) Verify default flowRTT column",
-    "Suite": "(OCP-68246 Network_Observability) FlowRTT test"
-  },
-  {
     "Name": "(OCP-68246 Network_Observability) FlowRTT test (OCP-68246, aramesha, Network_Observability) Verify flowRTT column values",
     "Suite": "(OCP-68246 Network_Observability) FlowRTT test"
   },
@@ -549,10 +529,6 @@
   },
   {
     "Name": "(OCP-72610 Network_Observability) Export automation \"after each\" hook: test for \"(OCP-72610, aramesha, Network_Observability) should validate exporting panels\"",
-    "Suite": "(OCP-72610 Network_Observability) Export automation"
-  },
-  {
-    "Name": "(OCP-72610 Network_Observability) Export automation \"after each\" hook: test for \"(OCP-72610, aramesha, Network_Observability) should validate exporting table view\"",
     "Suite": "(OCP-72610 Network_Observability) Export automation"
   },
   {
@@ -822,10 +798,6 @@
   {
     "Name": "Check on hypershift provisined cluster (OCP-51733,yanpzhan,UserInterface)) Check no idp alert for temporary administrative user on HyperShift Provisioned Clusters",
     "Suite": "Check on hypershift provisined cluster"
-  },
-  {
-    "Name": "Check rollout restart and retry in Deployment/DC \"after all\" hook for \"(OCP-52579, xiyuzhao) Add Rollout Restart and Retry function to Deployment/Deployment Config\"",
-    "Suite": "Check rollout restart and retry in Deployment/DC"
   },
   {
     "Name": "Check rollout restart and retry in Deployment/DC \"after all\" hook for \"(OCP-52579,xiyuzhao,UserInterface) Add Rollout Restart and Retry function to Deployment/Deployment Config\"",
@@ -1841,10 +1813,6 @@
   },
   {
     "Name": "Netflow Zone and multiCluster test \"before all\" hook: any test for \"(OCP-71525, aramesha, Network_Observability) should validate zone/multiCluster columns\"",
-    "Suite": "Netflow Zone and multiCluster test"
-  },
-  {
-    "Name": "Netflow Zone and multiCluster test (OCP-71524, aramesha, Network_Observability) should verify zone/cluster scope topology",
     "Suite": "Netflow Zone and multiCluster test"
   },
   {

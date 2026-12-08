@@ -53396,6 +53396,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:af92c5fbba34ae1f9fd85a3c8ca71110",
+    "Name": "External Storage [Driver: file.csi.azure.com] [Testpattern: Dynamic PV (default fs)(allowExpansion)] OpenShift CSI extended - RWX volume expand should resize filesystem volume while mounted ReadWriteMany from multiple nodes",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Storage / Kubernetes External Components",
+    "Capabilities": [
+      "Dynamic PV (default fs)(allowExpansion)"
+    ],
+    "JIRAComponent": "Storage / Kubernetes External Components",
+    "JIRAComponentID": "14777"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:4eb2f357d087ab403b595cbe87a5f273",
     "Name": "External Storage [Driver: file.csi.azure.com] [Testpattern: Dynamic PV (default fs)(allowExpansion)] volume-expand Verify if offline PVC expansion works",
     "Suite": "openshift-tests",

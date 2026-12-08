@@ -130,22 +130,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests:194bdc18fc95f76e8b4eea78f7e82aee",
-    "Name": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests \"after each\" hook: test for \"(OCP-50532, memodi, Network_Observability) should validate filters\"",
-    "Suite": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests:20d96bc5df2e58903a54cfe2d459a4d8",
     "Name": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests \"after each\" hook: test for \"(OCP-50532, memodi, Network_Observability) should validate netflow table features\"",
     "Suite": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests",
@@ -914,22 +898,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "(OCP-56222 Network_Observability) Quick Filters test:ea1e77ede45513453fb02789aa98e05c",
-    "Name": "(OCP-56222 Network_Observability) Quick Filters test \"before each\" hook: any netflow table test for \"(OCP-56222, memodi, Network_Observability) should verify quick filters add\"",
-    "Suite": "(OCP-56222 Network_Observability) Quick Filters test",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "(OCP-56222 Network_Observability) Quick Filters test:442d20a4fed14ad2c851e213b917a0d8",
     "Name": "(OCP-56222 Network_Observability) Quick Filters test (OCP-56222, memodi, Network_Observability) should verify quick filters add",
     "Suite": "(OCP-56222 Network_Observability) Quick Filters test",
@@ -1266,22 +1234,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "(OCP-67087 Network_Observability) DNSTracking test:5c979a5411eccb41173c1bf909fd610c",
-    "Name": "(OCP-67087 Network_Observability) DNSTracking test \"before all\" hook: any test for \"(OCP-67087, aramesha, Network_Observability) Validate DNS over TCP and UDP\"",
-    "Suite": "(OCP-67087 Network_Observability) DNSTracking test",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "(OCP-67087 Network_Observability) DNSTracking test:00298c5f179fa40266b749dc5f8e757f",
     "Name": "(OCP-67087 Network_Observability) DNSTracking test \"before all\" hook: any test for \"(OCP-67087, aramesha, Network_Observability) Validate DNSLatencies edge label and Query Summary stats\"",
     "Suite": "(OCP-67087 Network_Observability) DNSTracking test",
@@ -1461,22 +1413,6 @@
     "ID": "(OCP-67615, OCP-72874 Network_Observability) Return external traffic and custom subnet labels test:a225cdfa3a94f962420b6dbad3f20d33",
     "Name": "(OCP-67615, OCP-72874 Network_Observability) Return external traffic and custom subnet labels test (OCP-67615, aramesha, Network_Observability) External traffic and custom subnet label",
     "Suite": "(OCP-67615, OCP-72874 Network_Observability) Return external traffic and custom subnet labels test",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "(OCP-67617 Network_Observability) User in group with cluster-admin role:af0c8105dc0c92fcc1c8e69b1d822a9d",
-    "Name": "(OCP-67617 Network_Observability) User in group with cluster-admin role \"after all\" hook for \"(OCP-67617, aramesha, Network_Observability) should verify user NOT in group with cluster-admin role is NOT able to access flows\"",
-    "Suite": "(OCP-67617 Network_Observability) User in group with cluster-admin role",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -1922,22 +1858,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "(OCP-68246 Network_Observability) FlowRTT test:b7270be582966e0451d8e670048b5970",
-    "Name": "(OCP-68246 Network_Observability) FlowRTT test (OCP-68246, aramesha, Network_Observability) Verify default flowRTT column",
-    "Suite": "(OCP-68246 Network_Observability) FlowRTT test",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "(OCP-68246 Network_Observability) FlowRTT test:062319b39b4f2171c2f44bd6bbea85ae",
     "Name": "(OCP-68246 Network_Observability) FlowRTT test (OCP-68246, aramesha, Network_Observability) Verify flowRTT column values",
     "Suite": "(OCP-68246 Network_Observability) FlowRTT test",
@@ -2196,22 +2116,6 @@
     "Kind": "TestOwnership",
     "ID": "(OCP-72610 Network_Observability) Export automation:c258ad236412b4d13882d438ff2863d4",
     "Name": "(OCP-72610 Network_Observability) Export automation \"after each\" hook: test for \"(OCP-72610, aramesha, Network_Observability) should validate exporting panels\"",
-    "Suite": "(OCP-72610 Network_Observability) Export automation",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "(OCP-72610 Network_Observability) Export automation:ee810848ee1f72f79af1a338bba56a3b",
-    "Name": "(OCP-72610 Network_Observability) Export automation \"after each\" hook: test for \"(OCP-72610, aramesha, Network_Observability) should validate exporting table view\"",
     "Suite": "(OCP-72610 Network_Observability) Export automation",
     "Product": "OpenShift",
     "Priority": 0,
@@ -3294,22 +3198,6 @@
     ],
     "JIRAComponent": "HyperShift",
     "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Check rollout restart and retry in Deployment/DC:fd26e92cf37336e3eeca6cd7656daa60",
-    "Name": "Check rollout restart and retry in Deployment/DC \"after all\" hook for \"(OCP-52579, xiyuzhao) Add Rollout Restart and Retry function to Deployment/Deployment Config\"",
-    "Suite": "Check rollout restart and retry in Deployment/DC",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "openshift-controller-manager / controller-manager",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "openshift-controller-manager / controller-manager",
-    "JIRAComponentID": "14809"
   },
   {
     "APIVersion": "v1",
@@ -7364,22 +7252,6 @@
     "Kind": "TestOwnership",
     "ID": "Netflow Zone and multiCluster test:ba72aa05abf309b50c4329b79e6f24e9",
     "Name": "Netflow Zone and multiCluster test \"before all\" hook: any test for \"(OCP-71525, aramesha, Network_Observability) should validate zone/multiCluster columns\"",
-    "Suite": "Netflow Zone and multiCluster test",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Netflow Zone and multiCluster test:34ca1c506e3d0ff8fb58d1ac2e42476c",
-    "Name": "Netflow Zone and multiCluster test (OCP-71524, aramesha, Network_Observability) should verify zone/cluster scope topology",
     "Suite": "Netflow Zone and multiCluster test",
     "Product": "OpenShift",
     "Priority": 0,
