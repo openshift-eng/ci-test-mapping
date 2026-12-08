@@ -12860,6 +12860,10 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "External Storage [Driver: file.csi.azure.com] [Testpattern: Dynamic PV (default fs)(allowExpansion)] OpenShift CSI extended - RWX volume expand should resize filesystem volume while mounted ReadWriteMany from multiple nodes",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "External Storage [Driver: file.csi.azure.com] [Testpattern: Dynamic PV (default fs)(allowExpansion)] volume-expand Verify if offline PVC expansion works",
     "Suite": "openshift-tests"
   },
