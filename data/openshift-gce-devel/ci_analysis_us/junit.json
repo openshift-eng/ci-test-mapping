@@ -164848,6 +164848,558 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "[Monitor:psa-label-checker][Jira:\"apiserver-auth\"] monitor test psa-label-checker cleanup",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][Jira:\"apiserver-auth\"] monitor test psa-label-checker cleanup",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][Jira:\"apiserver-auth\"] monitor test psa-label-checker collection",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][Jira:\"apiserver-auth\"] monitor test psa-label-checker collection",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][Jira:\"apiserver-auth\"] monitor test psa-label-checker interval construction",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][Jira:\"apiserver-auth\"] monitor test psa-label-checker interval construction",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][Jira:\"apiserver-auth\"] monitor test psa-label-checker preparation",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][Jira:\"apiserver-auth\"] monitor test psa-label-checker preparation",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][Jira:\"apiserver-auth\"] monitor test psa-label-checker setup",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][Jira:\"apiserver-auth\"] monitor test psa-label-checker setup",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][Jira:\"apiserver-auth\"] monitor test psa-label-checker test evaluation",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][Jira:\"apiserver-auth\"] monitor test psa-label-checker test evaluation",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][Jira:\"apiserver-auth\"] monitor test psa-label-checker writing to storage",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][Jira:\"apiserver-auth\"] monitor test psa-label-checker writing to storage",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-apiserver must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-apiserver must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-apiserver-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-apiserver-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-authentication must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-authentication must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-authentication-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-authentication-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-catalogd must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-catalogd must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cloud-controller-manager must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cloud-controller-manager must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cloud-controller-manager-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cloud-controller-manager-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cloud-credential-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cloud-credential-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cloud-network-config-controller must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cloud-network-config-controller must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-api must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-api must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-api-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-api-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-csi-drivers must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-csi-drivers must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-machine-approver must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-machine-approver must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-node-tuning-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-node-tuning-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-olm-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-olm-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-samples-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-samples-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-storage-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-storage-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-version must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-cluster-version must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-compatibility-requirements-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-compatibility-requirements-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-config-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-config-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-console must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-console must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-console-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-console-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-controller-manager must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-controller-manager must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-controller-manager-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-controller-manager-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-dns must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-dns must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-dns-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-dns-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-e2e-loki must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-e2e-loki must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-etcd must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-etcd must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-etcd-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-etcd-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-image-registry must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-image-registry must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-ingress must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-ingress must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-ingress-canary must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-ingress-canary must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-ingress-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-ingress-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-insights must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-insights must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kni-infra must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-apiserver must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-apiserver must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-apiserver-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-apiserver-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-controller-manager must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-controller-manager must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-controller-manager-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-controller-manager-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-scheduler must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-scheduler must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-scheduler-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-scheduler-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-storage-version-migrator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-storage-version-migrator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-storage-version-migrator-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-kube-storage-version-migrator-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-machine-api must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-machine-api must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-machine-config-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-machine-config-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-manila-csi-driver must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-manila-csi-driver must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-marketplace must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-marketplace must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-monitoring must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-monitoring must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-multus must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-multus must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-network-console must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-network-console must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-network-diagnostics must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-network-diagnostics must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-network-node-identity must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-network-node-identity must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-network-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-network-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-oauth-apiserver must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-oauth-apiserver must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-openstack-infra must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-openstack-infra must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-operator-controller must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-operator-controller must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-operator-lifecycle-manager must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-operator-lifecycle-manager must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-ovn-kubernetes must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-ovn-kubernetes must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-route-controller-manager must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-route-controller-manager must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-service-ca must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-service-ca must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-service-ca-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-service-ca-operator must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-user-workload-monitoring must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-vsphere-infra must set the pod security admission level labels",
+    "Suite": "openshift-tests-upgrade"
+  },
+  {
+    "Name": "[Monitor:psa-label-checker][sig-auth] namespace openshift-vsphere-infra must set the pod security admission level labels",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "[Monitor:rbac-cluster-admin-escalation-checker][Jira:\"kube-apiserver\"] monitor test rbac-cluster-admin-escalation-checker cleanup",
     "Suite": "openshift-tests-upgrade"
   },
@@ -279990,6 +280542,10 @@
   {
     "Name": "acm-connectivity",
     "Suite": "lp-interop--OPP--smoke"
+  },
+  {
+    "Name": "acm-upgrade-success",
+    "Suite": "lp-interop--ACM--OPP--interop-opp-product-upgrade-acm"
   },
   {
     "Name": "acs-deploy",
