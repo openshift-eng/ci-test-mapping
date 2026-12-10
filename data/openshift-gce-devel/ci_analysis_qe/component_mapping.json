@@ -148554,22 +148554,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Network_Observability:7373f9d637a58d69638ea2ddf040418f",
-    "Name": "OCP-77894:memodi:Network_Observability:[sig-netobserv] Network_Observability with Loki TechPreview Network Policies Correlation [Serial]",
-    "Suite": "Network_Observability",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / NetObserv",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / NetObserv",
-    "JIRAComponentID": "14957"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Network_Edge:516012a511da233c2d930caf31deb281",
     "Name": "OCP-77906:shudili:Network_Edge:[sig-network-edge] Network_Edge Component_Router Enable ALPN for reencrypt routes when DCM is enabled",
     "Suite": "Network_Edge",
@@ -152891,22 +152875,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Network_Observability:0d13ca1f82cc1a15b812ba0b3daee03a",
-    "Name": "OCP-81410:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki NetObserv with eBPF manager [Serial][Slow]",
-    "Suite": "Network_Observability",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / NetObserv",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / NetObserv",
-    "JIRAComponentID": "14957"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "OLM:e7c8952eea291b5fcfeebba61edab7bb",
     "Name": "OCP-81450:kuiwang:OLM:[sig-olm] olmv1 create and delete operator repeatedly to check cpu",
     "Suite": "OLM",
@@ -153111,22 +153079,6 @@
     ],
     "JIRAComponent": "cert-manager",
     "JIRAComponentID": "14833"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Network_Observability:f864dc206ef0055a0067d2e65853db41",
-    "Name": "OCP-81677:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Validate UDN with NetObserv [Serial]",
-    "Suite": "Network_Observability",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / NetObserv",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / NetObserv",
-    "JIRAComponentID": "14957"
   },
   {
     "APIVersion": "v1",
@@ -154039,22 +153991,6 @@
     ],
     "JIRAComponent": "Machine Config Operator",
     "JIRAComponentID": "14737"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Network_Observability:9fe6d28de4374e2035c9524032ecad3e",
-    "Name": "OCP-83022:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Validate CUDN with Localnet [Serial]",
-    "Suite": "Network_Observability",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / NetObserv",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / NetObserv",
-    "JIRAComponentID": "14957"
   },
   {
     "APIVersion": "v1",
@@ -155965,22 +155901,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Network_Observability:9dcd36ac993526e3cba4b36c762c52ee",
-    "Name": "OCP-85887:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with VMs Verify UDN with VMs [Disruptive] [Serial][Slow]",
-    "Suite": "Network_Observability",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / NetObserv",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / NetObserv",
-    "JIRAComponentID": "14957"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "MCO:1e0aa75f3ff7087a60976c067514bf95",
     "Name": "OCP-85901:ptalgulk:MCO:[sig-mco] MCO MachineConfigNode [P1] Apply MOSC to Existing Nodes and Verify MCN Image Status [Disruptive] [Serial]",
     "Suite": "MCO",
@@ -155993,22 +155913,6 @@
     ],
     "JIRAComponent": "Machine Config Operator",
     "JIRAComponentID": "14737"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Network_Observability:351abbc730e361124050aeaecdd15434",
-    "Name": "OCP-85935:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with VMs Validate CUDN with Localnet and VMs[Serial]",
-    "Suite": "Network_Observability",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / NetObserv",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / NetObserv",
-    "JIRAComponentID": "14957"
   },
   {
     "APIVersion": "v1",
@@ -156249,22 +156153,6 @@
     ],
     "JIRAComponent": "oc-mirror",
     "JIRAComponentID": "14970"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Network_Observability:31761926441255ee8c95c193446d0d47",
-    "Name": "OCP-86372:kapjain:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify Gateway API three-level owner metadata [Serial]",
-    "Suite": "Network_Observability",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / NetObserv",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / NetObserv",
-    "JIRAComponentID": "14957"
   },
   {
     "APIVersion": "v1",
