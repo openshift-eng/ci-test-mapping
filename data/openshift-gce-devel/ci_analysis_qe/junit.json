@@ -37136,10 +37136,6 @@
     "Suite": "SDN"
   },
   {
-    "Name": "OCP-77894:memodi:Network_Observability:[sig-netobserv] Network_Observability with Loki TechPreview Network Policies Correlation [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-77906:shudili:Network_Edge:[sig-network-edge] Network_Edge Component_Router Enable ALPN for reencrypt routes when DCM is enabled",
     "Suite": "Network_Edge"
   },
@@ -38220,10 +38216,6 @@
     "Suite": "MCO"
   },
   {
-    "Name": "OCP-81410:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki NetObserv with eBPF manager [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-81450:kuiwang:OLM:[sig-olm] olmv1 create and delete operator repeatedly to check cpu",
     "Suite": "OLM"
   },
@@ -38274,10 +38266,6 @@
   {
     "Name": "OCP-81666:jitli:OAP:[sig-oap] OAP eso Check ESO decoding strategies",
     "Suite": "OAP"
-  },
-  {
-    "Name": "OCP-81677:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Validate UDN with NetObserv [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-81693:jfan:OAP:[sig-oap] OAP sscsi SSCSI drivers containers to have readOnlyRootFilesystem",
@@ -38506,10 +38494,6 @@
   {
     "Name": "OCP-82976:ptalgulk:MCO:[sig-mco] MCO Storage MachineConfigOperator creates incorrect file contents if compression field is specified [Disruptive] [Serial]",
     "Suite": "MCO"
-  },
-  {
-    "Name": "OCP-83022:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Validate CUDN with Localnet [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-83026:jiazha:OLM:[sig-operators] OLM v1 oprun should clusterextension updates sometimes failed with the following error from the CRDUpgradeCheck resource: unknown change, refusing to determine that change is safe.",
@@ -38988,16 +38972,8 @@
     "Suite": "Hypershift"
   },
   {
-    "Name": "OCP-85887:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with VMs Verify UDN with VMs [Disruptive] [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-85901:ptalgulk:MCO:[sig-mco] MCO MachineConfigNode [P1] Apply MOSC to Existing Nodes and Verify MCN Image Status [Disruptive] [Serial]",
     "Suite": "MCO"
-  },
-  {
-    "Name": "OCP-85935:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with VMs Validate CUDN with Localnet and VMs[Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-85950:shudili:Network_Edge:[sig-network-edge] Network_Edge Component_Router Propagate ingress labels to routes",
@@ -39058,10 +39034,6 @@
   {
     "Name": "OCP-86309:maxu:Workloads:[sig-cli] Workloads ocmirror v2 works well Enabling signature mirroring as default[Serial]",
     "Suite": "Workloads"
-  },
-  {
-    "Name": "OCP-86372:kapjain:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify Gateway API three-level owner metadata [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-86388:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify flowCollectorSlice collectionMode: AllowList [Serial]",
