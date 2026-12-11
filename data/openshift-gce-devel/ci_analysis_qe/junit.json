@@ -24,10 +24,6 @@
     "Suite": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table Query Options"
   },
   {
-    "Name": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table Query Options (OCP-68125, aramesha, Network_Observability)should verify DSCP column is enbaled by default",
-    "Suite": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table Query Options"
-  },
-  {
     "Name": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests \"after all\" hook: all tests for \"(OCP-50532, memodi, Network_Observability) should validate netflow table features\"",
     "Suite": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests"
   },
@@ -60,15 +56,7 @@
     "Suite": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests"
   },
   {
-    "Name": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests (OCP-59408, memodi, Network_Observability) should verify histogram",
-    "Suite": "(OCP-50532, OCP-50531, OCP-50530, OCP-59408 Network_Observability) Netflow Table view tests"
-  },
-  {
     "Name": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features \"after all\" hook: after all tests are done for \"(OCP-53591, memodi, Network_Observability) should verify group owners\"",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features \"after each\" hook: after each tests for \"(OCP-53591, memodi, Network_Observability) should verify group owners\"",
     "Suite": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features"
   },
   {
@@ -76,67 +64,11 @@
     "Suite": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features"
   },
   {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features (OCP-53591, memodi, Network_Observability) should verify badges display/hidden",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features (OCP-53591, memodi, Network_Observability) should verify edges display/hidden",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features (OCP-53591, memodi, Network_Observability) should verify edges labels can be displayed/hidden",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features (OCP-53591, memodi, Network_Observability) should verify group expand/collapse",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features (OCP-53591, memodi, Network_Observability) should verify group owners",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology edges,labels, badges features"
-  },
-  {
     "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features \"after all\" hook: after all tests are done for \"(OCP-53591, memodi, Network_Observability) should verify namespace scope\"",
     "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
   },
   {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features \"after each\" hook: test for \"(OCP-53591, memodi, Network_Observability) should verify namespace scope\"",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
-  },
-  {
     "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features \"before all\" hook: any test for \"(OCP-53591, memodi, Network_Observability) should verify namespace scope\"",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features (OCP-53591, memodi) should verify resource scope",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features (OCP-53591, memodi, Network_Observability) should verify group NS",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features (OCP-53591, memodi, Network_Observability) should verify group NS+Owners",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features (OCP-53591, memodi, Network_Observability) should verify group Nodes",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features (OCP-53591, memodi, Network_Observability) should verify group Nodes+NS",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features (OCP-53591, memodi, Network_Observability) should verify group Nodes+Owners",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features (OCP-53591, memodi, Network_Observability) should verify namespace scope",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology groups features (OCP-53591, memodi, Network_Observability) should verify owner scope",
     "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
   },
   {
@@ -157,14 +89,6 @@
   },
   {
     "Name": "(OCP-53591 Network_Observability) Netflow Topology view features \"before each\" hook: run before each test for \"(OCP-53591, memodi, Network_Observability) should verify topology page features\"",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology view features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology view features (OCP-53591, memodi, Network_Observability) should verify local storage",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology view features"
-  },
-  {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology view features (OCP-53591, memodi, Network_Observability) should verify side panel",
     "Suite": "(OCP-53591 Network_Observability) Netflow Topology view features"
   },
   {
@@ -208,15 +132,7 @@
     "Suite": "(OCP-54839 Network_Observability) Netflow Overview page tests"
   },
   {
-    "Name": "(OCP-54839 Network_Observability) Netflow Overview page tests (OCP-54839, aramesha, Network_Observability) should validate query summary panel",
-    "Suite": "(OCP-54839 Network_Observability) Netflow Overview page tests"
-  },
-  {
     "Name": "(OCP-56222 Network_Observability) Quick Filters test \"after all\" hook: all tests for \"(OCP-56222, memodi, Network_Observability) should verify quick filters add\"",
-    "Suite": "(OCP-56222 Network_Observability) Quick Filters test"
-  },
-  {
-    "Name": "(OCP-56222 Network_Observability) Quick Filters test \"after each\" hook: test for \"(OCP-56222, memodi, Network_Observability) should verify quick filters add\"",
     "Suite": "(OCP-56222 Network_Observability) Quick Filters test"
   },
   {
@@ -224,19 +140,7 @@
     "Suite": "(OCP-56222 Network_Observability) Quick Filters test"
   },
   {
-    "Name": "(OCP-56222 Network_Observability) Quick Filters test (OCP-56222, memodi, Network_Observability) should verify quick filters add",
-    "Suite": "(OCP-56222 Network_Observability) Quick Filters test"
-  },
-  {
-    "Name": "(OCP-56222 Network_Observability) Quick Filters test (OCP-56222, memodi, Network_Observability) should verify quick filters remove",
-    "Suite": "(OCP-56222 Network_Observability) Quick Filters test"
-  },
-  {
     "Name": "(OCP-66141 Network_Observability) PacketDrop dashboards test \"after all\" hook: Delete flowcollector for \"(OCP-66141, aramesha, Network_Observability) Validate PacketDrop edge labels and Query Summary stats\"",
-    "Suite": "(OCP-66141 Network_Observability) PacketDrop dashboards test"
-  },
-  {
-    "Name": "(OCP-66141 Network_Observability) PacketDrop dashboards test \"after all\" hook: Delete flowcollector for \"(OCP-66141, aramesha, Network_Observability) Validate packetDrop dashboards\"",
     "Suite": "(OCP-66141 Network_Observability) PacketDrop dashboards test"
   },
   {
@@ -244,47 +148,11 @@
     "Suite": "(OCP-66141 Network_Observability) PacketDrop dashboards test"
   },
   {
-    "Name": "(OCP-66141 Network_Observability) PacketDrop dashboards test (OCP-66141, aramesha, Network_Observability) Validate PacketDrop edge labels and Query Summary stats",
-    "Suite": "(OCP-66141 Network_Observability) PacketDrop dashboards test"
-  },
-  {
-    "Name": "(OCP-66141 Network_Observability) PacketDrop dashboards test (OCP-66141, aramesha, Network_Observability) Validate packetDrop dashboards",
-    "Suite": "(OCP-66141 Network_Observability) PacketDrop dashboards test"
-  },
-  {
-    "Name": "(OCP-66141 Network_Observability) PacketDrop test \"after all\" hook: Delete flowcollector for \"(OCP-66141, aramesha, Network_Observability) Validate packetDrop filters\"",
-    "Suite": "(OCP-66141 Network_Observability) PacketDrop test"
-  },
-  {
     "Name": "(OCP-66141 Network_Observability) PacketDrop test \"after all\" hook: Delete flowcollector for \"(OCP-66141, aramesha, Network_Observability) Verify packetDrop panels\"",
     "Suite": "(OCP-66141 Network_Observability) PacketDrop test"
   },
   {
-    "Name": "(OCP-66141 Network_Observability) PacketDrop test \"after each\" hook: test for \"(OCP-66141, aramesha, Network_Observability) Validate packetDrop filters\"",
-    "Suite": "(OCP-66141 Network_Observability) PacketDrop test"
-  },
-  {
-    "Name": "(OCP-66141 Network_Observability) PacketDrop test \"after each\" hook: test for \"(OCP-66141, aramesha, Network_Observability) Verify packetDrop panels\"",
-    "Suite": "(OCP-66141 Network_Observability) PacketDrop test"
-  },
-  {
     "Name": "(OCP-66141 Network_Observability) PacketDrop test \"before all\" hook: any test for \"(OCP-66141, aramesha, Network_Observability) Verify packetDrop panels\"",
-    "Suite": "(OCP-66141 Network_Observability) PacketDrop test"
-  },
-  {
-    "Name": "(OCP-66141 Network_Observability) PacketDrop test (OCP-66141, aramesha, Network_Observability) Validate packetDrop filters",
-    "Suite": "(OCP-66141 Network_Observability) PacketDrop test"
-  },
-  {
-    "Name": "(OCP-66141 Network_Observability) PacketDrop test (OCP-66141, aramesha, Network_Observability) Verify packetDrop Query Options filters",
-    "Suite": "(OCP-66141 Network_Observability) PacketDrop test"
-  },
-  {
-    "Name": "(OCP-66141 Network_Observability) PacketDrop test (OCP-66141, aramesha, Network_Observability) Verify packetDrop panels",
-    "Suite": "(OCP-66141 Network_Observability) PacketDrop test"
-  },
-  {
-    "Name": "(OCP-66141 Network_Observability) PacketDrop test (OCP-66141, aramesha, Network_Observability) verify packetDrop panels",
     "Suite": "(OCP-66141 Network_Observability) PacketDrop test"
   },
   {
@@ -324,18 +192,6 @@
     "Suite": "(OCP-67087 Network_Observability) DNSTracking test"
   },
   {
-    "Name": "(OCP-67087 Network_Observability) DNSTracking test (OCP-67087, aramesha, Network_Observability) Validate DNS over TCP and UDP",
-    "Suite": "(OCP-67087 Network_Observability) DNSTracking test"
-  },
-  {
-    "Name": "(OCP-67087 Network_Observability) DNSTracking test (OCP-67087, aramesha, Network_Observability) Validate DNSLatencies edge label and Query Summary stats",
-    "Suite": "(OCP-67087 Network_Observability) DNSTracking test"
-  },
-  {
-    "Name": "(OCP-67087 Network_Observability) DNSTracking test (OCP-67087, aramesha, Network_Observability) Validate DNSTracking dashboards",
-    "Suite": "(OCP-67087 Network_Observability) DNSTracking test"
-  },
-  {
     "Name": "(OCP-67087 Network_Observability) DNSTracking test (OCP-67087, aramesha, Network_Observability) Verify DNSTracking panels and Query Summary",
     "Suite": "(OCP-67087 Network_Observability) DNSTracking test"
   },
@@ -344,15 +200,7 @@
     "Suite": "(OCP-67615, OCP-72874 Network_Observability) Return external traffic and custom subnet labels test"
   },
   {
-    "Name": "(OCP-67615, OCP-72874 Network_Observability) Return external traffic and custom subnet labels test \"after each\" hook: test for \"(OCP-67615, aramesha, Network_Observability) External traffic and custom subnet label\"",
-    "Suite": "(OCP-67615, OCP-72874 Network_Observability) Return external traffic and custom subnet labels test"
-  },
-  {
     "Name": "(OCP-67615, OCP-72874 Network_Observability) Return external traffic and custom subnet labels test \"before all\" hook: any test for \"(OCP-67615, aramesha, Network_Observability) External traffic and custom subnet label\"",
-    "Suite": "(OCP-67615, OCP-72874 Network_Observability) Return external traffic and custom subnet labels test"
-  },
-  {
-    "Name": "(OCP-67615, OCP-72874 Network_Observability) Return external traffic and custom subnet labels test (OCP-67615, aramesha, Network_Observability) External traffic and custom subnet label",
     "Suite": "(OCP-67615, OCP-72874 Network_Observability) Return external traffic and custom subnet labels test"
   },
   {
@@ -364,59 +212,11 @@
     "Suite": "(OCP-67617 Network_Observability) User in group with cluster-admin role"
   },
   {
-    "Name": "(OCP-67617 Network_Observability) User in group with cluster-admin role (OCP-67617, aramesha, Network_Observability) should verify user NOT in group with cluster-admin role is NOT able to access flows",
-    "Suite": "(OCP-67617 Network_Observability) User in group with cluster-admin role"
-  },
-  {
-    "Name": "(OCP-67617 Network_Observability) User in group with cluster-admin role (OCP-67617, aramesha, Network_Observability) should verify user in group with cluster-admin role is able to access flows",
-    "Suite": "(OCP-67617 Network_Observability) User in group with cluster-admin role"
-  },
-  {
-    "Name": "(OCP-67725, memodi) Network_Observability Client Performances \"after all\" hook: suite for \"(OCP-67725, memodi, Network_Observability) should measure topology page load times\"",
-    "Suite": "(OCP-67725, memodi) Network_Observability Client Performances"
-  },
-  {
-    "Name": "(OCP-67725, memodi) Network_Observability Client Performances \"after each\" hook: test for \"(OCP-67725, memodi, Network_Observability) should measure overview page load times\"",
-    "Suite": "(OCP-67725, memodi) Network_Observability Client Performances"
-  },
-  {
-    "Name": "(OCP-67725, memodi) Network_Observability Client Performances \"after each\" hook: test for \"(OCP-67725, memodi, Network_Observability) should measure topology page load times\"",
-    "Suite": "(OCP-67725, memodi) Network_Observability Client Performances"
-  },
-  {
     "Name": "(OCP-67725, memodi) Network_Observability Client Performances \"before all\" hook: tests for \"(OCP-67725, memodi, Network_Observability) should measure overview page load times\"",
     "Suite": "(OCP-67725, memodi) Network_Observability Client Performances"
   },
   {
-    "Name": "(OCP-67725, memodi) Network_Observability Client Performances \"before each\" hook: test for \"(OCP-67725, memodi, Network_Observability) should measure topology page load times\"",
-    "Suite": "(OCP-67725, memodi) Network_Observability Client Performances"
-  },
-  {
-    "Name": "(OCP-67725, memodi) Network_Observability Client Performances (OCP-67725, memodi, Network_Observability) should measure overview page load times",
-    "Suite": "(OCP-67725, memodi) Network_Observability Client Performances"
-  },
-  {
-    "Name": "(OCP-67725, memodi) Network_Observability Client Performances (OCP-67725, memodi, Network_Observability) should measure table page load times",
-    "Suite": "(OCP-67725, memodi) Network_Observability Client Performances"
-  },
-  {
-    "Name": "(OCP-67725, memodi) Network_Observability Client Performances (OCP-67725, memodi, Network_Observability) should measure topology page load times",
-    "Suite": "(OCP-67725, memodi) Network_Observability Client Performances"
-  },
-  {
-    "Name": "(OCP-67782 Network_Observability) Large volume downloads counters test Large volume downloads test (OCP-67782, aramesha, Network_Observability) should verify large volume download counter",
-    "Suite": "Large volume downloads test"
-  },
-  {
-    "Name": "(OCP-68246 Network_Observability) FlowRTT test \"after all\" hook: Delete flowcollector for \"(OCP-68246, aramesha, Network_Observability) Validate flowRTT dashboards\"",
-    "Suite": "(OCP-68246 Network_Observability) FlowRTT test"
-  },
-  {
     "Name": "(OCP-68246 Network_Observability) FlowRTT test \"after all\" hook: Delete flowcollector for \"(OCP-68246, aramesha, Network_Observability) Validate flowRTT edge labels and Query Summary stats\"",
-    "Suite": "(OCP-68246 Network_Observability) FlowRTT test"
-  },
-  {
-    "Name": "(OCP-68246 Network_Observability) FlowRTT test \"after all\" hook: Delete flowcollector for \"(OCP-68246, aramesha, Network_Observability) Verify flowRTT column values\"",
     "Suite": "(OCP-68246 Network_Observability) FlowRTT test"
   },
   {
@@ -436,10 +236,6 @@
     "Suite": "(OCP-68246 Network_Observability) FlowRTT test"
   },
   {
-    "Name": "(OCP-68246 Network_Observability) FlowRTT test \"after each\" hook: test for \"(OCP-68246, aramesha, Network_Observability) Verify flowRTT panels\"",
-    "Suite": "(OCP-68246 Network_Observability) FlowRTT test"
-  },
-  {
     "Name": "(OCP-68246 Network_Observability) FlowRTT test \"before all\" hook: any test for \"(OCP-68246, aramesha, Network_Observability) Validate flowRTT edge labels and Query Summary stats\"",
     "Suite": "(OCP-68246 Network_Observability) FlowRTT test"
   },
@@ -453,14 +249,6 @@
   },
   {
     "Name": "(OCP-68246 Network_Observability) FlowRTT test \"before each\" hook: any flowRTT test for \"(OCP-68246, aramesha, Network_Observability) Verify flowRTT column values\"",
-    "Suite": "(OCP-68246 Network_Observability) FlowRTT test"
-  },
-  {
-    "Name": "(OCP-68246 Network_Observability) FlowRTT test (OCP-68246, aramesha, Network_Observability) Validate flowRTT dashboards",
-    "Suite": "(OCP-68246 Network_Observability) FlowRTT test"
-  },
-  {
-    "Name": "(OCP-68246 Network_Observability) FlowRTT test (OCP-68246, aramesha, Network_Observability) Validate flowRTT edge labels and Query Summary stats",
     "Suite": "(OCP-68246 Network_Observability) FlowRTT test"
   },
   {
@@ -485,10 +273,6 @@
   },
   {
     "Name": "(OCP-71525, OCP-71524 Network_Observability) Netflow Zone and multiCluster test \"after all\" hook: delete flowcollector and NetObs Operator for \"(OCP-71525, OCP-71524, aramesha, Network_Observability) should validate zone and multiCluster related columns\"",
-    "Suite": "(OCP-71525, OCP-71524 Network_Observability) Netflow Zone and multiCluster test"
-  },
-  {
-    "Name": "(OCP-71525, OCP-71524 Network_Observability) Netflow Zone and multiCluster test \"after each\" hook: test for \"(OCP-71525, OCP-71524, aramesha, Network_Observability) should validate zone and multiCluster related columns\"",
     "Suite": "(OCP-71525, OCP-71524 Network_Observability) Netflow Zone and multiCluster test"
   },
   {
@@ -528,27 +312,7 @@
     "Suite": "(OCP-71787 Network_Observability) Conversation tracking test"
   },
   {
-    "Name": "(OCP-72610 Network_Observability) Export automation \"after each\" hook: test for \"(OCP-72610, aramesha, Network_Observability) should validate exporting panels\"",
-    "Suite": "(OCP-72610 Network_Observability) Export automation"
-  },
-  {
     "Name": "(OCP-72610 Network_Observability) Export automation \"before all\" hook: any test for \"(OCP-72610, aramesha, Network_Observability) should validate exporting panels\"",
-    "Suite": "(OCP-72610 Network_Observability) Export automation"
-  },
-  {
-    "Name": "(OCP-72610 Network_Observability) Export automation \"before each\" hook: any export test for \"(OCP-72610, aramesha, Network_Observability) should validate exporting panels\"",
-    "Suite": "(OCP-72610 Network_Observability) Export automation"
-  },
-  {
-    "Name": "(OCP-72610 Network_Observability) Export automation (OCP-72610, aramesha, Network_Observability) should validate exporting panels",
-    "Suite": "(OCP-72610 Network_Observability) Export automation"
-  },
-  {
-    "Name": "(OCP-72610 Network_Observability) Export automation (OCP-72610, aramesha, Network_Observability) should validate exporting table view",
-    "Suite": "(OCP-72610 Network_Observability) Export automation"
-  },
-  {
-    "Name": "(OCP-72610 Network_Observability) Export automation (OCP-72610, aramesha, Network_Observability) should validate exporting topology view",
     "Suite": "(OCP-72610 Network_Observability) Export automation"
   },
   {
@@ -564,18 +328,6 @@
     "Suite": "(OCP-74049, OCP-73875 Network_Observability) Prometheus datasource only"
   },
   {
-    "Name": "(OCP-74049, OCP-73875 Network_Observability) Prometheus datasource only (OCP-73876, aramesha, Network_Observability), Verify prom dataSource in Administrator view as non-cluster-admin user",
-    "Suite": "(OCP-74049, OCP-73875 Network_Observability) Prometheus datasource only"
-  },
-  {
-    "Name": "(OCP-74049, OCP-73875 Network_Observability) Prometheus datasource only (OCP-74049, aramesha, Network_Observability), Verify Prom dataSource in Administrator view as cluster-admin user",
-    "Suite": "(OCP-74049, OCP-73875 Network_Observability) Prometheus datasource only"
-  },
-  {
-    "Name": "(OCP-74049, OCP-73875 Network_Observability) Prometheus datasource only (OCP-74049, aramesha, Network_Observability), prom dataSource only",
-    "Suite": "(OCP-74049, OCP-73875 Network_Observability) Prometheus datasource only"
-  },
-  {
     "Name": "(OCP-75874 Network_Observability) NetObserv developer view \"after all\" hook: after all tests are done for \"(OCP-75874, aramesha, Network_Observability) should verify developer view - Loki DataSource\"",
     "Suite": "(OCP-75874 Network_Observability) NetObserv developer view"
   },
@@ -585,14 +337,6 @@
   },
   {
     "Name": "(OCP-75874 Network_Observability) NetObserv developer view \"before all\" hook: any test for \"(OCP-75874, aramesha, Network_Observability) should verify developer view - Loki DataSource\"",
-    "Suite": "(OCP-75874 Network_Observability) NetObserv developer view"
-  },
-  {
-    "Name": "(OCP-75874 Network_Observability) NetObserv developer view (OCP-75874, aramesha, Network_Observability) should verify developer view - Loki DataSource",
-    "Suite": "(OCP-75874 Network_Observability) NetObserv developer view"
-  },
-  {
-    "Name": "(OCP-75874 Network_Observability) NetObserv developer view (OCP-75874, aramesha, Network_Observability) should verify developer view - Prom DataSource",
     "Suite": "(OCP-75874 Network_Observability) NetObserv developer view"
   },
   {
@@ -1808,15 +1552,7 @@
     "Suite": "Netflow Zone and multiCluster test"
   },
   {
-    "Name": "Netflow Zone and multiCluster test \"after each\" hook: test for \"(OCP-71525, aramesha, Network_Observability) should validate zone/multiCluster columns\"",
-    "Suite": "Netflow Zone and multiCluster test"
-  },
-  {
     "Name": "Netflow Zone and multiCluster test \"before all\" hook: any test for \"(OCP-71525, aramesha, Network_Observability) should validate zone/multiCluster columns\"",
-    "Suite": "Netflow Zone and multiCluster test"
-  },
-  {
-    "Name": "Netflow Zone and multiCluster test (OCP-71525, aramesha, Network_Observability) should validate zone/multiCluster columns",
     "Suite": "Netflow Zone and multiCluster test"
   },
   {
@@ -1844,10 +1580,6 @@
     "Suite": "Network_Observability flow dashboards tests"
   },
   {
-    "Name": "Network_Observability flow dashboards tests (OCP-63790, memodi, Network_Observability), should have flow-based dashboards",
-    "Suite": "Network_Observability flow dashboards tests"
-  },
-  {
     "Name": "Network_Observability health dashboards tests \"after all\" hook: delete flowcollector and NetObs Operator for \"(OCP-61893, memodi, Network_Observability), should have health dashboards\"",
     "Suite": "Network_Observability health dashboards tests"
   },
@@ -1856,23 +1588,11 @@
     "Suite": "Network_Observability health dashboards tests"
   },
   {
-    "Name": "Network_Observability health dashboards tests (OCP-61893, memodi, Network_Observability), should have health dashboards",
-    "Suite": "Network_Observability health dashboards tests"
-  },
-  {
     "Name": "Network_Observability networking dashboards tests \"before all\" hook: any test for \"(OCP-69944, aramesha, Network_Observability), should have OVN (Linux Subsystem Stats) dashboards\"",
     "Suite": "Network_Observability networking dashboards tests"
   },
   {
     "Name": "Network_Observability networking dashboards tests \"before all\" hook: any test for \"(OCP-69946, aramesha, Network_Observability), should have ingress operator dashboards\"",
-    "Suite": "Network_Observability networking dashboards tests"
-  },
-  {
-    "Name": "Network_Observability networking dashboards tests (OCP-69944, aramesha, Network_Observability), should have OVN (Linux Subsystem Stats) dashboards",
-    "Suite": "Network_Observability networking dashboards tests"
-  },
-  {
-    "Name": "Network_Observability networking dashboards tests (OCP-69946, aramesha, Network_Observability), should have ingress operator dashboards",
     "Suite": "Network_Observability networking dashboards tests"
   },
   {
@@ -17860,10 +17580,6 @@
     "Suite": "Network_Observability"
   },
   {
-    "Name": "OCP-45304:memodi:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify flow correctness and metrics [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-45307:yinzhou:Workloads:[sig-cli] Workloads check oc adm prune deployments to prune RS [Slow][Disruptive] [Serial]",
     "Suite": "Workloads"
   },
@@ -20809,10 +20525,6 @@
   },
   {
     "Name": "OCP-49107:memodi:Network_Observability:[sig-netobserv] Network_Observability Verify flow correctness and metrics [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-49107:memodi:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify flow correctness and metrics [Serial]",
     "Suite": "Network_Observability"
   },
   {
@@ -24032,22 +23744,6 @@
     "Suite": "Network_Observability"
   },
   {
-    "Name": "OCP-53595:memodi:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify flow correctness and metrics [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-53597:aramesha:Network_Observability:Verify network flows are captured with Kafka with TLS [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-53597:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Kafka Verify network flows are captured with Kafka with TLS [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-53597:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with Kafka Verify network flows are captured with Kafka with TLS [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-53605:shudili:Network_Edge:Expose a Configurable Reload Interval in HAproxy",
     "Suite": "Network_Edge"
   },
@@ -24924,10 +24620,6 @@
     "Suite": "Network_Observability"
   },
   {
-    "Name": "OCP-54840:memodi:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify flow correctness and metrics [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-54857:asood:SDN:Validate controller and pod can be scheduled based on node selectors [Serial]",
     "Suite": "SDN"
   },
@@ -25049,10 +24741,6 @@
   },
   {
     "Name": "OCP-54929:memodi:Network_Observability:[sig-netobserv] Network_Observability Verify flow correctness and metrics [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-54929:memodi:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify flow correctness and metrics [Serial]",
     "Suite": "Network_Observability"
   },
   {
@@ -26016,18 +25704,6 @@
     "Suite": "Network_Edge"
   },
   {
-    "Name": "OCP-56326:aramesha:Network_Observability:Verify network flows are captured with Kafka with TLS [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-56326:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Kafka Verify network flows are captured with Kafka with TLS [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-56326:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with Kafka Verify network flows are captured with Kafka with TLS [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-56351:xiyuan:Security_and_Compliance:[sig-isc] Security_and_Compliance Compliance_Operator Intra-release upgrade precheck and postchck for compliance operator upgrade [Slow][Serial]",
     "Suite": "Security_and_Compliance"
   },
@@ -26042,18 +25718,6 @@
   {
     "Name": "OCP-56354:jfrancoa:Windows_Containers:[sig-windows] Windows_Containers Stop dependent services before stopping a service in WICD [Disruptive] [Serial][Serial]",
     "Suite": "Windows_Containers"
-  },
-  {
-    "Name": "OCP-56362:aramesha:Network_Observability:Verify network flows are captured with Kafka with TLS [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-56362:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Kafka Verify network flows are captured with Kafka with TLS [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-56362:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with Kafka Verify network flows are captured with Kafka with TLS [Serial][Slow]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-56364:pewang:STORAGE:[Local-ephemeral-storage] [emptyDir] setting requests and limits should obey the LimitRange policy",
@@ -26452,26 +26116,6 @@
     "Suite": "Network_Edge"
   },
   {
-    "Name": "OCP-57397:aramesha:Network_Observability:Verify network-flows export with Kafka and netobserv installation without Loki [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-57397:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Kafka Verify network-flows export with Kafka and netobserv installation without Loki [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-57397:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Kafka Verify network-flows export with Kafka and netobserv installation without Loki and networkPolicy enabled[Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-57397:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with Kafka Verify network-flows export with Kafka and netobserv installation without Loki and networkPolicy enabled[Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-57397:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with Kafka Verify network-flows export with Kafka and netobserv installation without Loki[Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-57401:minmli:NODE:[sig-node] NODE initContainer policy,volume,readines,quota Create ImageDigestMirrorSet successfully [Disruptive] [Serial][Slow]",
     "Suite": "NODE"
   },
@@ -26814,18 +26458,6 @@
   {
     "Name": "OCP-59718:huliu:Cluster_Infrastructure:[sig-cluster-lifecycle] Cluster_Infrastructure MAPI [Nutanix] Support bootType categories and project fields of NutanixMachineProviderConfig [Disruptive] [Serial]",
     "Suite": "Cluster_Infrastructure"
-  },
-  {
-    "Name": "OCP-59746:aramesha:Network_Observability:NetObserv upgrade testing [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-59746:aramesha:Network_Observability:[sig-netobserv] Network_Observability NetObserv upgrade testing [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-59746:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki NetObserv upgrade testing [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-59760:zhsun:Cluster_Infrastructure:[sig-cluster-lifecycle] Cluster_Infrastructure MAPI Create confidential compute VMs on GCP [Disruptive] [Serial]",
@@ -27556,14 +27188,6 @@
     "Suite": "Workloads"
   },
   {
-    "Name": "OCP-60664:memodi:Network_Observability:Alerts-with-NetObserv [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-60664:memodi:Network_Observability:[sig-netobserv] Network_Observability Alerts-with-NetObserv [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-60691:knarra:Workloads:Validate DynamicResourceAllocation feature gate is enabled with TPNoUpgrade",
     "Suite": "Workloads"
   },
@@ -27582,18 +27206,6 @@
   {
     "Name": "OCP-60699:gkarager:Logging:[sig-openshift-logging] Logging  to Syslog Vector forward logs to syslog(RFCThirtyOneSixtyFour)",
     "Suite": "Logging"
-  },
-  {
-    "Name": "OCP-60701:aramesha:Network_Observability:Verify connection tracking [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-60701:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify connection tracking [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-60701:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify connection tracking [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-60704:qiowang:SDN:Verify metrics ovs_vswitchd_interface_up_wait_seconds_total. [Serial]",
@@ -28014,14 +27626,6 @@
   {
     "Name": "OCP-61481:anusaxen:SDN:[sig-networking] SDN infw LEVEL0-StagerunBoth-Ingress Node Firewall Operator Installation ",
     "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-61482:memodi:Network_Observability:Alerts-with-NetObserv [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-61482:memodi:Network_Observability:[sig-netobserv] Network_Observability Alerts-with-NetObserv [Serial][Slow]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-61549:ikanse:Logging:[sig-openshift-logging] Logging  Log Forward to Kafka Collector-External Kafka output complies with the tlsSecurityProfile configuration.[Slow][Disruptive] [Serial]",
@@ -28788,18 +28392,6 @@
     "Suite": "Security_and_Compliance"
   },
   {
-    "Name": "OCP-62989:aramesha:Network_Observability:Verify SCTP, ICMP, ICMPv6 traffic is observed [Disruptive] [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-62989:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify SCTP, ICMP, ICMPv6 traffic is observed [Disruptive] [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-62989:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify SCTP, ICMP, ICMPv6 traffic is observed [Disruptive] [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-63001:jiazha:OLM:workload annotation missing from platform operator deployments",
     "Suite": "OLM"
   },
@@ -29252,18 +28844,6 @@
     "Suite": "Network_Edge"
   },
   {
-    "Name": "OCP-63839:memodi:Network_Observability:Verify-multi-tenancy [Disruptive] [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-63839:memodi:Network_Observability:[sig-netobserv] Network_Observability Verify-multi-tenancy [Disruptive] [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-63839:memodi:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify-multi-tenancy [Disruptive] [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-63850:knarra:Workloads:Verify oc image extract and oc adm release info -h contains --idms-file",
     "Suite": "Workloads"
   },
@@ -29442,10 +29022,6 @@
   {
     "Name": "OCP-64151:anusaxen:SDN:check node healthz port is enabled for ovnk in CNO for GCP",
     "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-64156:aramesha:Network_Observability:Verify IPFIX-exporter [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-64156:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify IPFIX-exporter [Serial]",
@@ -29808,26 +29384,6 @@
     "Suite": "Cluster_Infrastructure"
   },
   {
-    "Name": "OCP-64880:aramesha:Network_Observability:Verify secrets copied for Loki and Kafka when deployed in NS other than flowcollector pods [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-64880:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Kafka Verify secrets copied for Loki and Kafka when deployed in NS other than flowcollector pods [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-64880:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with Kafka Verify network flows are captured with Kafka with TLS [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-64880:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with Kafka Verify secrets copied for Loki and Kafka when deployed in NS other than flowcollector pods [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-64880:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with Kafka Verify secrets copied for Loki and Kafka when deployed in NS other than flowcollector pods and networkPolicy enabled[Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-64885:fxie:Cluster_Operator:CCO-based flow for olm managed operators and AWS STS",
     "Suite": "Cluster_Operator"
   },
@@ -30014,26 +29570,6 @@
   {
     "Name": "OCP-65031:yuewu:OAP:[sig-oap] OAP cert-manager operand and operator log levels can be set [Serial]",
     "Suite": "OAP"
-  },
-  {
-    "Name": "OCP-65116:aramesha:Network_Observability:Verify network-flows export with Kafka and netobserv installation without Loki [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-65116:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Kafka Verify network-flows export with Kafka and netobserv installation without Loki [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-65116:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Kafka Verify network-flows export with Kafka and netobserv installation without Loki and networkPolicy enabled[Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-65116:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with Kafka Verify network-flows export with Kafka and netobserv installation without Loki and networkPolicy enabled[Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-65116:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with Kafka Verify network-flows export with Kafka and netobserv installation without Loki[Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-65131:anli:Logging:[sig-openshift-logging] Logging  Log Forward to Http V-ICA.02 mCLF Inputs.receiver.http over http with default values",
@@ -31392,10 +30928,6 @@
     "Suite": "Network_Observability"
   },
   {
-    "Name": "OCP-67782:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify large volume downloads [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-67783:fxie:Hypershift:[sig-hypershift] Hypershift [HyperShiftINSTALL] The environment variable OPENSHIFT_IMG_OVERRIDES in CPO deployment should retain mirroring order under a source compared to the original mirror/source listing in the ICSP/IDMSs in the management cluster [Disruptive] [Serial]",
     "Suite": "Hypershift"
   },
@@ -31478,18 +31010,6 @@
   {
     "Name": "OCP-67828:heli:Hypershift:[sig-hypershift] Hypershift [HyperShiftINSTALL] non-serving components land on non-serving nodes versus default workers [Serial]",
     "Suite": "Hypershift"
-  },
-  {
-    "Name": "OCP-68125:aramesha:Network_Observability:Verify DSCP with NetObserv [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-68125:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify DSCP with NetObserv [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-68125:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify DSCP with NetObserv [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-68156:asood:SDN:[sig-networking] SDN network.node-identity ovnkube-node should be modifying annotations on its own node and pods only.[Serial]",
@@ -31605,10 +31125,6 @@
   },
   {
     "Name": "OCP-68310:memodi:Network_Observability:[sig-netobserv] Network_Observability Verify flow correctness and metrics [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-68310:memodi:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify flow correctness and metrics [Serial]",
     "Suite": "Network_Observability"
   },
   {
@@ -32390,18 +31906,6 @@
   {
     "Name": "OCP-69216:rioliu:MCO:[sig-mco] MCO MachineConfigNode MachineConfigNode UpdateCompatible is Unknown when MC contains kernel argument in ignition section [Disruptive] [Serial]",
     "Suite": "MCO"
-  },
-  {
-    "Name": "OCP-69218:aramesha:Network_Observability:Verify cluster ID and zone in multiCluster deployment [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-69218:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify cluster ID and zone in multiCluster deployment [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-69218:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify cluster ID and zone in multiCluster deployment [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-69222:heli:Hypershift:[sig-hypershift] Hypershift [HyperShiftINSTALL] Test embargoed cluster upgrades imperceptibly [Serial]",
@@ -33400,18 +32904,6 @@
     "Suite": "MCO"
   },
   {
-    "Name": "OCP-71291:aramesha:Network_Observability:Verify cluster ID and zone in multiCluster deployment [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-71291:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify cluster ID and zone in multiCluster deployment [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-71291:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify cluster ID and zone in multiCluster deployment [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-71325:xiyuan:Security_and_Compliance:[sig-isc] Security_and_Compliance Compliance_Operator The Compliance Operator automates compliance check for OpenShift and CoreOS compliance operator should pass DAST test",
     "Suite": "Security_and_Compliance"
   },
@@ -34172,14 +33664,6 @@
     "Suite": "STORAGE"
   },
   {
-    "Name": "OCP-72875:aramesha:Network_Observability:Verify nodeSelector and tolerations with netobserv components [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-72875:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify nodeSelector and tolerations with netobserv components [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-72881:ipandey:STORAGE:[sig-storage] STORAGE [PowerVS-CSI-Driver] should create dynamic volumes with storage class tier3 with specific fstype using fsType ext2",
     "Suite": "STORAGE"
   },
@@ -34454,14 +33938,6 @@
   {
     "Name": "OCP-73162:rdeore:STORAGE:[sig-storage] STORAGE [LVMS] Check LVMCluster works with the devices configured for both thin and thick provisioning [Disruptive] [Serial]",
     "Suite": "STORAGE"
-  },
-  {
-    "Name": "OCP-73175:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify eBPF agent filtering [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-73175:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify eBPF agent filtering [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-73189:asood:SDN:[sig-networking] SDN adminnetworkpolicy [FdpOvnOvs] BANP and ANP ACL audit log works [Serial]",
@@ -35106,14 +34582,6 @@
   {
     "Name": "OCP-73695:kuiwang:OLM:[sig-operators] OLM for an end user use PO is disable",
     "Suite": "OLM"
-  },
-  {
-    "Name": "OCP-73715:aramesha:Network_Observability:Verify eBPF agent filtering [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-73715:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify eBPF agent filtering [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-73719:huirwang:SDN:Allowing access to DNS names even if the IP addresses associated with them changes. [Serial]",
@@ -35824,10 +35292,6 @@
     "Suite": "Network_Observability"
   },
   {
-    "Name": "OCP-74977:memodi:Network_Observability:[sig-netobserv] Network_Observability Verify OTEL exporter with TLS [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-74978:jitli:OLM:[sig-operators] OLM v1 opeco should CRD upgrade will be prevented if the Scope is switched between Namespaced and Cluster",
     "Suite": "OLM"
   },
@@ -36026,30 +35490,6 @@
   {
     "Name": "OCP-75334:kbharti:Logging:[sig-openshift-logging] Logging  - LokiStack with tenant level labelkeys Forward logs via clusterLogForwarder.observability.openshift.io API using per tenant and global labelKeys[Serial]",
     "Suite": "Logging"
-  },
-  {
-    "Name": "OCP-75340:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Kafka Verify network-flows export with Kafka and netobserv installation without Loki and networkPolicy enabled[Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-75340:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Kafka Verify secrets copied for Loki and Kafka when deployed in NS other than flowcollector pods [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-75340:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with Kafka Verify network flows are captured with Kafka with TLS [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-75340:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with Kafka Verify network-flows export with Kafka and netobserv installation without Loki and networkPolicy enabled[Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-75340:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with Kafka Verify secrets copied for Loki and Kafka when deployed in NS other than flowcollector pods [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-75340:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with Kafka Verify secrets copied for Loki and Kafka when deployed in NS other than flowcollector pods and networkPolicy enabled[Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-75351:qitang:Logging:[sig-openshift-logging] Logging  Otlp output testing Tech preview annotation should be enabled when forwarding logs via Otlp",
@@ -36294,14 +35734,6 @@
   {
     "Name": "OCP-75643:pewang:STORAGE:[sig-storage] STORAGE [CSI-Driver-Operator][HCP] Driver operator and controller should populate the hostedcluster nodeSelector configuration [Serial]",
     "Suite": "STORAGE"
-  },
-  {
-    "Name": "OCP-75656:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify TCP flags [Disruptive] [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-75656:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify TCP flags [Disruptive] [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-75658:huirwang:SDN:[sig-networking] SDN udn Check sctp traffic work well via udn pods user defined networks for laye3. [Disruptive] [Serial]",
@@ -36726,22 +36158,6 @@
   {
     "Name": "OCP-76524:yinzhou:Workloads:[sig-cli] Workloads oc adm command works well Make sure could extract oc based on s390x",
     "Suite": "Workloads"
-  },
-  {
-    "Name": "OCP-76537:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify flow enrichment for VMs secondary interfaces [Disruptive] [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-76537:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify flow enrichment for VMs secondary interfaces [Disruptive] [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-76537:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify flow enrichment for VMs secondary interfaces [Disruptive] [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-76537:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki with VMs Verify flow enrichment for VMs secondary interfaces [Disruptive] [Serial][Slow]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-76587:sregidor:MCO:[sig-mco] MCO security MCS port should not expose weak ciphers to external client from master node IP [Disruptive] [Serial]",
@@ -37452,18 +36868,6 @@
     "Suite": "SDN"
   },
   {
-    "Name": "OCP-78480:aramesha:Network_Observability:[sig-netobserv] Network_Observability NetObserv with sampling 50 [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-78480:aramesha:Network_Observability:[sig-netobserv] Network_Observability NetObserv with sampling 50 [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-78480:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki NetObserv with sampling 50 [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-78492:meinli:SDN:[sig-networking] SDN udn pods [CUDN layer3] Validate CUDN enable creating shared OVN network across multiple namespaces",
     "Suite": "SDN"
   },
@@ -37638,14 +37042,6 @@
   {
     "Name": "OCP-79003:meinli:SDN:[sig-networking] SDN udn pods [CUDN layer3] Verify that patching namespaces for existing CUDN functionality operate as intended",
     "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-79015:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify PacketTranslation feature [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-79015:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify PacketTranslation feature [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-79030:pewang:STORAGE:[sig-storage] STORAGE [LSO] [Filesystem xfs] LocalVolume CR related pv could be used by Pod",
@@ -37910,14 +37306,6 @@
   {
     "Name": "OCP-80078:jiazha:OLM:[sig-operators] OLM v1 oprun should Downstream feature gate promotion mechanics",
     "Suite": "OLM"
-  },
-  {
-    "Name": "OCP-80090:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify FLP tail-based filtering [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-80090:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify FLP tail-based filtering [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-80099:huirwang:SDN:[sig-networking] SDN IPSEC EW Verify encapsulation=Always/Auto works. [Disruptive] [Serial]",
@@ -38430,14 +37818,6 @@
   {
     "Name": "OCP-82536:ptalgulk:MCO:[sig-mco] MCO ocb [P2] Internal Registry In OCB to check when a image is removed the old build is triggered again and the MC should start updating directly. [Disruptive] [Serial]",
     "Suite": "MCO"
-  },
-  {
-    "Name": "OCP-82637:memodi:Network_Observability:[sig-netobserv] Network_Observability Verify IPSec feature [Disruptive] [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-82637:memodi:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify IPSec feature [Disruptive] [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-82650:xiuwang:Image_Registry:[sig-imageregistry] Image_Registry Check image registry operator and operand pods set readOnlyRootFilesystem ",
@@ -38980,14 +38360,6 @@
     "Suite": "Network_Edge"
   },
   {
-    "Name": "OCP-85953:kapjain:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify FlowCollector Service deployment model [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-85953:kapjain:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify FlowCollector Service deployment model with replica management and HPA [Serial][Slow]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-85967:bgudi:NODE:[sig-node] NODE Node_Audit_Logging Validate that audit logs capture all commands executed inside pods using oc exec and oc rsh [Disruptive] [Serial]",
     "Suite": "NODE"
   },
@@ -39102,10 +38474,6 @@
   {
     "Name": "OCP-87097:sregidor:MCO:[sig-mco] MCO osImageStream [P2] Extensions from rhel9 stream to rhel10 stream [Disruptive] [Serial]",
     "Suite": "MCO"
-  },
-  {
-    "Name": "OCP-87145:aramesha:Network_Observability:[sig-netobserv] Network_Observability Verify FlowCollectorSlices multi-tenancy [Disruptive] [Serial][Slow]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-87155:jiajliu:OTA:[sig-updates] OTA cvo should CVO should reconcile configmap binaryData [Disruptive] [Serial]",
@@ -39224,10 +38592,6 @@
     "Suite": "Network_Edge"
   },
   {
-    "Name": "OCP-88334:kapjain:Network_Observability:[sig-netobserv] Network_Observability with Loki Pause Network Observability functions [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-88370:shudili:Network_Edge:[sig-network-edge] Network_Edge Component_Router Map entries added in the end when DCM is enabled",
     "Suite": "Network_Edge"
   },
@@ -39238,10 +38602,6 @@
   {
     "Name": "OCP-88378:harshpat:MCO:[sig-mco] MCO Pinnedimages [OnCLayer] Deleting a PinnedImageSet does not affect images pinned by another PinnedImageSet [Disruptive] [Serial]",
     "Suite": "MCO"
-  },
-  {
-    "Name": "OCP-88455:aramesha:Network_Observability:[sig-netobserv] Network_Observability with Loki Verify TLS Tracking feature [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-88552:iamin:Network_Edge:[sig-network-edge] Network_Edge Component_Router Confirm Gateway LoadBalancer and DNS status are functional [Serial]",
@@ -39266,10 +38626,6 @@
   {
     "Name": "OCP-88574:mjoseph:Network_Edge:[sig-network-edge] Network_Edge Component_Router Verify HorizontalPodAutoscaler is configured correctly for Gateway API based on infrastructure topology",
     "Suite": "Network_Edge"
-  },
-  {
-    "Name": "OCP-88683:kapjain:Network_Observability:[sig-netobserv] Network_Observability with Loki Secure communications between Agent and FLP [Serial]",
-    "Suite": "Network_Observability"
   },
   {
     "Name": "OCP-88801:ptalgulk:MCO:[sig-mco] MCO ocb [P1] ExternalRegistry OCB Verify new nodes boot directly with OCL image without unnecessary reboots [Disruptive] [Serial]",
