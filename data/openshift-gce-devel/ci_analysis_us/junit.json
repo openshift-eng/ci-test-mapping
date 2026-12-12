@@ -5140,6 +5140,10 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "External Storage [Driver: csi.vsphere.vmware.com] [Testpattern: Dynamic PV (default fs)(allowExpansion)] OpenShift CSI extended - RWX volume expand should resize filesystem volume while mounted ReadWriteMany from multiple nodes",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "External Storage [Driver: csi.vsphere.vmware.com] [Testpattern: Dynamic PV (default fs)(allowExpansion)] volume-expand Verify if offline PVC expansion works",
     "Suite": "openshift-tests"
   },
@@ -7077,6 +7081,10 @@
   },
   {
     "Name": "External Storage [Driver: disk.csi.azure.com] [Testpattern: Dynamic PV (block volmode)] volumes should store data",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "External Storage [Driver: disk.csi.azure.com] [Testpattern: Dynamic PV (default fs)(allowExpansion)] OpenShift CSI extended - RWX volume expand should resize filesystem volume while mounted ReadWriteMany from multiple nodes",
     "Suite": "openshift-tests"
   },
   {
@@ -9025,6 +9033,10 @@
   },
   {
     "Name": "External Storage [Driver: ebs.csi.aws.com] [Testpattern: Dynamic PV (block volmode)] volumes should store data",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "External Storage [Driver: ebs.csi.aws.com] [Testpattern: Dynamic PV (default fs)(allowExpansion)] OpenShift CSI extended - RWX volume expand should resize filesystem volume while mounted ReadWriteMany from multiple nodes",
     "Suite": "openshift-tests"
   },
   {
@@ -15768,6 +15780,10 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "External Storage [Driver: manila.csi.openstack.org] [Testpattern: Dynamic PV (default fs)(allowExpansion)] OpenShift CSI extended - RWX volume expand should resize filesystem volume while mounted ReadWriteMany from multiple nodes",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "External Storage [Driver: manila.csi.openstack.org] [Testpattern: Dynamic PV (default fs)(allowExpansion)] volume-expand Verify if offline PVC expansion works",
     "Suite": "openshift-tests"
   },
@@ -17621,6 +17637,10 @@
   },
   {
     "Name": "External Storage [Driver: pd.csi.storage.gke.io] [Testpattern: Dynamic PV (block volmode)] volumes should store data",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "External Storage [Driver: pd.csi.storage.gke.io] [Testpattern: Dynamic PV (default fs)(allowExpansion)] OpenShift CSI extended - RWX volume expand should resize filesystem volume while mounted ReadWriteMany from multiple nodes",
     "Suite": "openshift-tests"
   },
   {
@@ -23653,6 +23673,14 @@
   },
   {
     "Name": "Spoke acm-spoke-b7fb7-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-e070b-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-e070b-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
@@ -36381,6 +36409,10 @@
   },
   {
     "Name": "TestChannelBasedBrokerToKsvc/Prerequisite/#00/Setup/install_broker_\"broker-dgsneerg\"",
+    "Suite": "lp-ocp-compat--Serverless--test/eventinge2erekt"
+  },
+  {
+    "Name": "TestChannelBasedBrokerToKsvc/Prerequisite/#00/Setup/install_broker_\"broker-dirjkmmt\"",
     "Suite": "lp-ocp-compat--Serverless--test/eventinge2erekt"
   },
   {
@@ -170428,6 +170460,110 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "[OTP][sig-windows] Windows_Containers Author:jfrancoa-Smokerun-Critical-66352-Windows workloads support CSI persistent storage [Serial][platform:vsphere][platform:azure][Timeout:45m]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Author:rrasouli-DisconnectedOnly-Smokerun-Critical-74760-Windows workloads with disconnected registry image [Timeout:20m]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Author:rrasouli-Smokerun-Medium-79100-Horizontal Pod Autoscaling with Windows containers",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Author:rrasouli-Smokerun-Medium-79251-Validate matching provider IDs between Windows nodes and machines",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Author:rrasouli-Smokerun-Medium-87711-Windows workload with RuntimeClass [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Author:rrasouli-Smokerun-Medium-88278-wmco reads certificates from controllerConfig instead of MachineConfig",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Author:sgao-Smokerun-Low-32554-wmco run in a pod with HostNetwork",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Author:sgao-Smokerun-Medium-33768-NodeWithoutOVNKubeNodePodRunning alert ignore Windows nodes",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Author:weinliu-Smokerun-High-77777-Verify metrics configuration and HTTPS endpoint [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Author:weinliu-Smokerun-Medium-70922-Monitor CPU, Memory, and Filesystem graphs for Windows Pods managed by wmco",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Author:weinliu-Smokerun-Medium-73752-Monitor Network In, and Network Out graphs for Windows Pods managed by wmco",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:jfrancoa-Medium-38188-Get Windows instance/core number and CPU arch",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:rrasouli-High-38186-[wmco] Windows LB service [Slow]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:rrasouli-Medium-37362-[wmco] wmco using correct golang version",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:rrasouli-Medium-42204-Create Windows pod with a Projected Volume",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:rrasouli-Medium-60814-Check containerd version is properly reported",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:sgao-Critical-25593-Prevent scheduling non Windows workloads on Windows nodes",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:sgao-Critical-28632-Windows and Linux east west network during a long time",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:sgao-Critical-32615-Generate userData secret [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:sgao-Critical-33612-Windows node basic check",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows][apigroup:config.openshift.io] Windows_Containers Author:rrasouli-Smokerun-Longduration-Critical-71173-[node-proxy]-Test connectivity from Windows nodes behind proxy [Timeout:35m][Serial][Disruptive][Slow]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows][apigroup:config.openshift.io] Windows_Containers Smokerun-Author:rrasouli-Critical-65980-[node-proxy]-Cluster-wide proxy settings validation [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows][apigroup:config.openshift.io] Windows_Containers Smokerun-Author:rrasouli-Critical-68320-[node-proxy]-Import custom CA certificates into Windows node system store [Timeout:50m][Serial][Disruptive]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows][apigroup:config.openshift.io] Windows_Containers Smokerun-Author:rrasouli-Longduration-Critical-66670-[node-proxy]-Cluster-wide proxy trusted-ca configmap tests [Timeout:35m][Serial][Disruptive][Slow]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows][apigroup:config.openshift.io] Windows_Containers Smokerun-Author:rrasouli-Longduration-Critical-90289-[node-proxy]-Remove proxy variables and verify WMCO propagation [Timeout:65m][Serial][Disruptive][Slow]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-windows][apigroup:config.openshift.io] Windows_Containers Smokerun-Author:rrasouli-Longduration-Critical-90290-[node-proxy]-Remove trusted CA from cluster proxy and verify propagation [Timeout:50m][Serial][Disruptive][Slow]",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "[ReportAfterSuite] Write lifecycle-aware JUnit",
     "Suite": "hypershift-e2e"
   },
@@ -205325,6 +205461,10 @@
   },
   {
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_GatewayAPI Verify HorizontalPodAutoscaler is configured correctly for Gateway API based on infrastructure topology [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_GatewayAPI View metrics showing who is using Gateway API [Serial] [Suite:openshift/conformance/serial]",
     "Suite": "openshift-tests"
   },
   {

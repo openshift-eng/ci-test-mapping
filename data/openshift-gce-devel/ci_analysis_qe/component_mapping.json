@@ -10866,22 +10866,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "API_Server:3cda052c1db0ad993e93ba11c88f7a4b",
-    "Name": "OCP-11364:zxiao:API_Server:[platformmanagement_public_624] Create nodeport service",
-    "Suite": "API_Server",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "kube-apiserver",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "kube-apiserver",
-    "JIRAComponentID": "14814"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "API_Server:ea15a193d6cadfb3c374937f7ca46d35",
     "Name": "OCP-11364:zxiao:API_Server:[sig-api-machinery] API_Server [platformmanagement_public_624] Create nodeport service",
     "Suite": "API_Server",
@@ -38035,22 +38019,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Workloads:425f0d34d72ef159f557e3d3c2128809",
-    "Name": "OCP-28001:yinzhou:Workloads:bug 1749478 KCM should recover when its temporary secrets are deleted [Disruptive] [Serial]",
-    "Suite": "Workloads",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "oc",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "oc",
-    "JIRAComponentID": "14806"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "job.feature:9a4b133748a47c549810229f50536f73",
     "Name": "OCP-28003:Workloads `oc status` run well when job's spec pointer is nil",
     "Suite": "job.feature",
@@ -61635,22 +61603,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:11121a76cd3fb84adb2dc325fd93e0b3",
-    "Name": "OCP-42855:heli:Hypershift:Check Status Conditions for HostedControlPlane",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:a66a76e5d1279d1b4cef68164dba210f",
     "Name": "OCP-42855:heli:Hypershift:[sig-hypershift] Hypershift Check Status Conditions for HostedControlPlane",
     "Suite": "Hypershift",
@@ -62383,22 +62335,6 @@
     ],
     "JIRAComponent": "Unknown",
     "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Workloads:2307a7ceb98424940ea9bb8518cc3027",
-    "Name": "OCP-43035:yinzhou:Workloads:KCM use internal LB to avoid outages during kube-apiserver rollout [Disruptive] [Serial]",
-    "Suite": "Workloads",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "oc",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "oc",
-    "JIRAComponentID": "14806"
   },
   {
     "APIVersion": "v1",
@@ -64453,22 +64389,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:00c0b5b3880d2a6ff3f3e1ebd3e716f8",
-    "Name": "OCP-43272:heli:Hypershift:Test cluster autoscaler via hostedCluster autoScaling settings[Serial][Slow]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:e973f23ac8787a26b813afbd9b5b3b5e",
     "Name": "OCP-43272:heli:Hypershift:[sig-hypershift] Hypershift Test cluster autoscaler via hostedCluster autoScaling settings [Serial]",
     "Suite": "Hypershift",
@@ -66245,22 +66165,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:956f95000cd4ac0c18ab13f9c6f0fb18",
-    "Name": "OCP-43553:heli:Hypershift:Test MHC through nodePools[Disruptive] [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:eb72c652192d79635b54c79a1af1b5e3",
     "Name": "OCP-43553:heli:Hypershift:[sig-hypershift] Hypershift Test MHC through nodePools[Disruptive] [Serial]",
     "Suite": "Hypershift",
@@ -66277,40 +66181,8 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:1ed0c405e71d7c29ecce2552b642bfd9",
-    "Name": "OCP-43554:heli:Hypershift:Check FIPS support in the Hosted Cluster",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:403bf92d0e0b26a48cb1b349c88042d7",
     "Name": "OCP-43554:heli:Hypershift:[sig-hypershift] Hypershift Check FIPS support in the Hosted Cluster",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:aef689503a529fd9117a3ae6c4a64015",
-    "Name": "OCP-43555:heli:Hypershift:Allow direct ingress on guest clusters on AWS",
     "Suite": "Hypershift",
     "Product": "OpenShift",
     "Priority": 0,
@@ -66913,22 +66785,6 @@
     ],
     "JIRAComponent": "OLM",
     "JIRAComponentID": "14927"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:958d6f80e8753ff7ff2817d12fac2994",
-    "Name": "OCP-43829:heli:Hypershift:Test autoscaling status in nodePool conditions[Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",
@@ -68821,22 +68677,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:7a1ce53baa1690ef6474074bd9a8457d",
-    "Name": "OCP-44824:heli:Hypershift:Resource requests/limit configuration for critical control plane workloads[Serial][Disruptive] [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:fc7125762378d144a3768bb0ae1cf25d",
     "Name": "OCP-44824:heli:Hypershift:[sig-hypershift] Hypershift Resource requests/limit configuration for critical control plane workloads[Serial][Disruptive] [Serial]",
     "Suite": "Hypershift",
@@ -69525,22 +69365,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:2e8622f395c4143329a85f7b4928cd34",
-    "Name": "OCP-44926:heli:Hypershift:Test priority classes for Hypershift control plane workloads",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:f6ba826e439d17e1e8fe199fe5d49246",
     "Name": "OCP-44926:heli:Hypershift:[sig-hypershift] Hypershift Test priority classes for Hypershift control plane workloads",
     "Suite": "Hypershift",
@@ -69665,22 +69489,6 @@
     ],
     "JIRAComponent": "Networking / openshift-sdn",
     "JIRAComponentID": "14763"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:f4ef09149ca0a957106b88d95bece37c",
-    "Name": "OCP-44942:heli:Hypershift:Enable control plane deployment restart on demand[Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",
@@ -69863,22 +69671,6 @@
     "Kind": "TestOwnership",
     "ID": "Hypershift:fa6d0caa351ce5fbb8c15fe78a7d6611",
     "Name": "OCP-44981:liangli:Hypershift:[sig-hypershift] Hypershift [HyperShiftINSTALL] Test built-in control plane pod tolerations [Serial] [Disruptive] [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:f04d7e89addfaa0e9fd62df6dd57f070",
-    "Name": "OCP-44988:heli:Hypershift:Colocate control plane components by default",
     "Suite": "Hypershift",
     "Product": "OpenShift",
     "Priority": 0,
@@ -70549,22 +70341,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "OLM:bbc6f4cb3bfec43eae9c9a24efcfa82f",
-    "Name": "OCP-45348:jiazha:OLM:Enable hypershift to deploy OLM resources",
-    "Suite": "OLM",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "OLM",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "OLM",
-    "JIRAComponentID": "14927"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "OLM:91aebd8bea490196a1c04aca5758b792",
     "Name": "OCP-45348:jiazha:OLM:[sig-operators] OLM on hypershift Enable hypershift to deploy OLM resources",
     "Suite": "OLM",
@@ -70769,22 +70545,6 @@
     ],
     "JIRAComponent": "Cloud Compute / Machine API Providers",
     "JIRAComponentID": "14845"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "OLM:d97227940298bfc9fc153dde7119f806",
-    "Name": "OCP-45381:kuiwang:OLM:Support custom catalogs in hypershift",
-    "Suite": "OLM",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "OLM",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "OLM",
-    "JIRAComponentID": "14927"
   },
   {
     "APIVersion": "v1",
@@ -70999,22 +70759,6 @@
     "Kind": "TestOwnership",
     "ID": "OLM:1977beafc18e3f068bd7cc4235eaa83f",
     "Name": "OCP-45407:xzha:OLM:opm and oc should print sqlite deprecation warnings",
-    "Suite": "OLM",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "OLM",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "OLM",
-    "JIRAComponentID": "14927"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "OLM:b7792a9bacf44a0f806053bbc5da4844",
-    "Name": "OCP-45408:bandrade:OLM:Eliminate use of imagestreams in catalog management",
     "Suite": "OLM",
     "Product": "OpenShift",
     "Priority": 0,
@@ -71425,22 +71169,6 @@
     ],
     "JIRAComponent": "Image Registry",
     "JIRAComponentID": "14735"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "OLM:c869f3dde5417c479d18accb8c1e69a2",
-    "Name": "OCP-45543:jiazha:OLM:Enable hypershift to deploy OLM resources",
-    "Suite": "OLM",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "OLM",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "OLM",
-    "JIRAComponentID": "14927"
   },
   {
     "APIVersion": "v1",
@@ -72069,22 +71797,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:9189708d253064dd4bc964682ff51b09",
-    "Name": "OCP-45770:heli:Hypershift:Test basic fault resilient HA-capable etcd[Serial][Disruptive] [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:b0cd7e1b885106e540a947829e7ea9b4",
     "Name": "OCP-45770:heli:Hypershift:[sig-hypershift] Hypershift Test basic fault resilient HA-capable etcd[Serial][Disruptive] [Serial]",
     "Suite": "Hypershift",
@@ -72149,40 +71861,8 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:e3a415e0c70a9841c6aac8e0a38fe6fa",
-    "Name": "OCP-45801:heli:Hypershift:Test fault resilient HA-capable etcd under network partition[Disruptive] [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:8a1ad9add37ec6482035571a10ae6a3a",
     "Name": "OCP-45801:heli:Hypershift:[sig-hypershift] Hypershift Test fault resilient HA-capable etcd under network partition[Disruptive] [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:80128bdeb0f2f98efaab0d678d70d8c6",
-    "Name": "OCP-45821:heli:Hypershift:Test fault resilient HA-capable etcd under network partition[Disruptive] [Serial]",
     "Suite": "Hypershift",
     "Product": "OpenShift",
     "Priority": 0,
@@ -74850,22 +74530,6 @@
     ],
     "JIRAComponent": "Networking / openshift-sdn",
     "JIRAComponentID": "14763"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:ae86cba53ce751a2b97e011d314090af",
-    "Name": "OCP-46711:heli:Hypershift:Test HCP components to use service account tokens",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",
@@ -79991,22 +79655,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:bfba8079bc283b1be29a205a175f4b8b",
-    "Name": "OCP-48025:heli:Hypershift:Test EBS allocation for nodepool[Disruptive] [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:d418794ac3a6bab77e14dcce31f7b467",
     "Name": "OCP-48025:heli:Hypershift:[sig-hypershift] Hypershift Test EBS allocation for nodepool[Disruptive] [Serial]",
     "Suite": "Hypershift",
@@ -80455,22 +80103,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:036ebf2c9678e450cd3a5a2cbc3267fc",
-    "Name": "OCP-48392:heli:Hypershift:NodePool controller updates existing awsmachinetemplate when MachineDeployment rolled out[Serial][Disruptive] [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:c8fca3d81964e9363f5621fcece5c189",
     "Name": "OCP-48392:heli:Hypershift:[sig-hypershift] Hypershift NodePool controller updates existing awsmachinetemplate when MachineDeployment rolled out[Serial][Disruptive] [Serial]",
     "Suite": "Hypershift",
@@ -80711,40 +80343,8 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:d857a299eb61aff31d4c7d13239754b5",
-    "Name": "OCP-48510:liangli:Hypershift:Test project configuration resources on the guest cluster[Disruptive] [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:24e56b0fb15105b858f1c2690db3b404",
     "Name": "OCP-48510:liangli:Hypershift:[sig-hypershift] Hypershift Test project configuration resources on the guest cluster[Disruptive] [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:bc8dedc1d02225252d4da87e6e2fad77",
-    "Name": "OCP-48511:liangli:Hypershift:Test project configuration resources on the guest cluster[Serial]",
     "Suite": "Hypershift",
     "Product": "OpenShift",
     "Priority": 0,
@@ -81113,22 +80713,6 @@
     "Kind": "TestOwnership",
     "ID": "Hypershift:d94c9bbd1f49fd6bde78c2e3fea163d5",
     "Name": "OCP-48672:liangli:Hypershift:[sig-hypershift] Hypershift [HyperShiftINSTALL] Create multi-zone AWS infrastructure and NodePools via CLI [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:882e8586e925ec4adf1f9bad0064b65c",
-    "Name": "OCP-48673:mihuang:Hypershift:Unblock node deletion-draining timeout[Serial]",
     "Suite": "Hypershift",
     "Product": "OpenShift",
     "Priority": 0,
@@ -81559,22 +81143,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Workloads:cb8486626a9ac984ec81b1c2c61c2019",
-    "Name": "OCP-48916:knarra:Workloads:Install seconday scheduler operator via a deployment \u0026 verify user is able to schedule pod using secondary-scheduler [Serial]",
-    "Suite": "Workloads",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "oc",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "oc",
-    "JIRAComponentID": "14806"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Workloads:f7ca0872291423a6368aa4996cfd46e4",
     "Name": "OCP-48916:knarra:Workloads:[sig-scheduling] Workloads The Descheduler Operator automates pod evictions using different profiles Install seconday scheduler operator via a deployment \u0026 verify user is able to schedule pod using secondary-scheduler [Serial]",
     "Suite": "Workloads",
@@ -81616,22 +81184,6 @@
     "Component": "oc",
     "Capabilities": [
       "LEVEL0"
-    ],
-    "JIRAComponent": "oc",
-    "JIRAComponentID": "14806"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Workloads:ac74b80287a1c5e9ca144c8f16b401c7",
-    "Name": "OCP-48917:knarra:Workloads:Install seconday scheduler operator via a deployment \u0026 verify user is able to schedule pod using secondary-scheduler [Serial]",
-    "Suite": "Workloads",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "oc",
-    "Capabilities": [
-      "Other"
     ],
     "JIRAComponent": "oc",
     "JIRAComponentID": "14806"
@@ -81827,22 +81379,6 @@
     ],
     "JIRAComponent": "Storage",
     "JIRAComponentID": "14799"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:11c8e132edcc4aa5afb6d0a6d0dd1beb",
-    "Name": "OCP-48936:mihuang:Hypershift:Test HyperShift cluster Infrastructure TopologyMode",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",
@@ -82115,22 +81651,6 @@
     ],
     "JIRAComponent": "Networking / NetObserv",
     "JIRAComponentID": "14957"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:c800576b81c4067b3c18689f56f404fd",
-    "Name": "OCP-49108:mihuang:Hypershift:Separate client certificate trust from the global Hypershift CA",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",
@@ -83175,22 +82695,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:a9bc19ccbad2909d17dc23ee32e138c7",
-    "Name": "OCP-49436:mihuang:Hypershift:Test Nodepool conditions[Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:554f1edeeea3c2d0c17ad572d67cba59",
     "Name": "OCP-49436:mihuang:Hypershift:[sig-hypershift] Hypershift Test Nodepool conditions[Serial]",
     "Suite": "Hypershift",
@@ -83683,22 +83187,6 @@
     ],
     "JIRAComponent": "Storage",
     "JIRAComponentID": "14799"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:36c0912bb35a72b33d086632b61a5ab2",
-    "Name": "OCP-49499:mihuang:Hypershift:Separate client certificate trust from the global Hypershift CA",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",
@@ -86963,22 +86451,6 @@
     ],
     "JIRAComponent": "Networking / openshift-sdn",
     "JIRAComponentID": "14763"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "STORAGE:904c17c75c1f0e9800cff29a8ee77e72",
-    "Name": "OCP-50443:ropatil:STORAGE:[CSI-Driver-Operator][HCP] Check storage operators workloads are deployed in hosted control plane and healthy",
-    "Suite": "STORAGE",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Storage",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Storage",
-    "JIRAComponentID": "14799"
   },
   {
     "APIVersion": "v1",
@@ -92231,22 +91703,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:3157013a6d7497c76b33a2d6493fdc9e",
-    "Name": "OCP-52318:heli:Hypershift:[AWS]-Enforce machineconfiguration.openshift.io/role worker in machine config[Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:eb395427af5a6de29ea92eeff8c9c2a9",
     "Name": "OCP-52318:heli:Hypershift:[sig-hypershift] Hypershift [AWS]-Enforce machineconfiguration.openshift.io/role worker in machine config[Serial]",
     "Suite": "Hypershift",
@@ -95783,22 +95239,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "PSAP:285f0a8b1ad06ac06d8f76922873dcb5",
-    "Name": "OCP-53875:liqcui:PSAP:NTO Support profile that have the same name with tuned on hypershift [Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Node Tuning Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node Tuning Operator",
-    "JIRAComponentID": "14904"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "PSAP:d07730d156e02b230a69b5436ebd9be1",
     "Name": "OCP-53875:liqcui:PSAP:[sig-node] PSAP should NTO Support profile that have the same name with tuned on hypershift [Disruptive] [Serial]",
     "Suite": "PSAP",
@@ -95817,22 +95257,6 @@
     "Kind": "TestOwnership",
     "ID": "PSAP:b5299789a32f4d8262f210c1c66e5129",
     "Name": "OCP-53875:liqcui:PSAP:[sig-tuning-node] PSAP should NTO Support profile that have the same name with tuned on hypershift [Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Node Tuning Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node Tuning Operator",
-    "JIRAComponentID": "14904"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "PSAP:2753891f2c3fb33f61ef90f685473a85",
-    "Name": "OCP-53876:liqcui:PSAP:NTO Operand logs errors when applying profile with invalid settings in HyperShift. [Disruptive] [Serial]",
     "Suite": "PSAP",
     "Product": "OpenShift",
     "Priority": 0,
@@ -95879,22 +95303,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "PSAP:ed3c6d1be7f651d1ee00e89adbcfbdfd",
-    "Name": "OCP-53877:liqcui:PSAP:NTO support tuning sysctl that applied to all nodes of nodepool-level settings in hypershift. [Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Node Tuning Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node Tuning Operator",
-    "JIRAComponentID": "14904"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "PSAP:0e8d4fe6e934040b5f449b2e9eb87e9f",
     "Name": "OCP-53877:liqcui:PSAP:[sig-node] PSAP should NTO support tuning sysctl that applied to all nodes of nodepool-level settings in hypershift. [Disruptive] [Serial]",
     "Suite": "PSAP",
@@ -95913,22 +95321,6 @@
     "Kind": "TestOwnership",
     "ID": "PSAP:dcc76b3217acab0cb63d9fd5bb7c3d00",
     "Name": "OCP-53877:liqcui:PSAP:[sig-tuning-node] PSAP should NTO support tuning sysctl that applied to all nodes of nodepool-level settings in hypershift. [Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Node Tuning Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node Tuning Operator",
-    "JIRAComponentID": "14904"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "PSAP:1058690864d0192db0c19ecdf1454373",
-    "Name": "OCP-53880:liqcui:PSAP:NTO apply one configmap that reference to two separated hosted clusters on hypershift. [Disruptive] [Serial]",
     "Suite": "PSAP",
     "Product": "OpenShift",
     "Priority": 0,
@@ -95975,22 +95367,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "PSAP:db5a77ad53d7cca6782e972ffae6b47a",
-    "Name": "OCP-53883:liqcui:PSAP:NTO can apply different tunings to two separated hosted clusters on hypershift. [Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Node Tuning Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node Tuning Operator",
-    "JIRAComponentID": "14904"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "PSAP:bad7b0fa18963b420467aeda04c748de",
     "Name": "OCP-53883:liqcui:PSAP:[sig-node] PSAP should NTO can apply different tunings to two separated hosted clusters on hypershift. [Disruptive] [Serial]",
     "Suite": "PSAP",
@@ -96023,22 +95399,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "PSAP:769fa78fd8022abd6529ec7f55939130",
-    "Name": "OCP-53885:liqcui:PSAP:NTO applies different configmaps that reference to into two node pool in the same hosted clusters. [Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Node Tuning Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node Tuning Operator",
-    "JIRAComponentID": "14904"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "PSAP:7127555b82c9a2bd61a6f598fc7bad16",
     "Name": "OCP-53885:liqcui:PSAP:[sig-node] PSAP should NTO applies different configmaps that reference to into two node pool in the same hosted clusters. [Disruptive] [Serial]",
     "Suite": "PSAP",
@@ -96057,22 +95417,6 @@
     "Kind": "TestOwnership",
     "ID": "PSAP:cd8d87389ae0ac43ecf94d7b67442a6d",
     "Name": "OCP-53885:liqcui:PSAP:[sig-tuning-node] PSAP should NTO applies different configmaps that reference to into two node pool in the same hosted clusters. [Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Node Tuning Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node Tuning Operator",
-    "JIRAComponentID": "14904"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "PSAP:fc6b8a13883bc6e6aa12ca2f4a084a9b",
-    "Name": "OCP-53886:liqcui:PSAP:NTO support tuning sysctl with different name that applied to one labeled node of nodepool in hypershift. [Disruptive] [Serial]",
     "Suite": "PSAP",
     "Product": "OpenShift",
     "Priority": 0,
@@ -97575,22 +96919,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:26e8471fff6e5a0dd50b503f28f7c88b",
-    "Name": "OCP-54284:liangli:Hypershift:Hypershift creates extra EC2 instances",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:d21ad46b4be85d3e167c92f430ad046d",
     "Name": "OCP-54284:liangli:Hypershift:[sig-hypershift] Hypershift Hypershift creates extra EC2 instances",
     "Suite": "Hypershift",
@@ -97641,22 +96969,6 @@
     "Kind": "TestOwnership",
     "ID": "MCO:5600e794e6ef8f02ef6cc56437f359c1",
     "Name": "OCP-54328:rioliu:MCO:[sig-mco] MCO hypershift hypershift Add new file on hosted cluster node via config map [Disruptive] [Serial]",
-    "Suite": "MCO",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Machine Config Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Machine Config Operator",
-    "JIRAComponentID": "14737"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "MCO:2583cc1bc06075e74d37ded1996db4e4",
-    "Name": "OCP-54328:rioliu:MCO:hypershift Add new file on hosted cluster node via config map [Disruptive] [Serial]",
     "Suite": "MCO",
     "Product": "OpenShift",
     "Priority": 0,
@@ -97737,22 +97049,6 @@
     "Kind": "TestOwnership",
     "ID": "MCO:8ad664fa4717910d20e53c4e81749953",
     "Name": "OCP-54366:rioliu:MCO:[sig-mco] MCO hypershift hypershift Update release image of node pool [Disruptive] [Serial]",
-    "Suite": "MCO",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Machine Config Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Machine Config Operator",
-    "JIRAComponentID": "14737"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "MCO:267b18aada523117df5bdca6227fa61a",
-    "Name": "OCP-54366:rioliu:MCO:hypershift Update release image of node pool [Disruptive] [Serial]",
     "Suite": "MCO",
     "Product": "OpenShift",
     "Priority": 0,
@@ -98023,22 +97319,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:5f049390bc7ca911cd183df13e82bb1e",
-    "Name": "OCP-54476:heli:Hypershift:Ensure that OAuth server can communicate with GitLab (GitHub) [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:b57620c6c7511e0ccf1f383424faae8a",
     "Name": "OCP-54476:heli:Hypershift:[sig-hypershift] Hypershift Ensure that OAuth server can communicate with GitLab (GitHub) [Serial]",
     "Suite": "Hypershift",
@@ -98051,22 +97331,6 @@
     ],
     "JIRAComponent": "HyperShift",
     "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "PSAP:9fa0cd2f3b405c9eb08505cab9617319",
-    "Name": "OCP-54522:liqcui:PSAP:NTO Applying tuning which requires kernel boot parameters. [Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Node Tuning Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node Tuning Operator",
-    "JIRAComponentID": "14904"
   },
   {
     "APIVersion": "v1",
@@ -98119,22 +97383,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "PSAP:383df9a1f17c089dab02e6c47f9a5671",
-    "Name": "OCP-54546:liqcui:PSAP:NTO applies two Tuneds from two configmap referenced in one nodepool of a hosted cluster on hypershift.[Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Node Tuning Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node Tuning Operator",
-    "JIRAComponentID": "14904"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "PSAP:4dc6941141baf3b47a5d608b264980d0",
     "Name": "OCP-54546:liqcui:PSAP:[sig-node] PSAP should NTO applies two Tuneds from two configmap referenced in one nodepool of a hosted cluster on hypershift.[Disruptive] [Serial]",
     "Suite": "PSAP",
@@ -98163,22 +97411,6 @@
     ],
     "JIRAComponent": "Node Tuning Operator",
     "JIRAComponentID": "14904"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:50fbb119cdae7013c4859acd9f985b4a",
-    "Name": "OCP-54551:liangli:Hypershift:Reconcile NodePool label against Nodes[Disruptive] [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",
@@ -98297,22 +97529,6 @@
     "Kind": "TestOwnership",
     "ID": "SDN:09692427c88fa72fd8d35bfa1bfefd0f",
     "Name": "OCP-54714:anusaxen:SDN:[sig-networking] SDN infw V-BR.53-Check Ingress Firewall Allow/Deny functionality for TCP via Nodeport svc [Serial][Disruptive] [Serial]",
-    "Suite": "SDN",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / openshift-sdn",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / openshift-sdn",
-    "JIRAComponentID": "14763"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "SDN:8a4a2687d73187647f896289a6d33110",
-    "Name": "OCP-54741:jechen:SDN:EgressIP health check through monitoring port over GRPC on hypershift cluster. [Disruptive] [Serial]",
     "Suite": "SDN",
     "Product": "OpenShift",
     "Priority": 0,
@@ -100247,40 +99463,8 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Cluster_Observability:c28de6575d4beba8f640f811024a13dd",
-    "Name": "OCP-55349:Vibhu:Cluster_Observability:verify observability operator",
-    "Suite": "Cluster_Observability",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Monitoring",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Monitoring",
-    "JIRAComponentID": "14802"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Cluster_Observability:1d41044e4eb58dfee30bb60b3f3c82ed",
     "Name": "OCP-55352:Vibhu:Cluster_Observability:[sig-monitoring] Cluster_Observability Observability Operator  observability operator self monitoring",
-    "Suite": "Cluster_Observability",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Monitoring",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Monitoring",
-    "JIRAComponentID": "14802"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Cluster_Observability:3f6551d4d5d27f813e39d7fcaf16c645",
-    "Name": "OCP-55352:Vibhu:Cluster_Observability:observability operator self monitoring",
     "Suite": "Cluster_Observability",
     "Product": "OpenShift",
     "Priority": 1,
@@ -100343,38 +99527,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "MCO:a1db2bfd324738359edae8c6967453ea",
-    "Name": "OCP-55356:rioliu:MCO:hypershift Honor MaxUnavailable for inplace upgrades [Disruptive] [Serial]",
-    "Suite": "MCO",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Machine Config Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Machine Config Operator",
-    "JIRAComponentID": "14737"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "PSAP:e5adaae71c887618d6bc7c528de7b574",
-    "Name": "OCP-55359:liqcui:PSAP:NTO applies one configmap that is referenced in two nodepools in the same hosted cluster. [Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Node Tuning Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node Tuning Operator",
-    "JIRAComponentID": "14904"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "PSAP:58d722f441f6e6e4785e12da6cc76227",
     "Name": "OCP-55359:liqcui:PSAP:[sig-node] PSAP should NTO applies one configmap that is referenced in two nodepools in the same hosted cluster. [Disruptive] [Serial]",
     "Suite": "PSAP",
@@ -100393,22 +99545,6 @@
     "Kind": "TestOwnership",
     "ID": "PSAP:3851ab0093b1075d1ec644cc367f8b14",
     "Name": "OCP-55359:liqcui:PSAP:[sig-tuning-node] PSAP should NTO applies one configmap that is referenced in two nodepools in the same hosted cluster. [Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Node Tuning Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node Tuning Operator",
-    "JIRAComponentID": "14904"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "PSAP:b335d6f5c09f60fc9ea53deaeb3922d6",
-    "Name": "OCP-55360:liqcui:PSAP:NTO does not generate MachineConfigs with bootcmdline from manual change to Profile status.bootcmdline. [Disruptive] [Serial]",
     "Suite": "PSAP",
     "Product": "OpenShift",
     "Priority": 0,
@@ -103095,22 +102231,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "PSAP:8618f0b010c8f9514847e09fbd41de75",
-    "Name": "OCP-56609:liqcui:PSAP:NTO Scale out node pool which applied tuning with required kernel boot. [Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Node Tuning Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node Tuning Operator",
-    "JIRAComponentID": "14904"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "PSAP:c4a1c227ebba50e357fad4c395c391e5",
     "Name": "OCP-56609:liqcui:PSAP:[sig-node] PSAP should NTO Scale out node pool which applied tuning with required kernel boot. [Disruptive] [Serial]",
     "Suite": "PSAP",
@@ -104055,40 +103175,8 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Cluster_Observability:6e581d1a69b1aa73f8c66c8fcd4d7458",
-    "Name": "OCP-57236:Vibhu:Cluster_Observability:create monitoringstack and check config \u0026 metrics on hypershift",
-    "Suite": "Cluster_Observability",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Monitoring",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Monitoring",
-    "JIRAComponentID": "14802"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Cluster_Observability:0be7712b929b39690c23bcb6835c08f8",
     "Name": "OCP-57239:Vibhu:Cluster_Observability:[sig-monitoring] Cluster_Observability Observability Operator  create monitoringstack and check config \u0026 metrics on hypershift",
-    "Suite": "Cluster_Observability",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Monitoring",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Monitoring",
-    "JIRAComponentID": "14802"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Cluster_Observability:c89ed3f814cb8e87671ee46714fda7c5",
-    "Name": "OCP-57239:Vibhu:Cluster_Observability:create monitoringstack and check config \u0026 metrics on hypershift",
     "Suite": "Cluster_Observability",
     "Product": "OpenShift",
     "Priority": 1,
@@ -104967,22 +104055,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Cluster_Observability:c2e48c4405811ed5e89d1a9775eaa333",
-    "Name": "OCP-59383:Vibhu:Cluster_Observability:verify OBO discovered and collected metrics of HCP",
-    "Suite": "Cluster_Observability",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Monitoring",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Monitoring",
-    "JIRAComponentID": "14802"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Cluster_Observability:3094511859f6cf4a8101f2815cde6fcb",
     "Name": "OCP-59384:Vibhu:Cluster_Observability:[sig-monitoring] Cluster_Observability Observability Operator  create monitoringstack to discover any target and verify observability operator discovered target and collected metrics of example APP",
     "Suite": "Cluster_Observability",
@@ -105571,22 +104643,6 @@
     ],
     "JIRAComponent": "Storage",
     "JIRAComponentID": "14799"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:ba3245a9362027c742cc18b6ca1b8bc1",
-    "Name": "OCP-59546:mihuang:Hypershift:Separate client certificate trust from the global Hypershift CA",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",
@@ -106423,22 +105479,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:9bbffea5ceef12427b6958e23cdb8952",
-    "Name": "OCP-60140:heli:Hypershift:[AWS]-create default security group when no security group is specified in a nodepool[Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:9a801713bf5e6ebca3815ec7c3969db9",
     "Name": "OCP-60140:heli:Hypershift:[sig-hypershift] Hypershift [AWS]-create default security group when no security group is specified in a nodepool[Serial]",
     "Suite": "Hypershift",
@@ -106723,22 +105763,6 @@
     ],
     "JIRAComponent": "Networking / openshift-sdn",
     "JIRAComponentID": "14763"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Workloads:b9618f942d3997b3003c74350cbdb698",
-    "Name": "OCP-60194:yinzhou:Workloads:Make sure KCM KS operator is rebased onto the latest version of Kubernetes",
-    "Suite": "Workloads",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "oc",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "oc",
-    "JIRAComponentID": "14806"
   },
   {
     "APIVersion": "v1",
@@ -107427,22 +106451,6 @@
     ],
     "JIRAComponent": "Networking / openshift-sdn",
     "JIRAComponentID": "14763"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:aa76c501280dc12c6145129f7cfddd4c",
-    "Name": "OCP-60490:mihuang:Hypershift:Separate client certificate trust from the global Hypershift CA",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",
@@ -109191,22 +108199,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Security_and_Compliance:84b34984554602ff64715b209a84d587",
-    "Name": "OCP-60854:xiyuan:Security_and_Compliance:Check the scan for ocp4-cis/ocp4-pci-dss with tailored profile works for hypershift cluster [Serial][Slow]",
-    "Suite": "Security_and_Compliance",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Security_and_Compliance:938d7d7d338ca8e5e0b98d4ceb93b094",
     "Name": "OCP-60854:xiyuan:Security_and_Compliance:[sig-isc] Security_and_Compliance Compliance_Operator The Compliance Operator automates compliance check for OpenShift and CoreOS Check the scan for ocp4-cis/ocp4-pci-dss with tailored profile works for hypershift cluster [Serial][Slow]",
     "Suite": "Security_and_Compliance",
@@ -109271,22 +108263,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Security_and_Compliance:db459c8c205776c96a4d17f8b8c52984",
-    "Name": "OCP-60864:xiyuan:Security_and_Compliance:Check the scan for ocp4-cis/ocp4-pci-dss with tailored profile works for hypershift cluster [Serial][Slow]",
-    "Suite": "Security_and_Compliance",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Security_and_Compliance:298d2fef1248efdc772ee06532fae10a",
     "Name": "OCP-60864:xiyuan:Security_and_Compliance:[sig-isc] Security_and_Compliance Compliance_Operator The Compliance Operator automates compliance check for OpenShift and CoreOS Check the scan for ocp4-cis/ocp4-pci-dss with tailored profile works for hypershift cluster [Serial][Slow]",
     "Suite": "Security_and_Compliance",
@@ -109315,22 +108291,6 @@
     ],
     "JIRAComponent": "Unknown",
     "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:7a40bddf626c54599c726d850f180931",
-    "Name": "OCP-60903:mihuang:Hypershift:Test must-gather on the hostedcluster",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",
@@ -110903,22 +109863,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:973c78bb0a57c842fec7ab8cfbc55c3c",
-    "Name": "OCP-61604:mihuang:Hypershift:Validate network input and signal in hyperv1.ValidHostedClusterConfiguration[Disruptive] [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:3dc4689a3e25b21f044511f8f0f7aed9",
     "Name": "OCP-61604:mihuang:Hypershift:[sig-hypershift] Hypershift Validate network input and signal in hyperv1.ValidHostedClusterConfiguration[Disruptive] [Serial]",
     "Suite": "Hypershift",
@@ -111171,22 +110115,6 @@
     ],
     "JIRAComponent": "Storage",
     "JIRAComponentID": "14799"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:3a6445aea90e30f37f120554f06138e1",
-    "Name": "OCP-61970:mihuang:Hypershift:Separate client certificate trust from the global Hypershift CA",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",
@@ -112183,22 +111111,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:fef3ae52fb1cbba98c9f1951a8e0979a",
-    "Name": "OCP-62195:mihuang:Hypershift:Add validation for taint.value in nodePool[Serial][Disruptive] [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:223017d5a11bae723de2d90a0d7be4b2",
     "Name": "OCP-62195:mihuang:Hypershift:[sig-hypershift] Hypershift Add validation for taint.value in nodePool[Serial][Disruptive] [Serial]",
     "Suite": "Hypershift",
@@ -112451,22 +111363,6 @@
     ],
     "JIRAComponent": "cert-manager",
     "JIRAComponentID": "14833"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:047f617a0dc5ac843bcc7a54b9badc17",
-    "Name": "OCP-62511:heli:Hypershift:Ensure that OAuth server can communicate with GitLab (GitHub) [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",
@@ -114439,22 +113335,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "STORAGE:81ee1c858b3a86a886db6e4760789e94",
-    "Name": "OCP-63521:ropatil:STORAGE:[CSI-Driver-Operator][HCP] Check storage operators serviceaccount should have pull-secrets in its imagePullSecrets",
-    "Suite": "STORAGE",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Storage",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Storage",
-    "JIRAComponentID": "14799"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "STORAGE:7abea3647989c68a9b983059e9524a1d",
     "Name": "OCP-63521:ropatil:STORAGE:[sig-storage] STORAGE [CSI-Driver-Operator][HCP] Check storage operators serviceaccount should have pull-secrets in its imagePullSecrets",
     "Suite": "STORAGE",
@@ -114471,43 +113351,11 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "STORAGE:9f53872a1a261ec48c536eb38c534792",
-    "Name": "OCP-63522:ropatil:STORAGE:[CSI-Driver-Operator][HCP] Check storage operators pods should have specific priorityClass",
-    "Suite": "STORAGE",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Storage",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Storage",
-    "JIRAComponentID": "14799"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "STORAGE:a9964350f6b9aa3c375114892bc78b59",
     "Name": "OCP-63522:ropatil:STORAGE:[sig-storage] STORAGE [CSI-Driver-Operator][HCP] Check storage operators pods should have specific priorityClass",
     "Suite": "STORAGE",
     "Product": "OpenShift",
     "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Storage",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Storage",
-    "JIRAComponentID": "14799"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "STORAGE:e3b590fdf875812fdb6b1b41fb6a8346",
-    "Name": "OCP-63523:ropatil:STORAGE:[CSI-Driver-Operator][HCP] Check storage operator should not use guest cluster proxy",
-    "Suite": "STORAGE",
-    "Product": "OpenShift",
-    "Priority": 0,
     "StaffApprovedObsolete": false,
     "Component": "Storage",
     "Capabilities": [
@@ -114563,22 +113411,6 @@
     ],
     "JIRAComponent": "Networking / openshift-sdn",
     "JIRAComponentID": "14763"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:2764ca2ab5b17bc4209ff3aa1c7eaff5",
-    "Name": "OCP-63535:liangli:Hypershift:Stop triggering rollout on labels/taint change[Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",
@@ -115735,22 +114567,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Hypershift:6af2ad250461a21007491edd3acd629d",
-    "Name": "OCP-63867:heli:Hypershift:[AWS]-awsendpointservice uses the default security group for the VPC Endpoint",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:f22ffe198cf94d6e1c1c1ed61463ac7c",
     "Name": "OCP-63867:heli:Hypershift:[sig-hypershift] Hypershift [AWS]-awsendpointservice uses the default security group for the VPC Endpoint",
     "Suite": "Hypershift",
@@ -115939,22 +114755,6 @@
     ],
     "JIRAComponent": "Storage",
     "JIRAComponentID": "14799"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "API_Server:372c23a51d4d38ac5141df643602e20f",
-    "Name": "OCP-64000:kewang:API_Server:Check the http accessible /readyz for kube-apiserver [Serial]",
-    "Suite": "API_Server",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "kube-apiserver",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "kube-apiserver",
-    "JIRAComponentID": "14814"
   },
   {
     "APIVersion": "v1",
@@ -119235,22 +118035,6 @@
     ],
     "JIRAComponent": "Machine Config Operator",
     "JIRAComponentID": "14737"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "API_Server:780a569cbed276a7af5438d05dca43c4",
-    "Name": "OCP-65924:kewang:API_Server:Specifying non-existen secret for API namedCertificates renders inconsistent config [Disruptive] [Serial]",
-    "Suite": "API_Server",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "kube-apiserver",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "kube-apiserver",
-    "JIRAComponentID": "14814"
   },
   {
     "APIVersion": "v1",
@@ -122743,22 +121527,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Workloads:602f134a90b1272e47c3b6513004f073",
-    "Name": "OCP-67153:knarra:Workloads:Validate highNodeUtilization,noScoring,lowNodeUtilization profile on hypershift clusters [Disruptive] [Serial][Slow]",
-    "Suite": "Workloads",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "oc",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "oc",
-    "JIRAComponentID": "14806"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Workloads:bf2ed7d475451626d567071f0f2ffea6",
     "Name": "OCP-67153:knarra:Workloads:[sig-apps] Workloads Validate highNodeUtilization,noScoring,lowNodeUtilization profile on hypershift clusters [Disruptive] [Serial][Slow]",
     "Suite": "Workloads",
@@ -122819,22 +121587,6 @@
     ],
     "JIRAComponent": "HyperShift",
     "JIRAComponentID": "14684"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "SDN:76696be81be2d82ee727120dd478cadf",
-    "Name": "OCP-67347:jechen:SDN:VMI on BM Kubevirt hypershift cluster can be lively migrated from one host to another host. [Disruptive] [Serial]",
-    "Suite": "SDN",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / openshift-sdn",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / openshift-sdn",
-    "JIRAComponentID": "14763"
   },
   {
     "APIVersion": "v1",
@@ -123747,22 +122499,6 @@
     ],
     "JIRAComponent": "Networking / openshift-sdn",
     "JIRAComponentID": "14763"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:9b4754b5a5078950d21c621f5af40be4",
-    "Name": "OCP-67786:fxie:Hypershift:Changes to NodePool .spec.platform should trigger a rolling upgrade [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",
@@ -124771,22 +123507,6 @@
     ],
     "JIRAComponent": "oc",
     "JIRAComponentID": "14806"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "SDN:1d71c2e557bbddbd131ebed80b29f6ed",
-    "Name": "OCP-68417:jechen:SDN:On hosted cluster with Proxy and readinessEndpoint configured, traffic to readinessEndpoint should be sent out through hosted cluster node not mgmt cluster node, and CA bundles can be created on hosted cluster. [Disruptive] [Serial]",
-    "Suite": "SDN",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / openshift-sdn",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / openshift-sdn",
-    "JIRAComponentID": "14763"
   },
   {
     "APIVersion": "v1",
@@ -128967,22 +127687,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "STORAGE:b24b16cce33d880bd13639fbca284aa4",
-    "Name": "OCP-70018:pewang:STORAGE:[AWS-EBS-CSI-Driver-Operator] batching DescribeVolume API requests should be enabled in driver controller",
-    "Suite": "STORAGE",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Storage",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Storage",
-    "JIRAComponentID": "14799"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "STORAGE:bb60480fb0d541fe6a1ebb5c51da0143",
     "Name": "OCP-70018:pewang:STORAGE:[sig-storage] STORAGE [AWS-EBS-CSI-Driver-Operator] batching DescribeVolume API requests should be enabled in driver controller",
     "Suite": "STORAGE",
@@ -129043,22 +127747,6 @@
     ],
     "JIRAComponent": "Unknown",
     "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "API_Server:16fbd6ced96f673eb4cfe44915fd10e7",
-    "Name": "OCP-70020:rgangwar:API_Server:Add new custom certificate for the cluster API [Disruptive] [Serial] [Slow]",
-    "Suite": "API_Server",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "kube-apiserver",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "kube-apiserver",
-    "JIRAComponentID": "14814"
   },
   {
     "APIVersion": "v1",
@@ -129587,22 +128275,6 @@
     ],
     "JIRAComponent": "Unknown",
     "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "SDN:cfecf11d305941009ab8ad3f2c851663",
-    "Name": "OCP-70261:jechen:SDN:Network Connectivity is not broken even if BM Kubevirt VM migration fails. [Disruptive] [Serial]",
-    "Suite": "SDN",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / openshift-sdn",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / openshift-sdn",
-    "JIRAComponentID": "14763"
   },
   {
     "APIVersion": "v1",
@@ -130996,22 +129668,6 @@
     ],
     "JIRAComponent": "Logging",
     "JIRAComponentID": "14829"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:2edf8ca7c21a5567cc7128c61fd37e79",
-    "Name": "OCP-70974:fxie:Hypershift:Test Hosted Cluster etcd automatic defragmentation [Disruptive] [Serial]",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",
@@ -133093,22 +131749,6 @@
     ],
     "JIRAComponent": "Networking / openshift-sdn",
     "JIRAComponentID": "14763"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Hypershift:48959d1d237026d60dc264ebb211df94",
-    "Name": "OCP-72055:fxie:Hypershift:Automated etcd backups for Managed services",
-    "Suite": "Hypershift",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "HyperShift",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "HyperShift",
-    "JIRAComponentID": "14684"
   },
   {
     "APIVersion": "v1",

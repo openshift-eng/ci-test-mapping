@@ -21182,6 +21182,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:e34b2e97e665c1e754a8692361ece018",
+    "Name": "External Storage [Driver: csi.vsphere.vmware.com] [Testpattern: Dynamic PV (default fs)(allowExpansion)] OpenShift CSI extended - RWX volume expand should resize filesystem volume while mounted ReadWriteMany from multiple nodes",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Storage / Kubernetes External Components",
+    "Capabilities": [
+      "Dynamic PV (default fs)(allowExpansion)"
+    ],
+    "JIRAComponent": "Storage / Kubernetes External Components",
+    "JIRAComponentID": "14777"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:33eaef8e7d5a64791eb8a6985d200864",
     "Name": "External Storage [Driver: csi.vsphere.vmware.com] [Testpattern: Dynamic PV (default fs)(allowExpansion)] volume-expand Verify if offline PVC expansion works",
     "Suite": "openshift-tests",
@@ -29264,6 +29280,22 @@
     "Component": "Storage / Kubernetes External Components",
     "Capabilities": [
       "Dynamic PV (block volmode)"
+    ],
+    "JIRAComponent": "Storage / Kubernetes External Components",
+    "JIRAComponentID": "14777"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:e5237ec3c58c508451358fc15ece8af9",
+    "Name": "External Storage [Driver: disk.csi.azure.com] [Testpattern: Dynamic PV (default fs)(allowExpansion)] OpenShift CSI extended - RWX volume expand should resize filesystem volume while mounted ReadWriteMany from multiple nodes",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Storage / Kubernetes External Components",
+    "Capabilities": [
+      "Dynamic PV (default fs)(allowExpansion)"
     ],
     "JIRAComponent": "Storage / Kubernetes External Components",
     "JIRAComponentID": "14777"
@@ -37385,6 +37417,22 @@
     "Component": "Storage / Kubernetes External Components",
     "Capabilities": [
       "Dynamic PV (block volmode)"
+    ],
+    "JIRAComponent": "Storage / Kubernetes External Components",
+    "JIRAComponentID": "14777"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:be1fa74e213bb124576efb0eca01263c",
+    "Name": "External Storage [Driver: ebs.csi.aws.com] [Testpattern: Dynamic PV (default fs)(allowExpansion)] OpenShift CSI extended - RWX volume expand should resize filesystem volume while mounted ReadWriteMany from multiple nodes",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Storage / Kubernetes External Components",
+    "Capabilities": [
+      "Dynamic PV (default fs)(allowExpansion)"
     ],
     "JIRAComponent": "Storage / Kubernetes External Components",
     "JIRAComponentID": "14777"
@@ -65517,6 +65565,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:fa5f610cc75d336216cf0692367fc411",
+    "Name": "External Storage [Driver: manila.csi.openstack.org] [Testpattern: Dynamic PV (default fs)(allowExpansion)] OpenShift CSI extended - RWX volume expand should resize filesystem volume while mounted ReadWriteMany from multiple nodes",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Storage / Kubernetes External Components",
+    "Capabilities": [
+      "Dynamic PV (default fs)(allowExpansion)"
+    ],
+    "JIRAComponent": "Storage / Kubernetes External Components",
+    "JIRAComponentID": "14777"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:26fe583712d7b0132c7aaac90e0eb275",
     "Name": "External Storage [Driver: manila.csi.openstack.org] [Testpattern: Dynamic PV (default fs)(allowExpansion)] volume-expand Verify if offline PVC expansion works",
     "Suite": "openshift-tests",
@@ -73258,6 +73322,22 @@
     "Component": "Storage / Kubernetes External Components",
     "Capabilities": [
       "Dynamic PV (block volmode)"
+    ],
+    "JIRAComponent": "Storage / Kubernetes External Components",
+    "JIRAComponentID": "14777"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:acd976374513b83946d37647800da505",
+    "Name": "External Storage [Driver: pd.csi.storage.gke.io] [Testpattern: Dynamic PV (default fs)(allowExpansion)] OpenShift CSI extended - RWX volume expand should resize filesystem volume while mounted ReadWriteMany from multiple nodes",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Storage / Kubernetes External Components",
+    "Capabilities": [
+      "Dynamic PV (default fs)(allowExpansion)"
     ],
     "JIRAComponent": "Storage / Kubernetes External Components",
     "JIRAComponentID": "14777"
@@ -98156,6 +98236,38 @@
     "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:bfe4862062455bc56fe6df6159ff3ba8",
     "Name": "Spoke acm-spoke-b7fb7-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:9aca9d1983b0411cd8491fd8d68f2db9",
+    "Name": "Spoke acm-spoke-e070b-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:c32800192ee08bd0d20d65d51a3cc1e0",
+    "Name": "Spoke acm-spoke-e070b-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
     "Product": "OpenShift",
     "Priority": 0,
@@ -149068,6 +149180,22 @@
     "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Serverless--test/eventinge2erekt:ed64589c2abfab794594fb9095dde309",
     "Name": "TestChannelBasedBrokerToKsvc/Prerequisite/#00/Setup/install_broker_\"broker-dgsneerg\"",
+    "Suite": "lp-ocp-compat--Serverless--test/eventinge2erekt",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--Serverless",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "LP--Serverless",
+    "JIRAComponentID": "14812"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-ocp-compat--Serverless--test/eventinge2erekt:9eb5f34afa68a0f6bcec2d83fd823d29",
+    "Name": "TestChannelBasedBrokerToKsvc/Prerequisite/#00/Setup/install_broker_\"broker-dirjkmmt\"",
     "Suite": "lp-ocp-compat--Serverless--test/eventinge2erekt",
     "Product": "OpenShift",
     "Priority": 0,
@@ -685613,6 +685741,422 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:6e47dc18b4b21de81d658dc6d59db343",
+    "Name": "[OTP][sig-windows] Windows_Containers Author:jfrancoa-Smokerun-Critical-66352-Windows workloads support CSI persistent storage [Serial][platform:vsphere][platform:azure][Timeout:45m]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:21e8af518cc459fa7163d5a282ec23a2",
+    "Name": "[OTP][sig-windows] Windows_Containers Author:rrasouli-DisconnectedOnly-Smokerun-Critical-74760-Windows workloads with disconnected registry image [Timeout:20m]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:4bab599111359daf8d4cec3a63606a40",
+    "Name": "[OTP][sig-windows] Windows_Containers Author:rrasouli-Smokerun-Medium-79100-Horizontal Pod Autoscaling with Windows containers",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:2867d788ea86d6651fb27924de654286",
+    "Name": "[OTP][sig-windows] Windows_Containers Author:rrasouli-Smokerun-Medium-79251-Validate matching provider IDs between Windows nodes and machines",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:a868112881d69614aa9b324387f78982",
+    "Name": "[OTP][sig-windows] Windows_Containers Author:rrasouli-Smokerun-Medium-87711-Windows workload with RuntimeClass [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:d16b9333eabd14c70de6730e11b4b2c9",
+    "Name": "[OTP][sig-windows] Windows_Containers Author:rrasouli-Smokerun-Medium-88278-wmco reads certificates from controllerConfig instead of MachineConfig",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:6fe5c46b58d5f25ed1bf71ae54398bd8",
+    "Name": "[OTP][sig-windows] Windows_Containers Author:sgao-Smokerun-Low-32554-wmco run in a pod with HostNetwork",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:f2b5d67e399d02675ed852da75113343",
+    "Name": "[OTP][sig-windows] Windows_Containers Author:sgao-Smokerun-Medium-33768-NodeWithoutOVNKubeNodePodRunning alert ignore Windows nodes",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:e931791a20bff7e55c2575541319f7ab",
+    "Name": "[OTP][sig-windows] Windows_Containers Author:weinliu-Smokerun-High-77777-Verify metrics configuration and HTTPS endpoint [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:a879ec9e1bf3d6b0c9431616182faa30",
+    "Name": "[OTP][sig-windows] Windows_Containers Author:weinliu-Smokerun-Medium-70922-Monitor CPU, Memory, and Filesystem graphs for Windows Pods managed by wmco",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:d22535377648a35981fcede81ab10748",
+    "Name": "[OTP][sig-windows] Windows_Containers Author:weinliu-Smokerun-Medium-73752-Monitor Network In, and Network Out graphs for Windows Pods managed by wmco",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:d5de143a8c23098c2f561d49a529f91c",
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:jfrancoa-Medium-38188-Get Windows instance/core number and CPU arch",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:6d36eb803a7cad35e57ce664e6ee3fdd",
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:rrasouli-High-38186-[wmco] Windows LB service [Slow]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:4014cc34541592f6490cd68374dfa0b8",
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:rrasouli-Medium-37362-[wmco] wmco using correct golang version",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:fb388bbd58286cb75d444ef440693a60",
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:rrasouli-Medium-42204-Create Windows pod with a Projected Volume",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:d8ecf5787a4609d0667e718778b2b068",
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:rrasouli-Medium-60814-Check containerd version is properly reported",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:07e34f31339a5ee25a0e8924411deec2",
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:sgao-Critical-25593-Prevent scheduling non Windows workloads on Windows nodes",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:075a328a6071bbcaac460bfdd14a7e05",
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:sgao-Critical-28632-Windows and Linux east west network during a long time",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:d574e51dc473b5bd19e4108b951e695e",
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:sgao-Critical-32615-Generate userData secret [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:83ce93bf567de4a9fb1ac3e07e05c403",
+    "Name": "[OTP][sig-windows] Windows_Containers Smokerun-Author:sgao-Critical-33612-Windows node basic check",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:a0553ac626005cfa6236a7b4b1be24a8",
+    "Name": "[OTP][sig-windows][apigroup:config.openshift.io] Windows_Containers Author:rrasouli-Smokerun-Longduration-Critical-71173-[node-proxy]-Test connectivity from Windows nodes behind proxy [Timeout:35m][Serial][Disruptive][Slow]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:f92414694f47477813853ac0f8ff9ed8",
+    "Name": "[OTP][sig-windows][apigroup:config.openshift.io] Windows_Containers Smokerun-Author:rrasouli-Critical-65980-[node-proxy]-Cluster-wide proxy settings validation [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:7485fa8f0ab393f5898d52d8b5ebfdb1",
+    "Name": "[OTP][sig-windows][apigroup:config.openshift.io] Windows_Containers Smokerun-Author:rrasouli-Critical-68320-[node-proxy]-Import custom CA certificates into Windows node system store [Timeout:50m][Serial][Disruptive]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:349b3ad404d65a3bc904b1db919ac8e9",
+    "Name": "[OTP][sig-windows][apigroup:config.openshift.io] Windows_Containers Smokerun-Author:rrasouli-Longduration-Critical-66670-[node-proxy]-Cluster-wide proxy trusted-ca configmap tests [Timeout:35m][Serial][Disruptive][Slow]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:1ff2cce0dbc6579383064977c8d1e169",
+    "Name": "[OTP][sig-windows][apigroup:config.openshift.io] Windows_Containers Smokerun-Author:rrasouli-Longduration-Critical-90289-[node-proxy]-Remove proxy variables and verify WMCO propagation [Timeout:65m][Serial][Disruptive][Slow]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:dd57943c47baa692af7d50ebaf32f0e7",
+    "Name": "[OTP][sig-windows][apigroup:config.openshift.io] Windows_Containers Smokerun-Author:rrasouli-Longduration-Critical-90290-[node-proxy]-Remove trusted CA from cluster proxy and verify propagation [Timeout:50m][Serial][Disruptive][Slow]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "hypershift-e2e:14915e775d7d0abb68560c287413c669",
     "Name": "[ReportAfterSuite] Write lifecycle-aware JUnit",
     "Suite": "hypershift-e2e",
@@ -825533,6 +826077,22 @@
     "Kind": "TestOwnership",
     "ID": "openshift-tests:f3af5be40a411bb7efb3c30b8af532b6",
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_GatewayAPI Verify HorizontalPodAutoscaler is configured correctly for Gateway API based on infrastructure topology [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:fadc2492ffc2c1f9328df2a5e3d1437e",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_GatewayAPI View metrics showing who is using Gateway API [Serial] [Suite:openshift/conformance/serial]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,

@@ -2716,10 +2716,6 @@
     "Suite": "Network_Edge"
   },
   {
-    "Name": "OCP-11364:zxiao:API_Server:[platformmanagement_public_624] Create nodeport service",
-    "Suite": "API_Server"
-  },
-  {
     "Name": "OCP-11364:zxiao:API_Server:[sig-api-machinery] API_Server [platformmanagement_public_624] Create nodeport service",
     "Suite": "API_Server"
   },
@@ -9508,10 +9504,6 @@
     "Suite": "Workloads"
   },
   {
-    "Name": "OCP-28001:yinzhou:Workloads:bug 1749478 KCM should recover when its temporary secrets are deleted [Disruptive] [Serial]",
-    "Suite": "Workloads"
-  },
-  {
     "Name": "OCP-28003:Workloads `oc status` run well when job's spec pointer is nil",
     "Suite": "job.feature"
   },
@@ -15408,10 +15400,6 @@
     "Suite": "Security_and_Compliance"
   },
   {
-    "Name": "OCP-42855:heli:Hypershift:Check Status Conditions for HostedControlPlane",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-42855:heli:Hypershift:[sig-hypershift] Hypershift Check Status Conditions for HostedControlPlane",
     "Suite": "Hypershift"
   },
@@ -15594,10 +15582,6 @@
   {
     "Name": "OCP-43033:jshu:Cluster_Operator:[sig-hive] Cluster_Operator hive should [HiveSpec] Hive supports ClusterPool [Serial]",
     "Suite": "Cluster_Operator"
-  },
-  {
-    "Name": "OCP-43035:yinzhou:Workloads:KCM use internal LB to avoid outages during kube-apiserver rollout [Disruptive] [Serial]",
-    "Suite": "Workloads"
   },
   {
     "Name": "OCP-43035:yinzhou:Workloads:[sig-apps] Workloads KCM use internal LB to avoid outages during kube-apiserver rollout [Disruptive] [Serial]",
@@ -16112,10 +16096,6 @@
     "Suite": "OLM"
   },
   {
-    "Name": "OCP-43272:heli:Hypershift:Test cluster autoscaler via hostedCluster autoScaling settings[Serial][Slow]",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-43272:heli:Hypershift:[sig-hypershift] Hypershift Test cluster autoscaler via hostedCluster autoScaling settings [Serial]",
     "Suite": "Hypershift"
   },
@@ -16560,23 +16540,11 @@
     "Suite": "SDN_cucushift"
   },
   {
-    "Name": "OCP-43553:heli:Hypershift:Test MHC through nodePools[Disruptive] [Serial]",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-43553:heli:Hypershift:[sig-hypershift] Hypershift Test MHC through nodePools[Disruptive] [Serial]",
     "Suite": "Hypershift"
   },
   {
-    "Name": "OCP-43554:heli:Hypershift:Check FIPS support in the Hosted Cluster",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-43554:heli:Hypershift:[sig-hypershift] Hypershift Check FIPS support in the Hosted Cluster",
-    "Suite": "Hypershift"
-  },
-  {
-    "Name": "OCP-43555:heli:Hypershift:Allow direct ingress on guest clusters on AWS",
     "Suite": "Hypershift"
   },
   {
@@ -16726,10 +16694,6 @@
   {
     "Name": "OCP-43803:jiazha:OLM:[sig-operators] OLM should Only one of multiple subscriptions to the same package is honored",
     "Suite": "OLM"
-  },
-  {
-    "Name": "OCP-43829:heli:Hypershift:Test autoscaling status in nodePool conditions[Serial]",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-43829:heli:Hypershift:[sig-hypershift] Hypershift Test autoscaling status in nodePool conditions[Serial]",
@@ -17204,10 +17168,6 @@
     "Suite": "NODE"
   },
   {
-    "Name": "OCP-44824:heli:Hypershift:Resource requests/limit configuration for critical control plane workloads[Serial][Disruptive] [Serial]",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-44824:heli:Hypershift:[sig-hypershift] Hypershift Resource requests/limit configuration for critical control plane workloads[Serial][Disruptive] [Serial]",
     "Suite": "Hypershift"
   },
@@ -17380,10 +17340,6 @@
     "Suite": "Hypershift"
   },
   {
-    "Name": "OCP-44926:heli:Hypershift:Test priority classes for Hypershift control plane workloads",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-44926:heli:Hypershift:[sig-hypershift] Hypershift Test priority classes for Hypershift control plane workloads",
     "Suite": "Hypershift"
   },
@@ -17414,10 +17370,6 @@
   {
     "Name": "OCP-44940:jechen:SDN:[sig-networking] SDN egressfirewall No segmentation error in ovnkube-master or syntax error in ovn-controller after egressfirewall resource that referencing a DNS name is deleted.",
     "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-44942:heli:Hypershift:Enable control plane deployment restart on demand[Serial]",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-44942:heli:Hypershift:[sig-hypershift] Hypershift Enable control plane deployment restart on demand[Serial]",
@@ -17465,10 +17417,6 @@
   },
   {
     "Name": "OCP-44981:liangli:Hypershift:[sig-hypershift] Hypershift [HyperShiftINSTALL] Test built-in control plane pod tolerations [Serial] [Disruptive] [Serial]",
-    "Suite": "Hypershift"
-  },
-  {
-    "Name": "OCP-44988:heli:Hypershift:Colocate control plane components by default",
     "Suite": "Hypershift"
   },
   {
@@ -17636,10 +17584,6 @@
     "Suite": "Image_Registry"
   },
   {
-    "Name": "OCP-45348:jiazha:OLM:Enable hypershift to deploy OLM resources",
-    "Suite": "OLM"
-  },
-  {
     "Name": "OCP-45348:jiazha:OLM:[sig-operators] OLM on hypershift Enable hypershift to deploy OLM resources",
     "Suite": "OLM"
   },
@@ -17690,10 +17634,6 @@
   {
     "Name": "OCP-45377:huliu:Cluster_Infrastructure:[sig-cluster-lifecycle] Cluster_Infrastructure MAPI Enable accelerated network via MachineSets on azure [Disruptive] [Serial]",
     "Suite": "Cluster_Infrastructure"
-  },
-  {
-    "Name": "OCP-45381:kuiwang:OLM:Support custom catalogs in hypershift",
-    "Suite": "OLM"
   },
   {
     "Name": "OCP-45381:kuiwang:OLM:[sig-operators] OLM on hypershift Support custom catalogs in hypershift",
@@ -17749,10 +17689,6 @@
   },
   {
     "Name": "OCP-45407:xzha:OLM:opm and oc should print sqlite deprecation warnings",
-    "Suite": "OLM"
-  },
-  {
-    "Name": "OCP-45408:bandrade:OLM:Eliminate use of imagestreams in catalog management",
     "Suite": "OLM"
   },
   {
@@ -17854,10 +17790,6 @@
   {
     "Name": "OCP-45540:xiuwang:Image_Registry:[sig-imageregistry] Image_Registry Registry should fall back to secondary ImageContentSourcePolicy Mirror [Disruptive] [Serial]",
     "Suite": "Image_Registry"
-  },
-  {
-    "Name": "OCP-45543:jiazha:OLM:Enable hypershift to deploy OLM resources",
-    "Suite": "OLM"
   },
   {
     "Name": "OCP-45543:jiazha:OLM:[sig-operators] OLM on hypershift Enable hypershift to deploy OLM resources",
@@ -18016,10 +17948,6 @@
     "Suite": "Network_Edge"
   },
   {
-    "Name": "OCP-45770:heli:Hypershift:Test basic fault resilient HA-capable etcd[Serial][Disruptive] [Serial]",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-45770:heli:Hypershift:[sig-hypershift] Hypershift Test basic fault resilient HA-capable etcd[Serial][Disruptive] [Serial]",
     "Suite": "Hypershift"
   },
@@ -18036,15 +17964,7 @@
     "Suite": "Cluster_Infrastructure"
   },
   {
-    "Name": "OCP-45801:heli:Hypershift:Test fault resilient HA-capable etcd under network partition[Disruptive] [Serial]",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-45801:heli:Hypershift:[sig-hypershift] Hypershift Test fault resilient HA-capable etcd under network partition[Disruptive] [Serial]",
-    "Suite": "Hypershift"
-  },
-  {
-    "Name": "OCP-45821:heli:Hypershift:Test fault resilient HA-capable etcd under network partition[Disruptive] [Serial]",
     "Suite": "Hypershift"
   },
   {
@@ -18710,10 +18630,6 @@
   {
     "Name": "OCP-46710:jechen:SDN:[sig-networking] SDN openshift-sdn egressip SDN egressIP should still be functional post upgrade. [Disruptive] [Serial]",
     "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-46711:heli:Hypershift:Test HCP components to use service account tokens",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-46711:heli:Hypershift:[sig-hypershift] Hypershift Test HCP components to use service account tokens",
@@ -19996,10 +19912,6 @@
     "Suite": "Cluster_Infrastructure"
   },
   {
-    "Name": "OCP-48025:heli:Hypershift:Test EBS allocation for nodepool[Disruptive] [Serial]",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-48025:heli:Hypershift:[sig-hypershift] Hypershift Test EBS allocation for nodepool[Disruptive] [Serial]",
     "Suite": "Hypershift"
   },
@@ -20112,10 +20024,6 @@
     "Suite": "Cluster_Infrastructure"
   },
   {
-    "Name": "OCP-48392:heli:Hypershift:NodePool controller updates existing awsmachinetemplate when MachineDeployment rolled out[Serial][Disruptive] [Serial]",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-48392:heli:Hypershift:[sig-hypershift] Hypershift NodePool controller updates existing awsmachinetemplate when MachineDeployment rolled out[Serial][Disruptive] [Serial]",
     "Suite": "Hypershift"
   },
@@ -20176,15 +20084,7 @@
     "Suite": "Logging"
   },
   {
-    "Name": "OCP-48510:liangli:Hypershift:Test project configuration resources on the guest cluster[Disruptive] [Serial]",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-48510:liangli:Hypershift:[sig-hypershift] Hypershift Test project configuration resources on the guest cluster[Disruptive] [Serial]",
-    "Suite": "Hypershift"
-  },
-  {
-    "Name": "OCP-48511:liangli:Hypershift:Test project configuration resources on the guest cluster[Serial]",
     "Suite": "Hypershift"
   },
   {
@@ -20277,10 +20177,6 @@
   },
   {
     "Name": "OCP-48672:liangli:Hypershift:[sig-hypershift] Hypershift [HyperShiftINSTALL] Create multi-zone AWS infrastructure and NodePools via CLI [Serial]",
-    "Suite": "Hypershift"
-  },
-  {
-    "Name": "OCP-48673:mihuang:Hypershift:Unblock node deletion-draining timeout[Serial]",
     "Suite": "Hypershift"
   },
   {
@@ -20388,10 +20284,6 @@
     "Suite": "STORAGE"
   },
   {
-    "Name": "OCP-48916:knarra:Workloads:Install seconday scheduler operator via a deployment \u0026 verify user is able to schedule pod using secondary-scheduler [Serial]",
-    "Suite": "Workloads"
-  },
-  {
     "Name": "OCP-48916:knarra:Workloads:[sig-scheduling] Workloads The Descheduler Operator automates pod evictions using different profiles Install seconday scheduler operator via a deployment \u0026 verify user is able to schedule pod using secondary-scheduler [Serial]",
     "Suite": "Workloads"
   },
@@ -20401,10 +20293,6 @@
   },
   {
     "Name": "OCP-48916:knarra:Workloads:[sig-scheduling] Workloads Validate Secondary Scheduler Operator Install seconday scheduler operator via a deployment \u0026 verify user is able to schedule pod using secondary-scheduler",
-    "Suite": "Workloads"
-  },
-  {
-    "Name": "OCP-48917:knarra:Workloads:Install seconday scheduler operator via a deployment \u0026 verify user is able to schedule pod using secondary-scheduler [Serial]",
     "Suite": "Workloads"
   },
   {
@@ -20454,10 +20342,6 @@
   {
     "Name": "OCP-48934:chaoyang:STORAGE:[sig-storage] STORAGE [CSI-Driver] [Snapshot] [Raw Block] provisioning should provision storage with snapshot data source larger than original volume",
     "Suite": "STORAGE"
-  },
-  {
-    "Name": "OCP-48936:mihuang:Hypershift:Test HyperShift cluster Infrastructure TopologyMode",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-48936:mihuang:Hypershift:[sig-hypershift] Hypershift Test HyperShift cluster Infrastructure TopologyMode",
@@ -20526,10 +20410,6 @@
   {
     "Name": "OCP-49107:memodi:Network_Observability:[sig-netobserv] Network_Observability Verify flow correctness and metrics [Serial]",
     "Suite": "Network_Observability"
-  },
-  {
-    "Name": "OCP-49108:mihuang:Hypershift:Separate client certificate trust from the global Hypershift CA",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-49108:mihuang:Hypershift:[sig-hypershift] Hypershift Separate client certificate trust from the global Hypershift CA",
@@ -20792,10 +20672,6 @@
     "Suite": "Cluster_Observability"
   },
   {
-    "Name": "OCP-49436:mihuang:Hypershift:Test Nodepool conditions[Serial]",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-49436:mihuang:Hypershift:[sig-hypershift] Hypershift Test Nodepool conditions[Serial]",
     "Suite": "Hypershift"
   },
@@ -20918,10 +20794,6 @@
   {
     "Name": "OCP-49498:ropatil:STORAGE:[sig-storage] STORAGE [Alibaba-CSI-Driver] [Dynamic PV] with resource group id and allow volumes to store data",
     "Suite": "STORAGE"
-  },
-  {
-    "Name": "OCP-49499:mihuang:Hypershift:Separate client certificate trust from the global Hypershift CA",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-49499:mihuang:Hypershift:[sig-hypershift] Hypershift Separate client certificate trust from the global Hypershift CA",
@@ -21738,10 +21610,6 @@
   {
     "Name": "OCP-50440:yingwang:SDN:[sig-networking] SDN sriov creating and deleting multiple sriovnetworknodepolicy, cluster can work well.[Disruptive] [Serial]",
     "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-50443:ropatil:STORAGE:[CSI-Driver-Operator][HCP] Check storage operators workloads are deployed in hosted control plane and healthy",
-    "Suite": "STORAGE"
   },
   {
     "Name": "OCP-50443:ropatil:STORAGE:[sig-storage] STORAGE [CSI-Driver-Operator][HCP] Check storage operators workloads are deployed in hosted control plane and healthy",
@@ -23056,10 +22924,6 @@
     "Suite": "NODE"
   },
   {
-    "Name": "OCP-52318:heli:Hypershift:[AWS]-Enforce machineconfiguration.openshift.io/role worker in machine config[Serial]",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-52318:heli:Hypershift:[sig-hypershift] Hypershift [AWS]-Enforce machineconfiguration.openshift.io/role worker in machine config[Serial]",
     "Suite": "Hypershift"
   },
@@ -23944,19 +23808,11 @@
     "Suite": "OLM"
   },
   {
-    "Name": "OCP-53875:liqcui:PSAP:NTO Support profile that have the same name with tuned on hypershift [Disruptive] [Serial]",
-    "Suite": "PSAP"
-  },
-  {
     "Name": "OCP-53875:liqcui:PSAP:[sig-node] PSAP should NTO Support profile that have the same name with tuned on hypershift [Disruptive] [Serial]",
     "Suite": "PSAP"
   },
   {
     "Name": "OCP-53875:liqcui:PSAP:[sig-tuning-node] PSAP should NTO Support profile that have the same name with tuned on hypershift [Disruptive] [Serial]",
-    "Suite": "PSAP"
-  },
-  {
-    "Name": "OCP-53876:liqcui:PSAP:NTO Operand logs errors when applying profile with invalid settings in HyperShift. [Disruptive] [Serial]",
     "Suite": "PSAP"
   },
   {
@@ -23968,19 +23824,11 @@
     "Suite": "PSAP"
   },
   {
-    "Name": "OCP-53877:liqcui:PSAP:NTO support tuning sysctl that applied to all nodes of nodepool-level settings in hypershift. [Disruptive] [Serial]",
-    "Suite": "PSAP"
-  },
-  {
     "Name": "OCP-53877:liqcui:PSAP:[sig-node] PSAP should NTO support tuning sysctl that applied to all nodes of nodepool-level settings in hypershift. [Disruptive] [Serial]",
     "Suite": "PSAP"
   },
   {
     "Name": "OCP-53877:liqcui:PSAP:[sig-tuning-node] PSAP should NTO support tuning sysctl that applied to all nodes of nodepool-level settings in hypershift. [Disruptive] [Serial]",
-    "Suite": "PSAP"
-  },
-  {
-    "Name": "OCP-53880:liqcui:PSAP:NTO apply one configmap that reference to two separated hosted clusters on hypershift. [Disruptive] [Serial]",
     "Suite": "PSAP"
   },
   {
@@ -23992,10 +23840,6 @@
     "Suite": "PSAP"
   },
   {
-    "Name": "OCP-53883:liqcui:PSAP:NTO can apply different tunings to two separated hosted clusters on hypershift. [Disruptive] [Serial]",
-    "Suite": "PSAP"
-  },
-  {
     "Name": "OCP-53883:liqcui:PSAP:[sig-node] PSAP should NTO can apply different tunings to two separated hosted clusters on hypershift. [Disruptive] [Serial]",
     "Suite": "PSAP"
   },
@@ -24004,19 +23848,11 @@
     "Suite": "PSAP"
   },
   {
-    "Name": "OCP-53885:liqcui:PSAP:NTO applies different configmaps that reference to into two node pool in the same hosted clusters. [Disruptive] [Serial]",
-    "Suite": "PSAP"
-  },
-  {
     "Name": "OCP-53885:liqcui:PSAP:[sig-node] PSAP should NTO applies different configmaps that reference to into two node pool in the same hosted clusters. [Disruptive] [Serial]",
     "Suite": "PSAP"
   },
   {
     "Name": "OCP-53885:liqcui:PSAP:[sig-tuning-node] PSAP should NTO applies different configmaps that reference to into two node pool in the same hosted clusters. [Disruptive] [Serial]",
-    "Suite": "PSAP"
-  },
-  {
-    "Name": "OCP-53886:liqcui:PSAP:NTO support tuning sysctl with different name that applied to one labeled node of nodepool in hypershift. [Disruptive] [Serial]",
     "Suite": "PSAP"
   },
   {
@@ -24392,10 +24228,6 @@
     "Suite": "OLM"
   },
   {
-    "Name": "OCP-54284:liangli:Hypershift:Hypershift creates extra EC2 instances",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-54284:liangli:Hypershift:[sig-hypershift] Hypershift Hypershift creates extra EC2 instances",
     "Suite": "Hypershift"
   },
@@ -24409,10 +24241,6 @@
   },
   {
     "Name": "OCP-54328:rioliu:MCO:[sig-mco] MCO hypershift hypershift Add new file on hosted cluster node via config map [Disruptive] [Serial]",
-    "Suite": "MCO"
-  },
-  {
-    "Name": "OCP-54328:rioliu:MCO:hypershift Add new file on hosted cluster node via config map [Disruptive] [Serial]",
     "Suite": "MCO"
   },
   {
@@ -24433,10 +24261,6 @@
   },
   {
     "Name": "OCP-54366:rioliu:MCO:[sig-mco] MCO hypershift hypershift Update release image of node pool [Disruptive] [Serial]",
-    "Suite": "MCO"
-  },
-  {
-    "Name": "OCP-54366:rioliu:MCO:hypershift Update release image of node pool [Disruptive] [Serial]",
     "Suite": "MCO"
   },
   {
@@ -24504,16 +24328,8 @@
     "Suite": "Cluster_Operator"
   },
   {
-    "Name": "OCP-54476:heli:Hypershift:Ensure that OAuth server can communicate with GitLab (GitHub) [Serial]",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-54476:heli:Hypershift:[sig-hypershift] Hypershift Ensure that OAuth server can communicate with GitLab (GitHub) [Serial]",
     "Suite": "Hypershift"
-  },
-  {
-    "Name": "OCP-54522:liqcui:PSAP:NTO Applying tuning which requires kernel boot parameters. [Disruptive] [Serial]",
-    "Suite": "PSAP"
   },
   {
     "Name": "OCP-54522:liqcui:PSAP:[sig-node] PSAP should NTO Applying tuning which requires kernel boot parameters. [Disruptive] [Serial]",
@@ -24528,20 +24344,12 @@
     "Suite": "Logging"
   },
   {
-    "Name": "OCP-54546:liqcui:PSAP:NTO applies two Tuneds from two configmap referenced in one nodepool of a hosted cluster on hypershift.[Disruptive] [Serial]",
-    "Suite": "PSAP"
-  },
-  {
     "Name": "OCP-54546:liqcui:PSAP:[sig-node] PSAP should NTO applies two Tuneds from two configmap referenced in one nodepool of a hosted cluster on hypershift.[Disruptive] [Serial]",
     "Suite": "PSAP"
   },
   {
     "Name": "OCP-54546:liqcui:PSAP:[sig-tuning-node] PSAP should NTO applies two Tuneds from two configmap referenced in one nodepool of a hosted cluster on hypershift.[Disruptive] [Serial]",
     "Suite": "PSAP"
-  },
-  {
-    "Name": "OCP-54551:liangli:Hypershift:Reconcile NodePool label against Nodes[Disruptive] [Serial]",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-54551:liangli:Hypershift:[sig-hypershift] Hypershift Reconcile NodePool label against Nodes[Disruptive] [Serial]",
@@ -24573,10 +24381,6 @@
   },
   {
     "Name": "OCP-54714:anusaxen:SDN:[sig-networking] SDN infw V-BR.53-Check Ingress Firewall Allow/Deny functionality for TCP via Nodeport svc [Serial][Disruptive] [Serial]",
-    "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-54741:jechen:SDN:EgressIP health check through monitoring port over GRPC on hypershift cluster. [Disruptive] [Serial]",
     "Suite": "SDN"
   },
   {
@@ -25060,15 +24864,7 @@
     "Suite": "Cluster_Observability"
   },
   {
-    "Name": "OCP-55349:Vibhu:Cluster_Observability:verify observability operator",
-    "Suite": "Cluster_Observability"
-  },
-  {
     "Name": "OCP-55352:Vibhu:Cluster_Observability:[sig-monitoring] Cluster_Observability Observability Operator  observability operator self monitoring",
-    "Suite": "Cluster_Observability"
-  },
-  {
-    "Name": "OCP-55352:Vibhu:Cluster_Observability:observability operator self monitoring",
     "Suite": "Cluster_Observability"
   },
   {
@@ -25084,23 +24880,11 @@
     "Suite": "MCO"
   },
   {
-    "Name": "OCP-55356:rioliu:MCO:hypershift Honor MaxUnavailable for inplace upgrades [Disruptive] [Serial]",
-    "Suite": "MCO"
-  },
-  {
-    "Name": "OCP-55359:liqcui:PSAP:NTO applies one configmap that is referenced in two nodepools in the same hosted cluster. [Disruptive] [Serial]",
-    "Suite": "PSAP"
-  },
-  {
     "Name": "OCP-55359:liqcui:PSAP:[sig-node] PSAP should NTO applies one configmap that is referenced in two nodepools in the same hosted cluster. [Disruptive] [Serial]",
     "Suite": "PSAP"
   },
   {
     "Name": "OCP-55359:liqcui:PSAP:[sig-tuning-node] PSAP should NTO applies one configmap that is referenced in two nodepools in the same hosted cluster. [Disruptive] [Serial]",
-    "Suite": "PSAP"
-  },
-  {
-    "Name": "OCP-55360:liqcui:PSAP:NTO does not generate MachineConfigs with bootcmdline from manual change to Profile status.bootcmdline. [Disruptive] [Serial]",
     "Suite": "PSAP"
   },
   {
@@ -25772,10 +25556,6 @@
     "Suite": "Network_Edge"
   },
   {
-    "Name": "OCP-56609:liqcui:PSAP:NTO Scale out node pool which applied tuning with required kernel boot. [Disruptive] [Serial]",
-    "Suite": "PSAP"
-  },
-  {
     "Name": "OCP-56609:liqcui:PSAP:[sig-node] PSAP should NTO Scale out node pool which applied tuning with required kernel boot. [Disruptive] [Serial]",
     "Suite": "PSAP"
   },
@@ -26012,15 +25792,7 @@
     "Suite": "Cluster_Observability"
   },
   {
-    "Name": "OCP-57236:Vibhu:Cluster_Observability:create monitoringstack and check config \u0026 metrics on hypershift",
-    "Suite": "Cluster_Observability"
-  },
-  {
     "Name": "OCP-57239:Vibhu:Cluster_Observability:[sig-monitoring] Cluster_Observability Observability Operator  create monitoringstack and check config \u0026 metrics on hypershift",
-    "Suite": "Cluster_Observability"
-  },
-  {
-    "Name": "OCP-57239:Vibhu:Cluster_Observability:create monitoringstack and check config \u0026 metrics on hypershift",
     "Suite": "Cluster_Observability"
   },
   {
@@ -26240,10 +26012,6 @@
     "Suite": "Cluster_Observability"
   },
   {
-    "Name": "OCP-59383:Vibhu:Cluster_Observability:verify OBO discovered and collected metrics of HCP",
-    "Suite": "Cluster_Observability"
-  },
-  {
     "Name": "OCP-59384:Vibhu:Cluster_Observability:[sig-monitoring] Cluster_Observability Observability Operator  create monitoringstack to discover any target and verify observability operator discovered target and collected metrics of example APP",
     "Suite": "Cluster_Observability"
   },
@@ -26390,10 +26158,6 @@
   {
     "Name": "OCP-59526:chaoyang:STORAGE:[sig-storage] STORAGE [GCP-Filestore-CSI-Driver][Dynamic PV] [Filesystem]Dynamic provision volume enterprise",
     "Suite": "STORAGE"
-  },
-  {
-    "Name": "OCP-59546:mihuang:Hypershift:Separate client certificate trust from the global Hypershift CA",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-59546:mihuang:Hypershift:[sig-hypershift] Hypershift Separate client certificate trust from the global Hypershift CA",
@@ -26604,10 +26368,6 @@
     "Suite": "MCO"
   },
   {
-    "Name": "OCP-60140:heli:Hypershift:[AWS]-create default security group when no security group is specified in a nodepool[Serial]",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-60140:heli:Hypershift:[sig-hypershift] Hypershift [AWS]-create default security group when no security group is specified in a nodepool[Serial]",
     "Suite": "Hypershift"
   },
@@ -26678,10 +26438,6 @@
   {
     "Name": "OCP-60192:qiowang:SDN:[sig-networking] SDN metrics Verify metrics for egress ip unreachable and re-balance total [Disruptive] [Serial] [Slow]",
     "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-60194:yinzhou:Workloads:Make sure KCM KS operator is rebased onto the latest version of Kubernetes",
-    "Suite": "Workloads"
   },
   {
     "Name": "OCP-60194:yinzhou:Workloads:[sig-apps] Workloads Make sure KCM KS operator is rebased onto the latest version of Kubernetes",
@@ -26854,10 +26610,6 @@
   {
     "Name": "OCP-60488:huirwang:SDN:[sig-networking] SDN egressfirewall EgressFirewall works for a nodeSelector for matchLabels.",
     "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-60490:mihuang:Hypershift:Separate client certificate trust from the global Hypershift CA",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-60490:mihuang:Hypershift:[sig-hypershift] Hypershift Separate client certificate trust from the global Hypershift CA",
@@ -27296,10 +27048,6 @@
     "Suite": "STORAGE"
   },
   {
-    "Name": "OCP-60854:xiyuan:Security_and_Compliance:Check the scan for ocp4-cis/ocp4-pci-dss with tailored profile works for hypershift cluster [Serial][Slow]",
-    "Suite": "Security_and_Compliance"
-  },
-  {
     "Name": "OCP-60854:xiyuan:Security_and_Compliance:[sig-isc] Security_and_Compliance Compliance_Operator The Compliance Operator automates compliance check for OpenShift and CoreOS Check the scan for ocp4-cis/ocp4-pci-dss with tailored profile works for hypershift cluster [Serial][Slow]",
     "Suite": "Security_and_Compliance"
   },
@@ -27316,20 +27064,12 @@
     "Suite": "STORAGE"
   },
   {
-    "Name": "OCP-60864:xiyuan:Security_and_Compliance:Check the scan for ocp4-cis/ocp4-pci-dss with tailored profile works for hypershift cluster [Serial][Slow]",
-    "Suite": "Security_and_Compliance"
-  },
-  {
     "Name": "OCP-60864:xiyuan:Security_and_Compliance:[sig-isc] Security_and_Compliance Compliance_Operator The Compliance Operator automates compliance check for OpenShift and CoreOS Check the scan for ocp4-cis/ocp4-pci-dss with tailored profile works for hypershift cluster [Serial][Slow]",
     "Suite": "Security_and_Compliance"
   },
   {
     "Name": "OCP-60864:xiyuan:Security_and_Compliance:[sig-isc] Security_and_Compliance The Compliance Operator automates compliance check for OpenShift and CoreOS Check the scan for ocp4-cis/ocp4-pci-dss with tailored profile works for hypershift cluster [Serial][Slow]",
     "Suite": "Security_and_Compliance"
-  },
-  {
-    "Name": "OCP-60903:mihuang:Hypershift:Test must-gather on the hostedcluster",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-60903:mihuang:Hypershift:[sig-hypershift] Hypershift Test must-gather on the hostedcluster",
@@ -27724,10 +27464,6 @@
     "Suite": "Logging"
   },
   {
-    "Name": "OCP-61604:mihuang:Hypershift:Validate network input and signal in hyperv1.ValidHostedClusterConfiguration[Disruptive] [Serial]",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-61604:mihuang:Hypershift:[sig-hypershift] Hypershift Validate network input and signal in hyperv1.ValidHostedClusterConfiguration[Disruptive] [Serial]",
     "Suite": "Hypershift"
   },
@@ -27790,10 +27526,6 @@
   {
     "Name": "OCP-61894:rdeore:STORAGE:[sig-storage] STORAGE [LVMS] [Block] [Snapshot] should restore volume with snapshot dataSource successfully and the volume could be read and written",
     "Suite": "STORAGE"
-  },
-  {
-    "Name": "OCP-61970:mihuang:Hypershift:Separate client certificate trust from the global Hypershift CA",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-61970:mihuang:Hypershift:[sig-hypershift] Hypershift Separate client certificate trust from the global Hypershift CA",
@@ -28044,10 +27776,6 @@
     "Suite": "STORAGE"
   },
   {
-    "Name": "OCP-62195:mihuang:Hypershift:Add validation for taint.value in nodePool[Serial][Disruptive] [Serial]",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-62195:mihuang:Hypershift:[sig-hypershift] Hypershift Add validation for taint.value in nodePool[Serial][Disruptive] [Serial]",
     "Suite": "Hypershift"
   },
@@ -28110,10 +27838,6 @@
   {
     "Name": "OCP-62500:yuewu:OAP:[sig-oap] OAP cert-manager Use IRSA as ambient credential in AWS STS env for ACME dns01 route53 solver to generate certificate [Serial]",
     "Suite": "OAP"
-  },
-  {
-    "Name": "OCP-62511:heli:Hypershift:Ensure that OAuth server can communicate with GitLab (GitHub) [Serial]",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-62511:heli:Hypershift:[sig-hypershift] Hypershift Ensure that OAuth server can communicate with GitLab (GitHub) [Serial]",
@@ -28608,23 +28332,11 @@
     "Suite": "Network_Edge"
   },
   {
-    "Name": "OCP-63521:ropatil:STORAGE:[CSI-Driver-Operator][HCP] Check storage operators serviceaccount should have pull-secrets in its imagePullSecrets",
-    "Suite": "STORAGE"
-  },
-  {
     "Name": "OCP-63521:ropatil:STORAGE:[sig-storage] STORAGE [CSI-Driver-Operator][HCP] Check storage operators serviceaccount should have pull-secrets in its imagePullSecrets",
     "Suite": "STORAGE"
   },
   {
-    "Name": "OCP-63522:ropatil:STORAGE:[CSI-Driver-Operator][HCP] Check storage operators pods should have specific priorityClass",
-    "Suite": "STORAGE"
-  },
-  {
     "Name": "OCP-63522:ropatil:STORAGE:[sig-storage] STORAGE [CSI-Driver-Operator][HCP] Check storage operators pods should have specific priorityClass",
-    "Suite": "STORAGE"
-  },
-  {
-    "Name": "OCP-63523:ropatil:STORAGE:[CSI-Driver-Operator][HCP] Check storage operator should not use guest cluster proxy",
     "Suite": "STORAGE"
   },
   {
@@ -28638,10 +28350,6 @@
   {
     "Name": "OCP-63533:jechen:SDN:[sig-networking] SDN sriov externallyManaged ExternallyManaged: Recreate VFs when SR-IOV policy is applied [Disruptive] [Serial]",
     "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-63535:liangli:Hypershift:Stop triggering rollout on labels/taint change[Serial]",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-63535:liangli:Hypershift:[sig-hypershift] Hypershift Stop triggering rollout on labels/taint change[Serial]",
@@ -28932,10 +28640,6 @@
     "Suite": "MCO"
   },
   {
-    "Name": "OCP-63867:heli:Hypershift:[AWS]-awsendpointservice uses the default security group for the VPC Endpoint",
-    "Suite": "Hypershift"
-  },
-  {
     "Name": "OCP-63867:heli:Hypershift:[sig-hypershift] Hypershift [AWS]-awsendpointservice uses the default security group for the VPC Endpoint",
     "Suite": "Hypershift"
   },
@@ -28982,10 +28686,6 @@
   {
     "Name": "OCP-63999:ropatil:STORAGE:[sig-storage] STORAGE [CSI-Driver] [Snapshot] [Filesystem default] volume snapshot should work well before and after upgrade",
     "Suite": "STORAGE"
-  },
-  {
-    "Name": "OCP-64000:kewang:API_Server:Check the http accessible /readyz for kube-apiserver [Serial]",
-    "Suite": "API_Server"
   },
   {
     "Name": "OCP-64000:kewang:API_Server:[sig-api-machinery] API_Server on hypershift Check the http accessible /readyz for kube-apiserver [Serial]",
@@ -29806,10 +29506,6 @@
   {
     "Name": "OCP-65923:sregidor:MCO:[sig-mco] MCO scale SSH key in scaled clusters [Disruptive] [Serial]",
     "Suite": "MCO"
-  },
-  {
-    "Name": "OCP-65924:kewang:API_Server:Specifying non-existen secret for API namedCertificates renders inconsistent config [Disruptive] [Serial]",
-    "Suite": "API_Server"
   },
   {
     "Name": "OCP-65924:kewang:API_Server:[sig-api-machinery] API_Server Specifying non-existen secret for API namedCertificates renders inconsistent config [Disruptive] [Serial]",
@@ -30684,10 +30380,6 @@
     "Suite": "SDN"
   },
   {
-    "Name": "OCP-67153:knarra:Workloads:Validate highNodeUtilization,noScoring,lowNodeUtilization profile on hypershift clusters [Disruptive] [Serial][Slow]",
-    "Suite": "Workloads"
-  },
-  {
     "Name": "OCP-67153:knarra:Workloads:[sig-apps] Workloads Validate highNodeUtilization,noScoring,lowNodeUtilization profile on hypershift clusters [Disruptive] [Serial][Slow]",
     "Suite": "Workloads"
   },
@@ -30702,10 +30394,6 @@
   {
     "Name": "OCP-67278:heli:Hypershift:[sig-hypershift] Hypershift [HyperShiftINSTALL] Test embargoed cluster upgrades imperceptibly [Serial]",
     "Suite": "Hypershift"
-  },
-  {
-    "Name": "OCP-67347:jechen:SDN:VMI on BM Kubevirt hypershift cluster can be lively migrated from one host to another host. [Disruptive] [Serial]",
-    "Suite": "SDN"
   },
   {
     "Name": "OCP-67347:jechen:SDN:[sig-networking] SDN OVN hypershift VMI on BM Kubevirt hypershift cluster can be lively migrated from one host to another host. [Disruptive] [Serial]",
@@ -30934,10 +30622,6 @@
   {
     "Name": "OCP-67785:jechen:SDN:[sig-networking] SDN networkpolicy No retry delete failed message in OVNK master log when trying to delete pending bad pod using peerPodSelector.",
     "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-67786:fxie:Hypershift:Changes to NodePool .spec.platform should trigger a rolling upgrade [Serial]",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-67786:fxie:Hypershift:[sig-hypershift] Hypershift Changes to NodePool .spec.platform should trigger a rolling upgrade [Serial]",
@@ -31190,10 +30874,6 @@
   {
     "Name": "OCP-68405:yinzhou:Workloads:oc process works well for cross-namespace template",
     "Suite": "Workloads"
-  },
-  {
-    "Name": "OCP-68417:jechen:SDN:On hosted cluster with Proxy and readinessEndpoint configured, traffic to readinessEndpoint should be sent out through hosted cluster node not mgmt cluster node, and CA bundles can be created on hosted cluster. [Disruptive] [Serial]",
-    "Suite": "SDN"
   },
   {
     "Name": "OCP-68417:jechen:SDN:[sig-networking] SDN OVN hypershift On hosted cluster with Proxy and readinessEndpoint configured, traffic to readinessEndpoint should be sent out through hosted cluster node not mgmt cluster node, and CA bundles can be created on hosted cluster. [Disruptive] [Serial]",
@@ -32240,10 +31920,6 @@
     "Suite": "STORAGE"
   },
   {
-    "Name": "OCP-70018:pewang:STORAGE:[AWS-EBS-CSI-Driver-Operator] batching DescribeVolume API requests should be enabled in driver controller",
-    "Suite": "STORAGE"
-  },
-  {
     "Name": "OCP-70018:pewang:STORAGE:[sig-storage] STORAGE [AWS-EBS-CSI-Driver-Operator] batching DescribeVolume API requests should be enabled in driver controller",
     "Suite": "STORAGE"
   },
@@ -32258,10 +31934,6 @@
   {
     "Name": "OCP-70019:huliu:Cluster_Infrastructure:[sig-cluster-lifecycle] Cluster_Infrastructure [CCM]Security Group and rules resource should be deleted when deleting a Ingress Controller",
     "Suite": "Cluster_Infrastructure"
-  },
-  {
-    "Name": "OCP-70020:rgangwar:API_Server:Add new custom certificate for the cluster API [Disruptive] [Serial] [Slow]",
-    "Suite": "API_Server"
   },
   {
     "Name": "OCP-70020:rgangwar:API_Server:[sig-api-machinery] API_Server Add new custom certificate for the cluster API [Disruptive] [Serial] [Slow]",
@@ -32394,10 +32066,6 @@
   {
     "Name": "OCP-70206:xiyuan:Security_and_Compliance:[sig-isc] Security_and_Compliance The Compliance Operator automates compliance check for OpenShift and CoreOS Check the profiles annotation avaiable in the rules",
     "Suite": "Security_and_Compliance"
-  },
-  {
-    "Name": "OCP-70261:jechen:SDN:Network Connectivity is not broken even if BM Kubevirt VM migration fails. [Disruptive] [Serial]",
-    "Suite": "SDN"
   },
   {
     "Name": "OCP-70261:jechen:SDN:[sig-networking] SDN OVN hypershift Network Connectivity is not broken even if BM Kubevirt VM migration fails. [Disruptive] [Serial]",
@@ -32746,10 +32414,6 @@
   {
     "Name": "OCP-70965:anli:LOGGING:[sig-openshift-logging] LOGGING Logging fluentd: acceptance testing fluentd to ES[Slow][Serial]",
     "Suite": "LOGGING"
-  },
-  {
-    "Name": "OCP-70974:fxie:Hypershift:Test Hosted Cluster etcd automatic defragmentation [Disruptive] [Serial]",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-70974:fxie:Hypershift:[sig-hypershift] Hypershift Test Hosted Cluster etcd automatic defragmentation [Disruptive] [Serial]",
@@ -33270,10 +32934,6 @@
   {
     "Name": "OCP-72054:jechen:SDN:[sig-networking] SDN egressfirewall EgressFirewall rules should include all IPs of matched node when nodeSelector is used.",
     "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-72055:fxie:Hypershift:Automated etcd backups for Managed services",
-    "Suite": "Hypershift"
   },
   {
     "Name": "OCP-72055:fxie:Hypershift:[sig-hypershift] Hypershift Automated etcd backups for Managed services",
