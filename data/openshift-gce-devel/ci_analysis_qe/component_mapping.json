@@ -58195,22 +58195,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Image_Registry:5cd350d851d3d7ae2e2c57096b7fecc8",
-    "Name": "OCP-41400:wewang:Image_Registry:[sig-imageregistry] Image_Registry Users providing custom AWS tags are set with bucket creation prepare ",
-    "Suite": "Image_Registry",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Image Registry",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Image Registry",
-    "JIRAComponentID": "14735"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "SDN:1b5a6f2a7a6aa8f9941c3f100244f600",
     "Name": "OCP-41407:asood:SDN:Check networkpolicy ACL audit message is logged with correct policy name",
     "Suite": "SDN",
@@ -83079,22 +83063,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "STORAGE:bd27123c08916c908778f4b4c677db03",
-    "Name": "OCP-49496:ropatil:STORAGE:[sig-storage] STORAGE Prepare [CSIMigration] PVCs created with in-tree storageclass, mountOptions are processed by CSI Driver after CSI migration is enabled ",
-    "Suite": "STORAGE",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Storage",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Storage",
-    "JIRAComponentID": "14799"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "STORAGE:bed776fce6d8bdbcff279aa3cf45d698",
     "Name": "OCP-49496:ropatil:STORAGE:[sig-storage] STORAGE Prepare [CSIMigration] PVCs created with in-tree storageclass,mountOptions are processed by CSI Driver after CSI migration is enabled ",
     "Suite": "STORAGE",
@@ -86359,22 +86327,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "STORAGE:f61a492d3e749e6ee58820f07d975816",
-    "Name": "OCP-50427:ropatil:STORAGE:[sig-storage] STORAGE Prepare [CSIMigration] Filesystem PVCs created with in-tree storageclass are processed by CSI Driver after CSI migration is enabled and on-line resize should work well ",
-    "Suite": "STORAGE",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Storage",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Storage",
-    "JIRAComponentID": "14799"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "STORAGE:4146e967a77d8551c0b50d2725097de4",
     "Name": "OCP-50427:ropatil:STORAGE:[sig-storage] STORAGE Upgrade [CSIMigration] Filesystem PVCs created with in-tree storageclass are processed by CSI Driver after CSI migration is enabled and on-line resize should work well",
     "Suite": "STORAGE",
@@ -86393,22 +86345,6 @@
     "Kind": "TestOwnership",
     "ID": "STORAGE:812f66cc93c1bf246cefa9936b7e2489",
     "Name": "OCP-50428:ropatil:STORAGE:[sig-storage] STORAGE Prepare [CSI-Migration] [Dynamic PV] block volumes resize on-line ",
-    "Suite": "STORAGE",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Storage",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Storage",
-    "JIRAComponentID": "14799"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "STORAGE:3ce3e9d0a22e97f74a561bb7114c1df4",
-    "Name": "OCP-50428:ropatil:STORAGE:[sig-storage] STORAGE Prepare [CSIMigration] block volumes PVCs created with in-tree storageclass are processed by CSI Driver after CSI migration is enabled and on-line resize should work well ",
     "Suite": "STORAGE",
     "Product": "OpenShift",
     "Priority": 1,
@@ -98297,22 +98233,6 @@
     "Kind": "TestOwnership",
     "ID": "Image_Registry:91ec61b75ce95eb461272bd036c63aea",
     "Name": "OCP-54940:xiuwang:Image_Registry:[sig-imageregistry] Image_Registry Create imagestream with manifestlist before upgrade",
-    "Suite": "Image_Registry",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Image Registry",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Image Registry",
-    "JIRAComponentID": "14735"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Image_Registry:31b8b7da273a8ad7e3838696cf0db95a",
-    "Name": "OCP-54940:xiuwang:Image_Registry:[sig-imageregistry] Image_Registry Create imagestream with manifestlist before upgrade ",
     "Suite": "Image_Registry",
     "Product": "OpenShift",
     "Priority": 0,
@@ -110583,22 +110503,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "SDN:931e1ab54937e2a167639d887fe3aa45",
-    "Name": "OCP-62056:huirwang:SDN:[sig-networking] SDN Check egressfirewall is functional post upgrade ",
-    "Suite": "SDN",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / openshift-sdn",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / openshift-sdn",
-    "JIRAComponentID": "14763"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "SDN:87ba2568468f228a3b8c8960a75295cf",
     "Name": "OCP-62056:huirwang:SDN:[sig-networking] SDN egressfirewall Check egressfirewall is functional post upgrade",
     "Suite": "SDN",
@@ -112665,22 +112569,6 @@
     "Kind": "TestOwnership",
     "ID": "SDN:cc19f24d80c9a5dac16e6513b764023c",
     "Name": "OCP-63155:jechen:SDN:[sig-networking] SDN Pre Egress router redirect mode with multiple destinations should still be functional after upgrade.",
-    "Suite": "SDN",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / openshift-sdn",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / openshift-sdn",
-    "JIRAComponentID": "14763"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "SDN:4a6b1a795be45da4c22ceb504663f26a",
-    "Name": "OCP-63155:jechen:SDN:[sig-networking] SDN Pre Egress router redirect mode with multiple destinations should still be functional after upgrade. ",
     "Suite": "SDN",
     "Product": "OpenShift",
     "Priority": 0,
@@ -115625,22 +115513,6 @@
     "Kind": "TestOwnership",
     "ID": "SDN:72f63c71d39f1dfd8fd33f7ab0c3df34",
     "Name": "OCP-64761:huirwang:SDN:[sig-networking] SDN egressnetworkpolicy Check egressnetworkpolicy is functional post upgrade",
-    "Suite": "SDN",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / openshift-sdn",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / openshift-sdn",
-    "JIRAComponentID": "14763"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "SDN:d1c2334c7b6a8245bc54840e189ee485",
-    "Name": "OCP-64761:huirwang:SDN:[sig-networking] SDN egressnetworkpolicy Check egressnetworkpolicy is functional post upgrade ",
     "Suite": "SDN",
     "Product": "OpenShift",
     "Priority": 0,
@@ -126393,22 +126265,6 @@
     "Kind": "TestOwnership",
     "ID": "SDN:05ee59b4532a923a4745492a74e2882e",
     "Name": "OCP-69236:asood:SDN:[sig-networking] SDN Network policy in namespace that has long name is created successfully post upgrade",
-    "Suite": "SDN",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / openshift-sdn",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / openshift-sdn",
-    "JIRAComponentID": "14763"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "SDN:7b223af060d9dee77a9ab582793e421b",
-    "Name": "OCP-69236:asood:SDN:[sig-networking] SDN Network policy in namespace that has long name is created successfully post upgrade ",
     "Suite": "SDN",
     "Product": "OpenShift",
     "Priority": 0,
