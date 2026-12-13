@@ -14548,10 +14548,6 @@
     "Suite": "Image_Registry"
   },
   {
-    "Name": "OCP-41400:wewang:Image_Registry:[sig-imageregistry] Image_Registry Users providing custom AWS tags are set with bucket creation prepare ",
-    "Suite": "Image_Registry"
-  },
-  {
     "Name": "OCP-41407:asood:SDN:Check networkpolicy ACL audit message is logged with correct policy name",
     "Suite": "SDN"
   },
@@ -20768,10 +20764,6 @@
     "Suite": "Logging"
   },
   {
-    "Name": "OCP-49496:ropatil:STORAGE:[sig-storage] STORAGE Prepare [CSIMigration] PVCs created with in-tree storageclass, mountOptions are processed by CSI Driver after CSI migration is enabled ",
-    "Suite": "STORAGE"
-  },
-  {
     "Name": "OCP-49496:ropatil:STORAGE:[sig-storage] STORAGE Prepare [CSIMigration] PVCs created with in-tree storageclass,mountOptions are processed by CSI Driver after CSI migration is enabled ",
     "Suite": "STORAGE"
   },
@@ -21588,19 +21580,11 @@
     "Suite": "STORAGE"
   },
   {
-    "Name": "OCP-50427:ropatil:STORAGE:[sig-storage] STORAGE Prepare [CSIMigration] Filesystem PVCs created with in-tree storageclass are processed by CSI Driver after CSI migration is enabled and on-line resize should work well ",
-    "Suite": "STORAGE"
-  },
-  {
     "Name": "OCP-50427:ropatil:STORAGE:[sig-storage] STORAGE Upgrade [CSIMigration] Filesystem PVCs created with in-tree storageclass are processed by CSI Driver after CSI migration is enabled and on-line resize should work well",
     "Suite": "STORAGE"
   },
   {
     "Name": "OCP-50428:ropatil:STORAGE:[sig-storage] STORAGE Prepare [CSI-Migration] [Dynamic PV] block volumes resize on-line ",
-    "Suite": "STORAGE"
-  },
-  {
-    "Name": "OCP-50428:ropatil:STORAGE:[sig-storage] STORAGE Prepare [CSIMigration] block volumes PVCs created with in-tree storageclass are processed by CSI Driver after CSI migration is enabled and on-line resize should work well ",
     "Suite": "STORAGE"
   },
   {
@@ -24573,10 +24557,6 @@
   },
   {
     "Name": "OCP-54940:xiuwang:Image_Registry:[sig-imageregistry] Image_Registry Create imagestream with manifestlist before upgrade",
-    "Suite": "Image_Registry"
-  },
-  {
-    "Name": "OCP-54940:xiuwang:Image_Registry:[sig-imageregistry] Image_Registry Create imagestream with manifestlist before upgrade ",
     "Suite": "Image_Registry"
   },
   {
@@ -27644,10 +27624,6 @@
     "Suite": "SDN"
   },
   {
-    "Name": "OCP-62056:huirwang:SDN:[sig-networking] SDN Check egressfirewall is functional post upgrade ",
-    "Suite": "SDN"
-  },
-  {
     "Name": "OCP-62056:huirwang:SDN:[sig-networking] SDN egressfirewall Check egressfirewall is functional post upgrade",
     "Suite": "SDN"
   },
@@ -28165,10 +28141,6 @@
   },
   {
     "Name": "OCP-63155:jechen:SDN:[sig-networking] SDN Pre Egress router redirect mode with multiple destinations should still be functional after upgrade.",
-    "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-63155:jechen:SDN:[sig-networking] SDN Pre Egress router redirect mode with multiple destinations should still be functional after upgrade. ",
     "Suite": "SDN"
   },
   {
@@ -28905,10 +28877,6 @@
   },
   {
     "Name": "OCP-64761:huirwang:SDN:[sig-networking] SDN egressnetworkpolicy Check egressnetworkpolicy is functional post upgrade",
-    "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-64761:huirwang:SDN:[sig-networking] SDN egressnetworkpolicy Check egressnetworkpolicy is functional post upgrade ",
     "Suite": "SDN"
   },
   {
@@ -31597,10 +31565,6 @@
   },
   {
     "Name": "OCP-69236:asood:SDN:[sig-networking] SDN Network policy in namespace that has long name is created successfully post upgrade",
-    "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-69236:asood:SDN:[sig-networking] SDN Network policy in namespace that has long name is created successfully post upgrade ",
     "Suite": "SDN"
   },
   {
