@@ -44272,10 +44272,6 @@
     "Suite": "Overall CI (test step)"
   },
   {
-    "Name": "cucushift-hypershift-extended-nodepool-image-azure-health-check",
-    "Suite": "Overall CI (test step)"
-  },
-  {
     "Name": "cucushift-installer-check-aws-byo-iam-profile",
     "Suite": "Overall CI (test step)"
   },

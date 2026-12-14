@@ -177104,22 +177104,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Overall CI (test step):61ecec57b0e565f39ab43b21d186383e",
-    "Name": "cucushift-hypershift-extended-nodepool-image-azure-health-check",
-    "Suite": "Overall CI (test step)",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Overall CI (test step):66d1b6d51d14c94714d68ec1c40a1570",
     "Name": "cucushift-installer-check-aws-byo-iam-profile",
     "Suite": "Overall CI (test step)",
