@@ -23704,6 +23704,14 @@
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
+    "Name": "Spoke acm-spoke-90932-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-90932-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
     "Name": "Spoke acm-spoke-9e7e7-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
@@ -23728,11 +23736,27 @@
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
+    "Name": "Spoke acm-spoke-d3c67-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-d3c67-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
     "Name": "Spoke acm-spoke-e070b-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
     "Name": "Spoke acm-spoke-e070b-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-f401f-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-f401f-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
@@ -204408,10 +204432,6 @@
     "Suite": "openshift-tests"
   },
   {
-    "Name": "[sig-mco][Suite:openshift/machine-config-operator/longduration][Serial][Disruptive] MCO scale [PolarionID:63894][OTP] Scaleup using 4.1 cloud image",
-    "Suite": "openshift-tests"
-  },
-  {
     "Name": "[sig-mco][Suite:openshift/machine-config-operator/longduration][Serial][Disruptive] MCO scale [PolarionID:64623][OTP] Machine Config Server CA rotation. IPI.",
     "Suite": "openshift-tests"
   },
@@ -204485,10 +204505,6 @@
   },
   {
     "Name": "[sig-mco][Suite:openshift/machine-config-operator/longduration][Serial][Disruptive] MCO security [PolarionID:77784][OTP] Implement a Controller Path for Managing User-Data Secrets and Rotating MCS TLS Certificates [Disruptive]",
-    "Suite": "openshift-tests"
-  },
-  {
-    "Name": "[sig-mco][Suite:openshift/machine-config-operator/longduration][Serial][Disruptive] MCO security [PolarionID:80403][OTP] Validate MCS Certificate Rotation with 2.2.0 User-Data Secret [Disruptive]",
     "Suite": "openshift-tests"
   },
   {
@@ -285432,10 +285448,6 @@
     "Suite": "cluster install"
   },
   {
-    "Name": "test 'install should succeed: overall' has required number of successful passes across payload jobs for platform:libvirt including:ibvirt-multi-p-p,4.21",
-    "Suite": "cluster install"
-  },
-  {
     "Name": "test 'install should succeed: overall' has required number of successful passes across payload jobs for platform:libvirt including:ibvirt-multi-p-p,4.22",
     "Suite": "cluster install"
   },
@@ -285449,10 +285461,6 @@
   },
   {
     "Name": "test 'install should succeed: overall' has required number of successful passes across payload jobs for platform:libvirt including:ibvirt-multi-p-p,5.2",
-    "Suite": "cluster install"
-  },
-  {
-    "Name": "test 'install should succeed: overall' has required number of successful passes across payload jobs for platform:libvirt including:libvirt-ppc64le,4.21",
     "Suite": "cluster install"
   },
   {
@@ -285473,10 +285481,6 @@
   },
   {
     "Name": "test 'install should succeed: overall' has required number of successful passes across payload jobs for platform:libvirt including:libvirt-ppc64le,5.2",
-    "Suite": "cluster install"
-  },
-  {
-    "Name": "test 'install should succeed: overall' has required number of successful passes across payload jobs for platform:libvirt including:libvirt-s390x,4.21",
     "Suite": "cluster install"
   },
   {

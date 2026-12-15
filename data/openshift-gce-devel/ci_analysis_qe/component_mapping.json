@@ -155085,22 +155085,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Machine-api components upgrade tests:1aa0ed470eed97fa9e342dbfa11cb143",
-    "Name": "Registering Components delays should not be more than liveliness probe",
-    "Suite": "Machine-api components upgrade tests",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Cloud Compute / Machine API Providers",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Cloud Compute / Machine API Providers",
-    "JIRAComponentID": "14845"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Machine-api components upgrade tests:f65015033d07876665ef3a43ff84a856",
     "Name": "Registering Components delays should not be more than liveliness probe - prepare",
     "Suite": "Machine-api components upgrade tests",
@@ -184666,22 +184650,6 @@
     "Kind": "TestOwnership",
     "ID": "knmstate operator console plugin related features:5ec8676d472e477a7e17470f24beb43d",
     "Name": "knmstate operator console plugin related features \"after all\" hook for \"(OCP-64803,qiowang,SDN) Create/Edit NNCP on web console(from yaml)\"",
-    "Suite": "knmstate operator console plugin related features",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "knmstate operator console plugin related features:77ab2b39de600e40043455ec91dfae5d",
-    "Name": "knmstate operator console plugin related features \"after all\" hook for \"(OCP-64853,qiowang,SDN) Check NodeNetworkState Page\"",
     "Suite": "knmstate operator console plugin related features",
     "Product": "OpenShift",
     "Priority": 0,
