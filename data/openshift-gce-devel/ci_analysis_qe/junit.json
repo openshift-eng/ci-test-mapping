@@ -38768,10 +38768,6 @@
     "Suite": "Projects dropdown tests"
   },
   {
-    "Name": "Registering Components delays should not be more than liveliness probe",
-    "Suite": "Machine-api components upgrade tests"
-  },
-  {
     "Name": "Registering Components delays should not be more than liveliness probe - prepare",
     "Suite": "Machine-api components upgrade tests"
   },
@@ -46161,10 +46157,6 @@
   },
   {
     "Name": "knmstate operator console plugin related features \"after all\" hook for \"(OCP-64803,qiowang,SDN) Create/Edit NNCP on web console(from yaml)\"",
-    "Suite": "knmstate operator console plugin related features"
-  },
-  {
-    "Name": "knmstate operator console plugin related features \"after all\" hook for \"(OCP-64853,qiowang,SDN) Check NodeNetworkState Page\"",
     "Suite": "knmstate operator console plugin related features"
   },
   {
