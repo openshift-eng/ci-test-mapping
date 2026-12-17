@@ -40972,6 +40972,14 @@
     "Suite": "Cluster_Infrastructure"
   },
   {
+    "Name": "[It] [sig-cluster-lifecycle] Cluster API cluster-wide proxy configuration propagates proxy settings to the capi-controllers container [disruptive, connected-only, periodic, capi, Serial]",
+    "Suite": "Cluster_Infrastructure"
+  },
+  {
+    "Name": "[It] [sig-cluster-lifecycle] Cluster API preconfigured cluster-wide proxy propagates proxy settings to the capi-controllers container [capi]",
+    "Suite": "Cluster_Infrastructure"
+  },
+  {
     "Name": "[It] [sig-cluster-lifecycle] Cluster Machine Approver Cluster Operator Status should be available [machine-approver, LEVEL0]",
     "Suite": "Cluster_Infrastructure"
   },

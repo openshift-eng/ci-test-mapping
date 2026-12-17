@@ -163901,6 +163901,38 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "Cluster_Infrastructure:74a289363a0d207a47af94bf52131289",
+    "Name": "[It] [sig-cluster-lifecycle] Cluster API cluster-wide proxy configuration propagates proxy settings to the capi-controllers container [disruptive, connected-only, periodic, capi, Serial]",
+    "Suite": "Cluster_Infrastructure",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Cloud Compute / Cluster API Providers",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Cloud Compute / Cluster API Providers",
+    "JIRAComponentID": "14800"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "Cluster_Infrastructure:5cfb56ff7109c6e2b49b592cd0b11d2d",
+    "Name": "[It] [sig-cluster-lifecycle] Cluster API preconfigured cluster-wide proxy propagates proxy settings to the capi-controllers container [capi]",
+    "Suite": "Cluster_Infrastructure",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Cloud Compute / Cluster API Providers",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Cloud Compute / Cluster API Providers",
+    "JIRAComponentID": "14800"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "Cluster_Infrastructure:bfc572eeb580f374bc15685368413c15",
     "Name": "[It] [sig-cluster-lifecycle] Cluster Machine Approver Cluster Operator Status should be available [machine-approver, LEVEL0]",
     "Suite": "Cluster_Infrastructure",
