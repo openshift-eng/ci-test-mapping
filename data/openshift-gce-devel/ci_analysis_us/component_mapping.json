@@ -689480,6 +689480,86 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:68671990b7232bcb269b7b1a3cfc318a",
+    "Name": "[OTP][sig-baremetal][Level0] IPI BareMetal IPE cluster monitoring integration [Serial] Author:jhajyahy-Medium-90682-Verify cluster monitoring scrapes IPE metrics [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:edab3916a5ce55e7fe97afc6f86ef6d2",
+    "Name": "[OTP][sig-baremetal][Level0] IPI BareMetal IPE cluster monitoring integration [Serial] Author:jhajyahy-Medium-90683-Verify default Baremetal PrometheusRule groups are loaded [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:f30233cb449ee9791f8265e8e989e69d",
+    "Name": "[OTP][sig-baremetal][Level0] IPI BareMetal IPE cluster monitoring integration [Serial] Author:jhajyahy-Medium-90726-Verify Ironic collects BMC sensor data and IPE exports hardware metrics [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:9747d8e56608fd1499752f39f1eecd77",
+    "Name": "[OTP][sig-baremetal][Level0] IPI BareMetal IPE cluster monitoring integration [Serial] Author:jhajyahy-Medium-91036-Verify sensorCollectionInterval is validated and applied to Ironic [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:6e81343e57a7f524f3c0f83d1d74dd63",
+    "Name": "[OTP][sig-baremetal][Level0] IPI BareMetal IPE cluster monitoring integration [Serial] Author:jhajyahy-Medium-91037-Verify disableDefaultPrometheusRules removes only the default PrometheusRule [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:7639248178d5d0676ece0e3de2a232f6",
     "Name": "[OTP][sig-cli] Workloads ocmirror v2 works well Author:knarra-NonHyperShiftHOST-ConnectedOnly-NonPreRelease-Longduration-Medium-73783-Do not generate IDMS or ITMS if nothing has been mirrored [Serial] [Level0]",
     "Suite": "openshift-tests",
@@ -691348,6 +691428,22 @@
     "Capabilities": [
       "AdditionalStorageSupport",
       "OCPFeatureGate:AdditionalStorageConfig"
+    ],
+    "JIRAComponent": "Node / Kubelet",
+    "JIRAComponentID": "14851"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:945e36724b4295b011b3c7b0c18b9903",
+    "Name": "[Skipped:Disconnected][sig-node][Suite:openshift/conformance/parallel] Kerberos authentication should deny a dummy Kerberos login at the kernel keyring under RuntimeDefault without Kerberos profiles",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Node / Kubelet",
+    "Capabilities": [
+      "Other"
     ],
     "JIRAComponent": "Node / Kubelet",
     "JIRAComponentID": "14851"

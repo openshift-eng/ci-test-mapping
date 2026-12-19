@@ -171396,6 +171396,26 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "[OTP][sig-baremetal][Level0] IPI BareMetal IPE cluster monitoring integration [Serial] Author:jhajyahy-Medium-90682-Verify cluster monitoring scrapes IPE metrics [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-baremetal][Level0] IPI BareMetal IPE cluster monitoring integration [Serial] Author:jhajyahy-Medium-90683-Verify default Baremetal PrometheusRule groups are loaded [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-baremetal][Level0] IPI BareMetal IPE cluster monitoring integration [Serial] Author:jhajyahy-Medium-90726-Verify Ironic collects BMC sensor data and IPE exports hardware metrics [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-baremetal][Level0] IPI BareMetal IPE cluster monitoring integration [Serial] Author:jhajyahy-Medium-91036-Verify sensorCollectionInterval is validated and applied to Ironic [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[OTP][sig-baremetal][Level0] IPI BareMetal IPE cluster monitoring integration [Serial] Author:jhajyahy-Medium-91037-Verify disableDefaultPrometheusRules removes only the default PrometheusRule [Serial]",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "[OTP][sig-cli] Workloads ocmirror v2 works well Author:knarra-NonHyperShiftHOST-ConnectedOnly-NonPreRelease-Longduration-Medium-73783-Do not generate IDMS or ITMS if nothing has been mirrored [Serial] [Level0]",
     "Suite": "openshift-tests"
   },
@@ -171861,6 +171881,10 @@
   },
   {
     "Name": "[Skipped:Disconnected][apigroup:config.openshift.io][apigroup:machineconfiguration.openshift.io][Jira:Node/CRI-O][sig-node][Feature:AdditionalStorageSupport][OCPFeatureGate:AdditionalStorageConfig][Suite:openshift/nodes/isolated] Additional Storage E2E Tests should verify configuration of all storage types and functionally test image stores",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[Skipped:Disconnected][sig-node][Suite:openshift/conformance/parallel] Kerberos authentication should deny a dummy Kerberos login at the kernel keyring under RuntimeDefault without Kerberos profiles",
     "Suite": "openshift-tests"
   },
   {
