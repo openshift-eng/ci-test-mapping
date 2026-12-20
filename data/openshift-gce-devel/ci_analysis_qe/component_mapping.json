@@ -25746,22 +25746,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Cluster_Operator:06f68957cbe2effbe591c30dfb558aec",
-    "Name": "OCP-22382:fxie:Cluster_Operator:[sig-hive] Cluster_Operator hive should [AWS]ClusterDeployment.spec cannot be changed during an update[Serial]",
-    "Suite": "Cluster_Operator",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Authentication:8c018a5b770a56f3f43c3347c23bff44",
     "Name": "OCP-22434:rugong:Authentication:[sig-auth] Authentication RequestHeader IDP consumes header values from requests of auth proxy [Disruptive] [Serial]",
     "Suite": "Authentication",

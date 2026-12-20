@@ -6436,10 +6436,6 @@
     "Suite": "Cluster_Operator"
   },
   {
-    "Name": "OCP-22382:fxie:Cluster_Operator:[sig-hive] Cluster_Operator hive should [AWS]ClusterDeployment.spec cannot be changed during an update[Serial]",
-    "Suite": "Cluster_Operator"
-  },
-  {
     "Name": "OCP-22434:rugong:Authentication:[sig-auth] Authentication RequestHeader IDP consumes header values from requests of auth proxy [Disruptive] [Serial]",
     "Suite": "Authentication"
   },
