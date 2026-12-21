@@ -72,10 +72,6 @@
     "Suite": "(OCP-53591 Network_Observability) Netflow Topology groups features"
   },
   {
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology view features \"after all\" hook: after all tests are done for \"(OCP-53591, memodi, Network_Observability) should verify side panel\"",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology view features"
-  },
-  {
     "Name": "(OCP-53591 Network_Observability) Netflow Topology view features \"after all\" hook: after all tests are done for \"(OCP-53591, memodi, Network_Observability) should verify topology page features\"",
     "Suite": "(OCP-53591 Network_Observability) Netflow Topology view features"
   },
@@ -23788,23 +23784,11 @@
     "Suite": "OLM"
   },
   {
-    "Name": "OCP-53875:liqcui:PSAP:[sig-node] PSAP should NTO Support profile that have the same name with tuned on hypershift [Disruptive] [Serial]",
-    "Suite": "PSAP"
-  },
-  {
     "Name": "OCP-53875:liqcui:PSAP:[sig-tuning-node] PSAP should NTO Support profile that have the same name with tuned on hypershift [Disruptive] [Serial]",
     "Suite": "PSAP"
   },
   {
-    "Name": "OCP-53876:liqcui:PSAP:[sig-node] PSAP should NTO Operand logs errors when applying profile with invalid settings in HyperShift. [Disruptive] [Serial]",
-    "Suite": "PSAP"
-  },
-  {
     "Name": "OCP-53876:liqcui:PSAP:[sig-tuning-node] PSAP should NTO Operand logs errors when applying profile with invalid settings in HyperShift. [Disruptive] [Serial]",
-    "Suite": "PSAP"
-  },
-  {
-    "Name": "OCP-53877:liqcui:PSAP:[sig-node] PSAP should NTO support tuning sysctl that applied to all nodes of nodepool-level settings in hypershift. [Disruptive] [Serial]",
     "Suite": "PSAP"
   },
   {
@@ -23833,10 +23817,6 @@
   },
   {
     "Name": "OCP-53885:liqcui:PSAP:[sig-tuning-node] PSAP should NTO applies different configmaps that reference to into two node pool in the same hosted clusters. [Disruptive] [Serial]",
-    "Suite": "PSAP"
-  },
-  {
-    "Name": "OCP-53886:liqcui:PSAP:[sig-node] PSAP should NTO support tuning sysctl with different name that applied to one labeled node of nodepool in hypershift. [Disruptive] [Serial]",
     "Suite": "PSAP"
   },
   {
@@ -24322,10 +24302,6 @@
   {
     "Name": "OCP-54523:ikanse:Logging:[sig-openshift-logging] Logging  LokiStack tlsSecurityProfile tests loki-operator LokiStack comply with the intermediate TLS security profile when global API Server has no tlsSecurityProfile defined[Slow][Disruptive] [Serial]",
     "Suite": "Logging"
-  },
-  {
-    "Name": "OCP-54546:liqcui:PSAP:[sig-node] PSAP should NTO applies two Tuneds from two configmap referenced in one nodepool of a hosted cluster on hypershift.[Disruptive] [Serial]",
-    "Suite": "PSAP"
   },
   {
     "Name": "OCP-54546:liqcui:PSAP:[sig-tuning-node] PSAP should NTO applies two Tuneds from two configmap referenced in one nodepool of a hosted cluster on hypershift.[Disruptive] [Serial]",
@@ -27028,10 +27004,6 @@
     "Suite": "Security_and_Compliance"
   },
   {
-    "Name": "OCP-60854:xiyuan:Security_and_Compliance:[sig-isc] Security_and_Compliance The Compliance Operator automates compliance check for OpenShift and CoreOS Check the scan for ocp4-cis/ocp4-pci-dss with tailored profile works for hypershift cluster [Serial][Slow]",
-    "Suite": "Security_and_Compliance"
-  },
-  {
     "Name": "OCP-60856:wduan:STORAGE:[Azure-File-CSI-Driver] support shareAccessTier in storageclass with Premium",
     "Suite": "STORAGE"
   },
@@ -27041,10 +27013,6 @@
   },
   {
     "Name": "OCP-60864:xiyuan:Security_and_Compliance:[sig-isc] Security_and_Compliance Compliance_Operator The Compliance Operator automates compliance check for OpenShift and CoreOS Check the scan for ocp4-cis/ocp4-pci-dss with tailored profile works for hypershift cluster [Serial][Slow]",
-    "Suite": "Security_and_Compliance"
-  },
-  {
-    "Name": "OCP-60864:xiyuan:Security_and_Compliance:[sig-isc] Security_and_Compliance The Compliance Operator automates compliance check for OpenShift and CoreOS Check the scan for ocp4-cis/ocp4-pci-dss with tailored profile works for hypershift cluster [Serial][Slow]",
     "Suite": "Security_and_Compliance"
   },
   {
@@ -34598,10 +34566,6 @@
   {
     "Name": "OCP-74398:qitang:Logging:[sig-openshift-logging] Logging  scheduler Manage logging collector pods via CLF[Serial]",
     "Suite": "Logging"
-  },
-  {
-    "Name": "OCP-74405:knarra:Workloads:[sig-scheduling] Workloads The Descheduler Operator automates pod evictions using different profiles Install seconday scheduler operator via a deployment [Serial]",
-    "Suite": "Workloads"
   },
   {
     "Name": "OCP-74405:knarra:Workloads:[sig-scheduling] Workloads Validate Secondary Scheduler Operator Install seconday scheduler operator via a deployment [Serial]",

@@ -290,22 +290,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "(OCP-53591 Network_Observability) Netflow Topology view features:c6a11298a65023028a7b370896dceb62",
-    "Name": "(OCP-53591 Network_Observability) Netflow Topology view features \"after all\" hook: after all tests are done for \"(OCP-53591, memodi, Network_Observability) should verify side panel\"",
-    "Suite": "(OCP-53591 Network_Observability) Netflow Topology view features",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "(OCP-53591 Network_Observability) Netflow Topology view features:d137a388ca32ac0730e6d943c2781b88",
     "Name": "(OCP-53591 Network_Observability) Netflow Topology view features \"after all\" hook: after all tests are done for \"(OCP-53591, memodi, Network_Observability) should verify topology page features\"",
     "Suite": "(OCP-53591 Network_Observability) Netflow Topology view features",
@@ -95159,22 +95143,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "PSAP:d07730d156e02b230a69b5436ebd9be1",
-    "Name": "OCP-53875:liqcui:PSAP:[sig-node] PSAP should NTO Support profile that have the same name with tuned on hypershift [Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Node / Kubelet",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node / Kubelet",
-    "JIRAComponentID": "14851"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "PSAP:b5299789a32f4d8262f210c1c66e5129",
     "Name": "OCP-53875:liqcui:PSAP:[sig-tuning-node] PSAP should NTO Support profile that have the same name with tuned on hypershift [Disruptive] [Serial]",
     "Suite": "PSAP",
@@ -95191,22 +95159,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "PSAP:d3ae071a8f5f9b604a56ce3eb2e3a941",
-    "Name": "OCP-53876:liqcui:PSAP:[sig-node] PSAP should NTO Operand logs errors when applying profile with invalid settings in HyperShift. [Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Node / Kubelet",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node / Kubelet",
-    "JIRAComponentID": "14851"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "PSAP:be1bc679f52f5afed002a0b7bffaf19c",
     "Name": "OCP-53876:liqcui:PSAP:[sig-tuning-node] PSAP should NTO Operand logs errors when applying profile with invalid settings in HyperShift. [Disruptive] [Serial]",
     "Suite": "PSAP",
@@ -95219,22 +95171,6 @@
     ],
     "JIRAComponent": "Node Tuning Operator",
     "JIRAComponentID": "14904"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "PSAP:0e8d4fe6e934040b5f449b2e9eb87e9f",
-    "Name": "OCP-53877:liqcui:PSAP:[sig-node] PSAP should NTO support tuning sysctl that applied to all nodes of nodepool-level settings in hypershift. [Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Node / Kubelet",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node / Kubelet",
-    "JIRAComponentID": "14851"
   },
   {
     "APIVersion": "v1",
@@ -95347,22 +95283,6 @@
     ],
     "JIRAComponent": "Node Tuning Operator",
     "JIRAComponentID": "14904"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "PSAP:cf091e01953593b61e2a591c9e05238d",
-    "Name": "OCP-53886:liqcui:PSAP:[sig-node] PSAP should NTO support tuning sysctl with different name that applied to one labeled node of nodepool in hypershift. [Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Node / Kubelet",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node / Kubelet",
-    "JIRAComponentID": "14851"
   },
   {
     "APIVersion": "v1",
@@ -97299,22 +97219,6 @@
     ],
     "JIRAComponent": "Logging",
     "JIRAComponentID": "14829"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "PSAP:4dc6941141baf3b47a5d608b264980d0",
-    "Name": "OCP-54546:liqcui:PSAP:[sig-node] PSAP should NTO applies two Tuneds from two configmap referenced in one nodepool of a hosted cluster on hypershift.[Disruptive] [Serial]",
-    "Suite": "PSAP",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Node / Kubelet",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Node / Kubelet",
-    "JIRAComponentID": "14851"
   },
   {
     "APIVersion": "v1",
@@ -108119,22 +108023,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Security_and_Compliance:738c617a22cf6dce997dab08872e9c52",
-    "Name": "OCP-60854:xiyuan:Security_and_Compliance:[sig-isc] Security_and_Compliance The Compliance Operator automates compliance check for OpenShift and CoreOS Check the scan for ocp4-cis/ocp4-pci-dss with tailored profile works for hypershift cluster [Serial][Slow]",
-    "Suite": "Security_and_Compliance",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "STORAGE:b229135ec871e31c2f6486878aa36e94",
     "Name": "OCP-60856:wduan:STORAGE:[Azure-File-CSI-Driver] support shareAccessTier in storageclass with Premium",
     "Suite": "STORAGE",
@@ -108169,22 +108057,6 @@
     "Kind": "TestOwnership",
     "ID": "Security_and_Compliance:298d2fef1248efdc772ee06532fae10a",
     "Name": "OCP-60864:xiyuan:Security_and_Compliance:[sig-isc] Security_and_Compliance Compliance_Operator The Compliance Operator automates compliance check for OpenShift and CoreOS Check the scan for ocp4-cis/ocp4-pci-dss with tailored profile works for hypershift cluster [Serial][Slow]",
-    "Suite": "Security_and_Compliance",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Security_and_Compliance:64e0c67ed8f4f5aaccbe9fb4a368a45f",
-    "Name": "OCP-60864:xiyuan:Security_and_Compliance:[sig-isc] Security_and_Compliance The Compliance Operator automates compliance check for OpenShift and CoreOS Check the scan for ocp4-cis/ocp4-pci-dss with tailored profile works for hypershift cluster [Serial][Slow]",
     "Suite": "Security_and_Compliance",
     "Product": "OpenShift",
     "Priority": 0,
@@ -138405,22 +138277,6 @@
     ],
     "JIRAComponent": "Logging",
     "JIRAComponentID": "14829"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Workloads:d54e5c1d6cc124f97220f108f7f5ff3e",
-    "Name": "OCP-74405:knarra:Workloads:[sig-scheduling] Workloads The Descheduler Operator automates pod evictions using different profiles Install seconday scheduler operator via a deployment [Serial]",
-    "Suite": "Workloads",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "oc",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "oc",
-    "JIRAComponentID": "14806"
   },
   {
     "APIVersion": "v1",
