@@ -20644,6 +20644,10 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "External Storage [Driver: vpc.block.csi.ibm.io] [Testpattern: Dynamic PV (default fs)(allowExpansion)] OpenShift CSI extended - RWX volume expand should resize filesystem volume while mounted ReadWriteMany from multiple nodes",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "External Storage [Driver: vpc.block.csi.ibm.io] [Testpattern: Dynamic PV (default fs)(allowExpansion)] volume-expand Verify if offline PVC expansion works",
     "Suite": "openshift-tests"
   },
@@ -155104,6 +155108,10 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "[sig-api-machinery] OrderedNamespaceDeletion namespace deletion should delete pod first [Feature:OrderedNamespaceDeletion] [FeatureGate:OrderedNamespaceDeletion] [Beta] [Suite:openshift/conformance/parallel] [Suite:k8s]",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "[sig-api-machinery] ResourceQuota [Feature:PodPriority] should verify ResourceQuota's multiple priority class scope (quota set to pod count: 2) against 2 pods with same priority classes.",
     "Suite": "openshift-tests"
   },
@@ -169272,6 +169280,10 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "[sig-cli] oc adm must-gather runs successfully for metrics gathering [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
     "Name": "[sig-cli] oc adm must-gather runs successfully for metrics gathering [apigroup:config.openshift.io] [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests"
   },
@@ -178540,6 +178552,286 @@
     "Suite": "hypershift-e2e"
   },
   {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads aws-cloud-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads aws-ebs-csi-driver-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads aws-ebs-csi-driver-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads aws-node-termination-handler should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads azure-cloud-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads azure-disk-csi-driver-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads azure-disk-csi-driver-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads azure-file-csi-driver-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads azure-file-csi-driver-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads capi-provider should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads catalog-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads certified-operators-catalog should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cloud-credential-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cloud-network-config-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-api should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-autoscaler should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-image-registry-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-network-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-node-tuning-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-policy-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-storage-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-version-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads community-operators-catalog should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads control-plane-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads control-plane-pki-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads csi-snapshot-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads csi-snapshot-controller-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads dns-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads etcd should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads etcd-backup should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads featuregate-generator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads gcp-cloud-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads gcp-pd-csi-driver-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads gcp-pd-csi-driver-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads hosted-cluster-config-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads ignition-server should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads ignition-server-proxy should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads ingress-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads karpenter should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads karpenter-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads konnectivity-agent should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads kube-apiserver should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads kube-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads kube-scheduler should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads kube-storage-version-migrator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads kubevirt-cloud-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads kubevirt-csi-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads machine-approver should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads multus-admission-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads network-node-identity should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads oauth-openshift should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads olm-collect-profiles should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads olm-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads openshift-apiserver should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads openshift-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads openshift-oauth-apiserver should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads openshift-route-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads openstack-cloud-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads ovnkube-control-plane should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads packageserver should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads powervs-cloud-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads redhat-marketplace-catalog should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads redhat-operators-catalog should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads router should not run pods from an overridden source",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides should generate the ignition payloads with the operator registry overrides",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides should propagate the operator registry overrides to the CPO, HCCO and ignition-server",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides should replace every overridden source in the control plane workload templates",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides should run the HyperShift operator with the registry overrides configured by the job",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides should run the global pull secret syncer on the eligible workers with the HCCO image from the mirror",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides should take the control plane operator image from the mirror for a release covered by the overrides",
+    "Suite": "hypershift-e2e"
+  },
+  {
     "Name": "[sig-hypershift][Jira:Hypershift][Feature:SecretEncryption] Hosted Cluster Secret Encryption KMS Functional Validation should encrypt secrets in etcd using KMSv2",
     "Suite": "hypershift-e2e"
   },
@@ -181702,6 +181994,10 @@
   {
     "Name": "[sig-monitoring] Virt-operator alerts LowReadyVirtOperatorsCount should be triggered when virt-operator pods exist but are not ready",
     "Suite": "lp-ocp-compat--CNV--KubeVirt Tests Suite"
+  },
+  {
+    "Name": "[sig-monitoring] sanity test [Suite:openshift/conformance/parallel] should always pass",
+    "Suite": "openshift-tests"
   },
   {
     "Name": "[sig-monitoring]Component Monitoring Errors metrics VirtApiRESTErrorsBurst should be triggered when requests to virt-api are failing",
@@ -188949,6 +189245,10 @@
   },
   {
     "Name": "[sig-network][OCPFeatureGate:RouteAdvertisements][Feature:RouteAdvertisements][apigroup:operator.openshift.io] when using openshift ovn-kubernetes [PodNetwork] Advertising a cluster user defined network [Serial][apigroup:user.openshift.io][apigroup:security.openshift.io] pods should communicate with external host without being SNATed [Suite:openshift/conformance/serial]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-network][OCPFeatureGate:RouteAdvertisements][Feature:RouteAdvertisements][apigroup:operator.openshift.io] when using openshift ovn-kubernetes [PodNetwork] Advertising a cluster user defined network [apigroup:user.openshift.io][apigroup:security.openshift.io] Over a VRF-Lite configuration Pods should be able to communicate on a secondary network [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests"
   },
   {

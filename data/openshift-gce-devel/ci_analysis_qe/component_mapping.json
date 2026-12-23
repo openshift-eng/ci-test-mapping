@@ -3330,22 +3330,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Display All Namespace Operands for Global Operators:b2990f6a2238cdd9840fb9fb394b5663",
-    "Name": "Display All Namespace Operands for Global Operators \"after all\" hook for \"(OCP-50153, xiangyli, admin) - Display All Namespace Operands for Global Operators\"",
-    "Suite": "Display All Namespace Operands for Global Operators",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Display All Namespace Operands for Global Operators:252ea87d9b866975a714009906972f0c",
     "Name": "Display All Namespace Operands for Global Operators \"after all\" hook for \"(OCP-50153,xiyuzhao,UserInterface)) - Display All Namespace Operands for Global Operators\"",
     "Suite": "Display All Namespace Operands for Global Operators",
@@ -5636,22 +5620,6 @@
     "Kind": "TestOwnership",
     "ID": "Loki log based alerts on dev-console:e0f25281fef1511a140b3b1a098761ea",
     "Name": "Loki log based alerts on dev-console \"after each\" hook for \"(OCP-65686,kbharti,Logging) Validate Loki log based alerts on Console\"",
-    "Suite": "Loki log based alerts on dev-console",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Loki log based alerts on dev-console:545f98855990cb0b544b8a2a40264ee7",
-    "Name": "Loki log based alerts on dev-console \"before all\" hook for \"(OCP-65686,kbharti) Validate Loki log based alerts on Console\"",
     "Suite": "Loki log based alerts on dev-console",
     "Product": "OpenShift",
     "Priority": 0,
@@ -41651,38 +41619,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Logging_cucushift:0a07b2cf9e5296222636e070f535e905",
-    "Name": "OCP-30343:Logging Logs can be redirected from Webconsole to kibana",
-    "Suite": "Logging_cucushift",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Logging",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Logging",
-    "JIRAComponentID": "14829"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Kibana related features:0a07b2cf9e5296222636e070f535e905",
-    "Name": "OCP-30343:Logging Logs can be redirected from Webconsole to kibana",
-    "Suite": "Kibana related features",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Logging",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Logging",
-    "JIRAComponentID": "14829"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "permission related test:caa0e5521f97322ca743b84eb66fb909",
     "Name": "OCP-30356:Logging Normal User can only view project owned by himself",
     "Suite": "permission related test",
@@ -41763,41 +41699,9 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Kibana related features:4dc73bbef714673b4b0fd352d3828720",
-    "Name": "OCP-30361:Logging User with cluster-admin role can show logs out of all projects -- kibana",
-    "Suite": "Kibana related features",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Logging",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Logging",
-    "JIRAComponentID": "14829"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Logging_cucushift:686075663b48cb8716f272588c4e3289",
     "Name": "OCP-30362:Logging Normal User can only view logs out of the projects owned by himself --kibana",
     "Suite": "Logging_cucushift",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Logging",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Logging",
-    "JIRAComponentID": "14829"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Kibana related features:686075663b48cb8716f272588c4e3289",
-    "Name": "OCP-30362:Logging Normal User can only view logs out of the projects owned by himself --kibana",
-    "Suite": "Kibana related features",
     "Product": "OpenShift",
     "Priority": 1,
     "StaffApprovedObsolete": false,
@@ -46611,38 +46515,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "cluster-logging-operator related test:5c80a84c654e1ad4a8a851c396273030",
-    "Name": "OCP-33721:Logging OpenShift Logging dashboard",
-    "Suite": "cluster-logging-operator related test",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Logging",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Logging",
-    "JIRAComponentID": "14829"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Logging_cucushift:5c80a84c654e1ad4a8a851c396273030",
-    "Name": "OCP-33721:Logging OpenShift Logging dashboard",
-    "Suite": "Logging_cucushift",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Logging",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Logging",
-    "JIRAComponentID": "14829"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "STORAGE:75e5c0dee497400326b9ab57e587cf90",
     "Name": "OCP-33725:pewang:STORAGE:[LSO] [Filesystem ext4] LocalVolumeSet CR with minSize and maxSize should provision matched device and could be used by Pod [Serial]",
     "Suite": "STORAGE",
@@ -47535,22 +47407,6 @@
     ],
     "JIRAComponent": "Unknown",
     "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "elasticsearch-operator related tests:894e8e222f1fb7c60b07ac3b8cb0ba11",
-    "Name": "OCP-33883:Logging Additional essential metrics ES dashboard",
-    "Suite": "elasticsearch-operator related tests",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Logging",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Logging",
-    "JIRAComponentID": "14829"
   },
   {
     "APIVersion": "v1",
@@ -153741,22 +153597,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Operators Installed page test:f3cb7227706e3e0a70a14df9e6a1fbc4",
-    "Name": "Operators Installed page test \"after all\" hook for \"(OCP-65876,xiyuzhao) Non cluster-admin user should able to update the operator in Console \"",
-    "Suite": "Operators Installed page test",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Operators Installed page test:8558189ba17205558f7abd692a6647f3",
     "Name": "Operators Installed page test \"after all\" hook for \"(OCP-65876,xiyuzhao,UserInterface) Non cluster-admin user should able to update the operator in Console \"",
     "Suite": "Operators Installed page test",
@@ -166749,9 +166589,89 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "cluster-baremetal-operator/disruptive:8a30c816ffc6daf01f13a70f43e32f58",
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-High-88556-Verify TLS certificate regenerates when SANs change (IPv4 and IPv6) [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "cluster-baremetal-operator/disruptive:ab15e95a4abf221d86d77da6248de421",
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-High-91126-Virtual media TLS override does not change Ironic API TLS [Serial][Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "cluster-baremetal-operator/disruptive:c4600da4b8318ec6e45e670972c28c90",
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Longduration-NonPreRelease-High-91127-Worker reprovision uses the virtual-media TLS listener [Serial][Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "cluster-baremetal-operator/disruptive:8912f45902d56a604963841f65f83a8c",
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Longduration-NonPreRelease-Medium-74940-Root device hints should accept by-path device alias [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "cluster-baremetal-operator/firmware:45fd17931b9058f07e6bcaabccd362f7",
     "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Longduration-NonPreRelease-Medium-75430-DAY1 Update host firmware of bmc, bios and nic [Disruptive]",
     "Suite": "cluster-baremetal-operator/firmware",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "cluster-baremetal-operator/disruptive:ca0024bd46bfb56e971d40652e115596",
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Longduration-NonPreRelease-Medium-77676-DAY2 Update HFS via HostUpdatePolicy CRD [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -166781,9 +166701,105 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "cluster-baremetal-operator/disruptive:36798e993a83c1b08fa1cf56aca408f0",
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Longduration-NonPreRelease-Medium-80760-Support for hosts that can be rebooted but not powered off [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "cluster-baremetal-operator/firmware:42a2feb7947a56472d79acbec1169e24",
     "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Longduration-NonPreRelease-Medium-90291-DAY2 Batched firmware Update of bmc, bios and nic using service annotation [Disruptive]",
     "Suite": "cluster-baremetal-operator/firmware",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "cluster-baremetal-operator/disruptive:987cf381a8f79a460dae225213596aaf",
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Medium-38155-Verify when deleting the Provisioning CR, the associated resources are deleted [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "cluster-baremetal-operator/disruptive:4442a505df2f28e11f19222f121a5080",
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Medium-66490-Allow modification of BMC address after installation [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "cluster-baremetal-operator/disruptive:04b8de26fce08ec7caf5b133784246dc",
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Medium-66491-bootMACAddress can't be changed once set [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "cluster-baremetal-operator/disruptive:6242f7dc019628db63c810145e792977",
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:sgoveas-Longduration-NonPreRelease-Medium-74736-Attach non-bootable iso to a worker node [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "cluster-baremetal-operator/disruptive:808db175217026e8628e7551c8d770e4",
+    "Name": "[OTP][sig-baremetal][Level0] IPI BareMetal IPE cluster monitoring integration [Serial] Author:jhajyahy-Longduration-NonPreRelease-Medium-91038-Verify BaremetalStaleMetrics fires only for the host that stopped reporting [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -175952,22 +175968,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "command line tools page:82da637019db35fd95dc73f7ec30bf6d",
-    "Name": "command line tools page \"after all\" hook for \"(OCP-64621, klzhao)cutomized \"downloads\" route should be updated and honored in CLI download links\"",
-    "Suite": "command line tools page",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "command line tools page:0afd32322bb12b5bb900f020a2370f23",
     "Name": "command line tools page \"after all\" hook for \"(OCP-64621,yanpzhan,UserInterface))cutomized \"downloads\" route should be updated and honored in CLI download links\"",
     "Suite": "command line tools page",
@@ -176332,22 +176332,6 @@
     ],
     "JIRAComponent": "Management Console",
     "JIRAComponentID": "14749"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "console-route:0cf3d603d51ac2203b97264c18d20600",
-    "Name": "console-route \"after all\" hook for \"(OCP-64619, klzhao)console route should be re-generated using cluster domain\"",
-    "Suite": "console-route",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
   },
   {
     "APIVersion": "v1",
@@ -187128,22 +187112,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "operand form view:59f9e22f3b24994e1906661db8d8173e",
-    "Name": "operand form view \"after all\" hook for \"(OCP-29819,yapei) Dynamically Generate Create Operand Form\"",
-    "Suite": "operand form view",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "operand form view:020112bc25829dc81ce12a756e9ac073",
     "Name": "operand form view \"after all\" hook for \"(OCP-29819,yapei,UserInterface) Dynamically Generate Create Operand Form\"",
     "Suite": "operand form view",
@@ -187156,22 +187124,6 @@
     ],
     "JIRAComponent": "Management Console",
     "JIRAComponentID": "14749"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "operand form view:90993058a8b46ca7db8d62fd6e2a99af",
-    "Name": "operand form view \"before all\" hook for \"(OCP-29819,yapei) Dynamically Generate Create Operand Form\"",
-    "Suite": "operand form view",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
   },
   {
     "APIVersion": "v1",
@@ -189016,22 +188968,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "project list tests:58d2faa6055102a1b7c1ad076971f38c",
-    "Name": "project list tests \"after all\" hook for \"(OCP-43131) normal and admin user able to filter projects with Requester\"",
-    "Suite": "project list tests",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "openshift-apiserver",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "openshift-apiserver",
-    "JIRAComponentID": "14769"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "project list tests:524124ae615c3b1d3a4d1315ac041697",
     "Name": "project list tests \"after all\" hook for \"(OCP-43131,yapei,UserInterface) normal and admin user able to filter projects with Requester\"",
     "Suite": "project list tests",
@@ -189050,22 +188986,6 @@
     "Kind": "TestOwnership",
     "ID": "project list tests:2ea2231ad2db2caac452e1866769d827",
     "Name": "project list tests \"after all\" hook for \"(OCP-43131,yapei,UserInterface)) normal and admin user able to filter projects with Requester\"",
-    "Suite": "project list tests",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "openshift-apiserver",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "openshift-apiserver",
-    "JIRAComponentID": "14769"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "project list tests:bd53b10c3856daacad38dc95b6e7f35f",
-    "Name": "project list tests \"before all\" hook for \"(OCP-43131) normal and admin user able to filter projects with Requester\"",
     "Suite": "project list tests",
     "Product": "OpenShift",
     "Priority": 0,

@@ -832,10 +832,6 @@
     "Suite": "Workloads_cucushift"
   },
   {
-    "Name": "Display All Namespace Operands for Global Operators \"after all\" hook for \"(OCP-50153, xiangyli, admin) - Display All Namespace Operands for Global Operators\"",
-    "Suite": "Display All Namespace Operands for Global Operators"
-  },
-  {
     "Name": "Display All Namespace Operands for Global Operators \"after all\" hook for \"(OCP-50153,xiyuzhao,UserInterface)) - Display All Namespace Operands for Global Operators\"",
     "Suite": "Display All Namespace Operands for Global Operators"
   },
@@ -1409,10 +1405,6 @@
   },
   {
     "Name": "Loki log based alerts on dev-console \"after each\" hook for \"(OCP-65686,kbharti,Logging) Validate Loki log based alerts on Console\"",
-    "Suite": "Loki log based alerts on dev-console"
-  },
-  {
-    "Name": "Loki log based alerts on dev-console \"before all\" hook for \"(OCP-65686,kbharti) Validate Loki log based alerts on Console\"",
     "Suite": "Loki log based alerts on dev-console"
   },
   {
@@ -10412,14 +10404,6 @@
     "Suite": "OLM"
   },
   {
-    "Name": "OCP-30343:Logging Logs can be redirected from Webconsole to kibana",
-    "Suite": "Logging_cucushift"
-  },
-  {
-    "Name": "OCP-30343:Logging Logs can be redirected from Webconsole to kibana",
-    "Suite": "Kibana related features"
-  },
-  {
     "Name": "OCP-30356:Logging Normal User can only view project owned by himself",
     "Suite": "permission related test"
   },
@@ -10440,16 +10424,8 @@
     "Suite": "Logging_cucushift"
   },
   {
-    "Name": "OCP-30361:Logging User with cluster-admin role can show logs out of all projects -- kibana",
-    "Suite": "Kibana related features"
-  },
-  {
     "Name": "OCP-30362:Logging Normal User can only view logs out of the projects owned by himself --kibana",
     "Suite": "Logging_cucushift"
-  },
-  {
-    "Name": "OCP-30362:Logging Normal User can only view logs out of the projects owned by himself --kibana",
-    "Suite": "Kibana related features"
   },
   {
     "Name": "OCP-30379:huliu:Cluster_Infrastructure:[sig-cluster-lifecycle] Cluster_Infrastructure MAPI New machine can join cluster when VPC has custom DHCP option set [Disruptive] [Serial]",
@@ -11652,14 +11628,6 @@
     "Suite": "UI-operatorhub feature related"
   },
   {
-    "Name": "OCP-33721:Logging OpenShift Logging dashboard",
-    "Suite": "cluster-logging-operator related test"
-  },
-  {
-    "Name": "OCP-33721:Logging OpenShift Logging dashboard",
-    "Suite": "Logging_cucushift"
-  },
-  {
     "Name": "OCP-33725:pewang:STORAGE:[LSO] [Filesystem ext4] LocalVolumeSet CR with minSize and maxSize should provision matched device and could be used by Pod [Serial]",
     "Suite": "STORAGE"
   },
@@ -11882,10 +11850,6 @@
   {
     "Name": "OCP-33872:lwan:Cluster_Operator:[sig-hive] Cluster_Operator hive should [gcp]Hive supports ClusterPool [Serial]",
     "Suite": "Cluster_Operator"
-  },
-  {
-    "Name": "OCP-33883:Logging Additional essential metrics ES dashboard",
-    "Suite": "elasticsearch-operator related tests"
   },
   {
     "Name": "OCP-33883:Logging Additional essential metrics ES dashboard",
@@ -38432,10 +38396,6 @@
     "Suite": "Operators Installed page test"
   },
   {
-    "Name": "Operators Installed page test \"after all\" hook for \"(OCP-65876,xiyuzhao) Non cluster-admin user should able to update the operator in Console \"",
-    "Suite": "Operators Installed page test"
-  },
-  {
     "Name": "Operators Installed page test \"after all\" hook for \"(OCP-65876,xiyuzhao,UserInterface) Non cluster-admin user should able to update the operator in Console \"",
     "Suite": "Operators Installed page test"
   },
@@ -41684,16 +41644,60 @@
     "Suite": "openshift-tests"
   },
   {
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-High-88556-Verify TLS certificate regenerates when SANs change (IPv4 and IPv6) [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive"
+  },
+  {
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-High-91126-Virtual media TLS override does not change Ironic API TLS [Serial][Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive"
+  },
+  {
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Longduration-NonPreRelease-High-91127-Worker reprovision uses the virtual-media TLS listener [Serial][Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive"
+  },
+  {
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Longduration-NonPreRelease-Medium-74940-Root device hints should accept by-path device alias [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive"
+  },
+  {
     "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Longduration-NonPreRelease-Medium-75430-DAY1 Update host firmware of bmc, bios and nic [Disruptive]",
     "Suite": "cluster-baremetal-operator/firmware"
+  },
+  {
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Longduration-NonPreRelease-Medium-77676-DAY2 Update HFS via HostUpdatePolicy CRD [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive"
   },
   {
     "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Longduration-NonPreRelease-Medium-78361-DAY2 Update host firmware of bmc, bios and nic with reboot annotation  [Disruptive]",
     "Suite": "cluster-baremetal-operator/firmware"
   },
   {
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Longduration-NonPreRelease-Medium-80760-Support for hosts that can be rebooted but not powered off [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive"
+  },
+  {
     "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Longduration-NonPreRelease-Medium-90291-DAY2 Batched firmware Update of bmc, bios and nic using service annotation [Disruptive]",
     "Suite": "cluster-baremetal-operator/firmware"
+  },
+  {
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Medium-38155-Verify when deleting the Provisioning CR, the associated resources are deleted [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive"
+  },
+  {
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Medium-66490-Allow modification of BMC address after installation [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive"
+  },
+  {
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:jhajyahy-Medium-66491-bootMACAddress can't be changed once set [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive"
+  },
+  {
+    "Name": "[OTP][sig-baremetal] IPI BareMetal Author:sgoveas-Longduration-NonPreRelease-Medium-74736-Attach non-bootable iso to a worker node [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive"
+  },
+  {
+    "Name": "[OTP][sig-baremetal][Level0] IPI BareMetal IPE cluster monitoring integration [Serial] Author:jhajyahy-Longduration-NonPreRelease-Medium-91038-Verify BaremetalStaleMetrics fires only for the host that stopped reporting [Disruptive]",
+    "Suite": "cluster-baremetal-operator/disruptive"
   },
   {
     "Name": "[SynchronizedAfterSuite]",
@@ -43984,10 +43988,6 @@
     "Suite": "tests/e2e/collector-internal-metrics"
   },
   {
-    "Name": "command line tools page \"after all\" hook for \"(OCP-64621, klzhao)cutomized \"downloads\" route should be updated and honored in CLI download links\"",
-    "Suite": "command line tools page"
-  },
-  {
     "Name": "command line tools page \"after all\" hook for \"(OCP-64621,yanpzhan,UserInterface))cutomized \"downloads\" route should be updated and honored in CLI download links\"",
     "Suite": "command line tools page"
   },
@@ -44078,10 +44078,6 @@
   {
     "Name": "console related deployments test (OCP-69183,yanpzhan,UserInterface) Set readOnlyRootFilesystem field for both console and console operator related containers",
     "Suite": "console related deployments test"
-  },
-  {
-    "Name": "console-route \"after all\" hook for \"(OCP-64619, klzhao)console route should be re-generated using cluster domain\"",
-    "Suite": "console-route"
   },
   {
     "Name": "console-route \"after all\" hook for \"(OCP-64619,yanpzhan,UserInterface))console route should be re-generated using cluster domain\"",
@@ -46776,15 +46772,7 @@
     "Suite": "Overall CI (test step)"
   },
   {
-    "Name": "operand form view \"after all\" hook for \"(OCP-29819,yapei) Dynamically Generate Create Operand Form\"",
-    "Suite": "operand form view"
-  },
-  {
     "Name": "operand form view \"after all\" hook for \"(OCP-29819,yapei,UserInterface) Dynamically Generate Create Operand Form\"",
-    "Suite": "operand form view"
-  },
-  {
-    "Name": "operand form view \"before all\" hook for \"(OCP-29819,yapei) Dynamically Generate Create Operand Form\"",
     "Suite": "operand form view"
   },
   {
@@ -47248,19 +47236,11 @@
     "Suite": "tests/e2e-otel/profilesignal"
   },
   {
-    "Name": "project list tests \"after all\" hook for \"(OCP-43131) normal and admin user able to filter projects with Requester\"",
-    "Suite": "project list tests"
-  },
-  {
     "Name": "project list tests \"after all\" hook for \"(OCP-43131,yapei,UserInterface) normal and admin user able to filter projects with Requester\"",
     "Suite": "project list tests"
   },
   {
     "Name": "project list tests \"after all\" hook for \"(OCP-43131,yapei,UserInterface)) normal and admin user able to filter projects with Requester\"",
-    "Suite": "project list tests"
-  },
-  {
-    "Name": "project list tests \"before all\" hook for \"(OCP-43131) normal and admin user able to filter projects with Requester\"",
     "Suite": "project list tests"
   },
   {
