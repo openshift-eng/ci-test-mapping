@@ -85836,6 +85836,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:6ff9ee4b48147409c1b5d1f1f9c1956b",
+    "Name": "External Storage [Driver: vpc.block.csi.ibm.io] [Testpattern: Dynamic PV (default fs)(allowExpansion)] OpenShift CSI extended - RWX volume expand should resize filesystem volume while mounted ReadWriteMany from multiple nodes",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Storage / Kubernetes External Components",
+    "Capabilities": [
+      "Dynamic PV (default fs)(allowExpansion)"
+    ],
+    "JIRAComponent": "Storage / Kubernetes External Components",
+    "JIRAComponentID": "14777"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:1d8dac0cf983e879a456a3186b49ac4c",
     "Name": "External Storage [Driver: vpc.block.csi.ibm.io] [Testpattern: Dynamic PV (default fs)(allowExpansion)] volume-expand Verify if offline PVC expansion works",
     "Suite": "openshift-tests",
@@ -624357,6 +624373,23 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:3eff50e40061e43b8a2810db55b25757",
+    "Name": "[sig-api-machinery] OrderedNamespaceDeletion namespace deletion should delete pod first [Feature:OrderedNamespaceDeletion] [FeatureGate:OrderedNamespaceDeletion] [Beta] [Suite:openshift/conformance/parallel] [Suite:k8s]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": -1,
+    "StaffApprovedObsolete": false,
+    "Component": "kube-apiserver",
+    "Capabilities": [
+      "FeatureGate:OrderedNamespaceDeletion",
+      "OrderedNamespaceDeletion"
+    ],
+    "JIRAComponent": "kube-apiserver",
+    "JIRAComponentID": "14814"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:9c19ec10e96be4c2a5ffa2d2468fafce",
     "Name": "[sig-api-machinery] ResourceQuota [Feature:PodPriority] should verify ResourceQuota's multiple priority class scope (quota set to pod count: 2) against 2 pods with same priority classes.",
     "Suite": "openshift-tests",
@@ -681166,6 +681199,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:320c579b60f69723940732e50e80c13a",
+    "Name": "[sig-cli] oc adm must-gather runs successfully for metrics gathering [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "oc",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "oc",
+    "JIRAComponentID": "14806"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:a2e09ae3b95e71568e12bf82b90dbe15",
     "Name": "[sig-cli] oc adm must-gather runs successfully for metrics gathering [apigroup:config.openshift.io] [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests",
@@ -718254,6 +718303,1126 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:33b541ae6a1be8d4ef68b07a9c387ce7",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads aws-cloud-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:1b62af22259701df7ab584dac519f32b",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads aws-ebs-csi-driver-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:7d7193c9dbaeb9ba8064373c3cbcfc9c",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads aws-ebs-csi-driver-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:a048bcea672906bc8e7f5ae031bd1a4d",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads aws-node-termination-handler should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:53c3d4ae9632127e867f7b6404ae60e0",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads azure-cloud-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:2ba1fef4388124c7f5406bc7ba529ec4",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads azure-disk-csi-driver-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:27959008c9efdf30a1ce2428d9690898",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads azure-disk-csi-driver-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:1c0078970f59c6fe6e1c0ee924e007bd",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads azure-file-csi-driver-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:07ecfd014788b750e9d1b56774a80c46",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads azure-file-csi-driver-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:d71208c65f511402b30e1ec7b7d2d610",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads capi-provider should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:5e4bfa07fa411cd6776d60a68f6f8abd",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads catalog-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:346e3b8f4b259247abf468cbc6a18920",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads certified-operators-catalog should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:54790a6588ab86290add4e6b01f7633f",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cloud-credential-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:a95f7a80be48225ee35277e9fdb05da3",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cloud-network-config-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:7030661490aeeaed23c30c2293c6d878",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-api should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:1c3d4ef0a6860a7de8616778c7aa2b38",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-autoscaler should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:e83d17ff2e3e1786b529bda3ebc71c01",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-image-registry-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:9ab6f2f491e68504c275b22edd0d1257",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-network-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:8d4ab6bcd430734bd0947cfd6aab8727",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-node-tuning-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:07ff84e0a6ee56f7e5be718920d16a8a",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-policy-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:f6feb3280d21570ae22b5599a65ae93d",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-storage-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:8f48ebb3d3e8a6a1c1dfb922116301cd",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads cluster-version-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:4da6c6f9fbf004354e487e8e48c2620e",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads community-operators-catalog should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:c277687eded6cb98d14f7f1510e6b6fe",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads control-plane-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:795cd7b0090a126289b53b1bb0735a43",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads control-plane-pki-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:06d3af14248786a4c245553b3bb3bfa6",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads csi-snapshot-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:71dcbec7317bc960b7ac9d40f761b1e0",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads csi-snapshot-controller-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:0f337501d73aa278cfa5cbb69c074f55",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads dns-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:efb8798d228a086f727c8d2936531c1e",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads etcd should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:0ef5984118cf8f0c72393e1334e91cd0",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads etcd-backup should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:84b165a46fb6cc27dff775b11df6ffe6",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads featuregate-generator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:4eb5700132e13648bcef6bc4172c22ff",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads gcp-cloud-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:103bf28c8f002d4d4c596c1779c99d61",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads gcp-pd-csi-driver-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:f8a4b9e20b61116313d3a66973249220",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads gcp-pd-csi-driver-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:dbbe8c4389d4ecec9c269e8be72ff9d4",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads hosted-cluster-config-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:dbcf6ce218deb34b5103ccca52140bed",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads ignition-server should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:39ef38f357f9e03b8c0cd6def46898b6",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads ignition-server-proxy should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:68e789b914b349cb2edf181b6499e093",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads ingress-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:25c7d278b5c13d43bf1e21c83cb81265",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads karpenter should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:24f10ddfa6053aa53e76aff5a288ff32",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads karpenter-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:a1b5d07f27c406868626fab0b5774233",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads konnectivity-agent should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:dff35f6c32cfd082c37e25c1d55a59d3",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads kube-apiserver should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:899282a02300d8d87176410734e760db",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads kube-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:f806f9ad07292e4e73664c1e2449eeb9",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads kube-scheduler should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:abedd9ce5389b413438f413794b439c2",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads kube-storage-version-migrator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:cdf6276c610bbfe186d88845f04e91eb",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads kubevirt-cloud-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:b76843b744850d999acf8cd1124b5845",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads kubevirt-csi-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:b89ecbd0904d05e9fc18ec8cc57c212b",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads machine-approver should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:ee331cbdf066f543f74cd63ba89f6bcb",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads multus-admission-controller should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:720009c84695fb5b2ccebb814e6f8bb7",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads network-node-identity should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:e1e402f8d22c294501a3715f7d453e0d",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads oauth-openshift should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:8915a24846475bc592dd06c693403c43",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads olm-collect-profiles should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:781ee1e977a70fa804455df49aedc1cb",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads olm-operator should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:8f89d784ebc931de6afaa71124db06b8",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads openshift-apiserver should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:34c78664b0739f5538e63bfc7788f64f",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads openshift-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:6d5c90520fc866050c7dfd0e21885066",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads openshift-oauth-apiserver should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:8a91295f5cae35123b15f6ca248e15df",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads openshift-route-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:267581ea47359fd40a7a5771a113589f",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads openstack-cloud-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:51bb992c0fc11de5f9fa14b9e04b4dc2",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads ovnkube-control-plane should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:1706c64c7f5d71b1630f2a45b2272daf",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads packageserver should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:8f956f62974d8d3e53eff569b18035d6",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads powervs-cloud-controller-manager should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:6adb4100a1cd1a2e069de785b82c67c2",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads redhat-marketplace-catalog should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:0be108fbf50b86c2010ad6688a11ca84",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads redhat-operators-catalog should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:5f562c3dc05c6f9265e0284abc03a5d3",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides Control Plane Workloads router should not run pods from an overridden source",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:45659fc3d1cb85c3682f35dacd2c1d8d",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides should generate the ignition payloads with the operator registry overrides",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:50eedcb1f0fa7f1cea5d66312a4676d9",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides should propagate the operator registry overrides to the CPO, HCCO and ignition-server",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:fe17ab3bd30fa27180333789265f643f",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides should replace every overridden source in the control plane workload templates",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:46fb72ad908043a5d7281758f0732e18",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides should run the HyperShift operator with the registry overrides configured by the job",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:efcc5e4f5acaec79230e831985857c23",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides should run the global pull secret syncer on the eligible workers with the HCCO image from the mirror",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:d9b67617e9de95daa99b223296a520b9",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:RegistryOverrides] Registry Overrides should take the control plane operator image from the mirror for a release covered by the overrides",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "RegistryOverrides"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "hypershift-e2e:cdad2a0d1cbbad3ed0eb6b76e6967013",
     "Name": "[sig-hypershift][Jira:Hypershift][Feature:SecretEncryption] Hosted Cluster Secret Encryption KMS Functional Validation should encrypt secrets in etcd using KMSv2",
     "Suite": "hypershift-e2e",
@@ -730920,6 +732089,22 @@
     ],
     "JIRAComponent": "LP--CNV",
     "JIRAComponentID": "14663"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:39d60942258e401b63d0b29355cb1ada",
+    "Name": "[sig-monitoring] sanity test [Suite:openshift/conformance/parallel] should always pass",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
   },
   {
     "APIVersion": "v1",
@@ -760116,6 +761301,23 @@
     "Kind": "TestOwnership",
     "ID": "openshift-tests:9eeda025d4eccce360d0b8da81e7d1e7",
     "Name": "[sig-network][OCPFeatureGate:RouteAdvertisements][Feature:RouteAdvertisements][apigroup:operator.openshift.io] when using openshift ovn-kubernetes [PodNetwork] Advertising a cluster user defined network [Serial][apigroup:user.openshift.io][apigroup:security.openshift.io] pods should communicate with external host without being SNATed [Suite:openshift/conformance/serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 2,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / ovn-kubernetes",
+    "Capabilities": [
+      "OCPFeatureGate:RouteAdvertisements",
+      "RouteAdvertisements"
+    ],
+    "JIRAComponent": "Networking / ovn-kubernetes",
+    "JIRAComponentID": "14951"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:f4ac82b4e4d4f5a14e2e5e1a3e78d89d",
+    "Name": "[sig-network][OCPFeatureGate:RouteAdvertisements][Feature:RouteAdvertisements][apigroup:operator.openshift.io] when using openshift ovn-kubernetes [PodNetwork] Advertising a cluster user defined network [apigroup:user.openshift.io][apigroup:security.openshift.io] Over a VRF-Lite configuration Pods should be able to communicate on a secondary network [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 2,
