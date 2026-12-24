@@ -336,10 +336,6 @@
     "Suite": "(OCP-75874 Network_Observability) NetObserv developer view"
   },
   {
-    "Name": "(OCP-84156 Network_Observability) StaticPlugin test \"after all\" hook: Delete flowcollector for \"(OCP-84156, aramesha, Network_Observability) Edit flowcollector form view\"",
-    "Suite": "(OCP-84156 Network_Observability) StaticPlugin test"
-  },
-  {
     "Name": "(OCP-84156 Network_Observability) StaticPlugin test \"before all\" hook: any test for \"(OCP-84156, aramesha, Network_Observability) Edit flowcollector form view\"",
     "Suite": "(OCP-84156 Network_Observability) StaticPlugin test"
   },
@@ -1544,14 +1540,6 @@
     "Suite": "Netflow Zone and multiCluster test"
   },
   {
-    "Name": "Network_Observability flow dashboards tests \"after all\" hook: delete flowcollector and NetObs Operator for \"(OCP-63790, memodi, Network_Observability), should have flow dashboards for bytes metrics\"",
-    "Suite": "Network_Observability flow dashboards tests"
-  },
-  {
-    "Name": "Network_Observability flow dashboards tests \"after all\" hook: delete flowcollector and NetObs Operator for \"(OCP-63790, memodi, Network_Observability), should have flow dashboards for packets metrics\"",
-    "Suite": "Network_Observability flow dashboards tests"
-  },
-  {
     "Name": "Network_Observability flow dashboards tests \"after all\" hook: delete flowcollector and NetObs Operator for \"(OCP-63790, memodi, Network_Observability), should have flow-based dashboards\"",
     "Suite": "Network_Observability flow dashboards tests"
   },
@@ -1574,10 +1562,6 @@
   {
     "Name": "Network_Observability health dashboards tests \"before all\" hook: any test for \"(OCP-61893, memodi, Network_Observability), should have health dashboards\"",
     "Suite": "Network_Observability health dashboards tests"
-  },
-  {
-    "Name": "Network_Observability networking dashboards tests \"before all\" hook: any test for \"(OCP-69944, aramesha, Network_Observability), should have OVN (Linux Subsystem Stats) dashboards\"",
-    "Suite": "Network_Observability networking dashboards tests"
   },
   {
     "Name": "Network_Observability networking dashboards tests \"before all\" hook: any test for \"(OCP-69946, aramesha, Network_Observability), should have ingress operator dashboards\"",
@@ -38368,10 +38352,6 @@
     "Suite": "Operator Hub tests"
   },
   {
-    "Name": "Operators Installed nonlatest operator test \"after all\" hook for \"(OCP-63222,xiyuzhao,UserInterface) Console supports installing non-latest Operator versions \"",
-    "Suite": "Operators Installed nonlatest operator test"
-  },
-  {
     "Name": "Operators Installed nonlatest operator test \"before all\" hook for \"(OCP-63222,xiyuzhao,UserInterface) Console supports installing non-latest Operator versions \"",
     "Suite": "Operators Installed nonlatest operator test"
   },
@@ -44036,10 +44016,6 @@
     "Suite": "console api tests"
   },
   {
-    "Name": "console configs features \"before all\" hook for \"(OCP-53787,yanpzhan,UserInterface) Backend changes to add nodeArchitectures value to console-config file\"",
-    "Suite": "console configs features"
-  },
-  {
     "Name": "console configs features (OCP-53787,yanpzhan,UserInterface) Backend changes to add nodeArchitectures value to console-config file",
     "Suite": "console configs features"
   },
@@ -48288,10 +48264,6 @@
     "Suite": "user analytics from console"
   },
   {
-    "Name": "user preferences related features \"after all\" hook for \"(OCP-49134,yanpzhan,UserInterface) Support dark theme for admin console\"",
-    "Suite": "user preferences related features"
-  },
-  {
     "Name": "user preferences related features \"after all\" hook for \"(OCP-64002,yapei,UserInterface)) Implement strict search in console\"",
     "Suite": "user preferences related features"
   },
@@ -48301,10 +48273,6 @@
   },
   {
     "Name": "user preferences related features \"after all\" hook for \"(OCP-75494,yanpzhan,UserInterface) Show Lightspeed hover button on pages\"",
-    "Suite": "user preferences related features"
-  },
-  {
-    "Name": "user preferences related features \"before all\" hook for \"(OCP-49134,yanpzhan,UserInterface) Support dark theme for admin console\"",
     "Suite": "user preferences related features"
   },
   {

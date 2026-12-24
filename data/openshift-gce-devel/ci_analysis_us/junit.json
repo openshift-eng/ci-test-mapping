@@ -23296,6 +23296,14 @@
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
+    "Name": "Spoke acm-spoke-291de-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-291de-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
     "Name": "Spoke acm-spoke-31359-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
@@ -23408,6 +23416,14 @@
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
+    "Name": "Spoke acm-spoke-a1e59-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-a1e59-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
     "Name": "Spoke acm-spoke-a90fb-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
@@ -23437,6 +23453,14 @@
   },
   {
     "Name": "Spoke acm-spoke-bc073-2: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-c17c9-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-c17c9-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
@@ -174008,6 +174032,26 @@
     "Suite": "hypershift-e2e"
   },
   {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:AWSEFA][Skipped:Disconnected] NodePool AWS EFA When EFA nodes are Ready, it should launch EC2 instances with an EFA primary interface and the EFA security group",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:AWSEFA][Skipped:Disconnected] NodePool AWS EFA When an EFA NodePool is created, it should reach two Ready nodes",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:AWSEFA][Skipped:Disconnected] NodePool AWS EFA When fi_pingpong has completed, it should increase the EFA hardware tx_bytes and rx_bytes counters",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:AWSEFA][Skipped:Disconnected] NodePool AWS EFA When fi_pingpong runs across the two EFA nodes, it should complete over the efa RDM endpoint",
+    "Suite": "hypershift-e2e"
+  },
+  {
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:AWSEFA][Skipped:Disconnected] NodePool AWS EFA When traffic pods run on both EFA nodes, it should discover the libfabric efa provider",
+    "Suite": "hypershift-e2e"
+  },
+  {
     "Name": "[sig-hypershift][Jira:Hypershift][Feature:AWSManagedDNS] Hosted Cluster Managed DNS AWS Managed Ingress DNS should point the guest dns.config public and private zones at the managed zones",
     "Suite": "hypershift-e2e"
   },
@@ -181593,6 +181637,10 @@
   },
   {
     "Name": "[sig-mco][Suite:openshift/machine-config-operator/longduration][Serial][Disruptive] MCO metrics [PolarionID:77356][OTP] Test mcd_local_unsupported_packages metric [Disruptive]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-mco][Suite:openshift/machine-config-operator/longduration][Serial][Disruptive] MCO metrics [PolarionID:77356][OTP][Skipped:Disconnected] Test mcd_local_unsupported_packages metric [Disruptive]",
     "Suite": "openshift-tests"
   },
   {
@@ -263072,6 +263120,10 @@
     "Suite": "lp-interop--CNV--ACM+Virt--pytest"
   },
   {
+    "Name": "test_new_vm_creation_from_existing_template_succeeds_after_upgrade",
+    "Suite": "lp-interop--CNV--ACM+Virt--pytest"
+  },
+  {
     "Name": "test_no_deprecated_api_alert_after_tests",
     "Suite": "lp-interop--CNV--ACM+Virt--pytest"
   },
@@ -263228,11 +263280,27 @@
     "Suite": "lp-interop--ODF--OPP--pytest"
   },
   {
+    "Name": "test_template_creation_before_upgrade",
+    "Suite": "lp-interop--CNV--ACM+Virt--pytest"
+  },
+  {
+    "Name": "test_template_request_before_upgrade",
+    "Suite": "lp-interop--CNV--ACM+Virt--pytest"
+  },
+  {
+    "Name": "test_template_resources_preserved_after_upgrade",
+    "Suite": "lp-interop--CNV--ACM+Virt--pytest"
+  },
+  {
     "Name": "test_vm_console_after_upgrade",
     "Suite": "lp-interop--CNV--ACM+Virt--pytest"
   },
   {
     "Name": "test_vm_console_before_upgrade",
+    "Suite": "lp-interop--CNV--ACM+Virt--pytest"
+  },
+  {
+    "Name": "test_vm_creation_from_template_before_upgrade",
     "Suite": "lp-interop--CNV--ACM+Virt--pytest"
   },
   {
