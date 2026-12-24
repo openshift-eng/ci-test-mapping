@@ -96647,6 +96647,38 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:95ee1d7221bf5e3bd0e83915013ad552",
+    "Name": "Spoke acm-spoke-291de-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:b8335bbe3816b5779524622b5fd854f7",
+    "Name": "Spoke acm-spoke-291de-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:46d8ea34227bc6da4c5c837592ca04de",
     "Name": "Spoke acm-spoke-31359-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
@@ -97095,6 +97127,38 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:769e063f977001e2f33719883820846a",
+    "Name": "Spoke acm-spoke-a1e59-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:909ed0388c207343b22ec6a062dde075",
+    "Name": "Spoke acm-spoke-a1e59-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:29aebc162ae5caa04c4ed17b3021bd03",
     "Name": "Spoke acm-spoke-a90fb-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
@@ -97209,6 +97273,38 @@
     "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:eedb973e0dc73d7659e5e2a27c75e346",
     "Name": "Spoke acm-spoke-bc073-2: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:5abc30968bd4e522a52dfbda239a542d",
+    "Name": "Spoke acm-spoke-c17c9-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:eac1f4dde3cfb84378a55792972dd790",
+    "Name": "Spoke acm-spoke-c17c9-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
     "Product": "OpenShift",
     "Priority": 0,
@@ -700127,6 +700223,86 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:70116c38962480e231ac368e78f77b6e",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:AWSEFA][Skipped:Disconnected] NodePool AWS EFA When EFA nodes are Ready, it should launch EC2 instances with an EFA primary interface and the EFA security group",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "AWSEFA"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:f19ca6949ec2d535a0968c34ddac20cd",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:AWSEFA][Skipped:Disconnected] NodePool AWS EFA When an EFA NodePool is created, it should reach two Ready nodes",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "AWSEFA"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:5561aac3ff700653262ddf56d4ec88ad",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:AWSEFA][Skipped:Disconnected] NodePool AWS EFA When fi_pingpong has completed, it should increase the EFA hardware tx_bytes and rx_bytes counters",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "AWSEFA"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:fd9d01b72d3183aea333ffee9839ef12",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:AWSEFA][Skipped:Disconnected] NodePool AWS EFA When fi_pingpong runs across the two EFA nodes, it should complete over the efa RDM endpoint",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "AWSEFA"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "hypershift-e2e:fdc57c1e06ea1083b0f22b33741decac",
+    "Name": "[sig-hypershift][Jira:Hypershift][Feature:AWSEFA][Skipped:Disconnected] NodePool AWS EFA When traffic pods run on both EFA nodes, it should discover the libfabric efa provider",
+    "Suite": "hypershift-e2e",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "HyperShift",
+    "Capabilities": [
+      "AWSEFA"
+    ],
+    "JIRAComponent": "HyperShift",
+    "JIRAComponentID": "14684"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "hypershift-e2e:106138396ff97890fdfa247ad95d7029",
     "Name": "[sig-hypershift][Jira:Hypershift][Feature:AWSManagedDNS] Hosted Cluster Managed DNS AWS Managed Ingress DNS should point the guest dns.config public and private zones at the managed zones",
     "Suite": "hypershift-e2e",
@@ -730473,6 +730649,22 @@
     "Kind": "TestOwnership",
     "ID": "openshift-tests:1a88daac3f388a643e6ca13da09f22d5",
     "Name": "[sig-mco][Suite:openshift/machine-config-operator/longduration][Serial][Disruptive] MCO metrics [PolarionID:77356][OTP] Test mcd_local_unsupported_packages metric [Disruptive]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Machine Config Operator",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Machine Config Operator",
+    "JIRAComponentID": "14737"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:f4486ea9baa61b8996a1da8090ef3673",
+    "Name": "[sig-mco][Suite:openshift/machine-config-operator/longduration][Serial][Disruptive] MCO metrics [PolarionID:77356][OTP][Skipped:Disconnected] Test mcd_local_unsupported_packages metric [Disruptive]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,
@@ -1062282,6 +1062474,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--CNV--ACM+Virt--pytest:685b67f18e45bbd91bb94703a3fbadf1",
+    "Name": "test_new_vm_creation_from_existing_template_succeeds_after_upgrade",
+    "Suite": "lp-interop--CNV--ACM+Virt--pytest",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--CNV",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--CNV",
+    "JIRAComponentID": "14663"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--CNV--ACM+Virt--pytest:8d55c3746fe642751089344a51915cc8",
     "Name": "test_no_deprecated_api_alert_after_tests",
     "Suite": "lp-interop--CNV--ACM+Virt--pytest",
@@ -1062906,6 +1063114,54 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--CNV--ACM+Virt--pytest:234206edd80e90191658a182c2604912",
+    "Name": "test_template_creation_before_upgrade",
+    "Suite": "lp-interop--CNV--ACM+Virt--pytest",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--CNV",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--CNV",
+    "JIRAComponentID": "14663"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--CNV--ACM+Virt--pytest:95bfd367f0796a81581c7b43f7bf2b3b",
+    "Name": "test_template_request_before_upgrade",
+    "Suite": "lp-interop--CNV--ACM+Virt--pytest",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--CNV",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--CNV",
+    "JIRAComponentID": "14663"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--CNV--ACM+Virt--pytest:96aaca7a60eaeec8ac8c4cc702b77ff1",
+    "Name": "test_template_resources_preserved_after_upgrade",
+    "Suite": "lp-interop--CNV--ACM+Virt--pytest",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--CNV",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--CNV",
+    "JIRAComponentID": "14663"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--CNV--ACM+Virt--pytest:58c8d706a49f0ed7d9225fbc3cd40081",
     "Name": "test_vm_console_after_upgrade",
     "Suite": "lp-interop--CNV--ACM+Virt--pytest",
@@ -1062924,6 +1063180,22 @@
     "Kind": "TestOwnership",
     "ID": "lp-interop--CNV--ACM+Virt--pytest:7af435f6c3f4f19e8e654eec4b72a36b",
     "Name": "test_vm_console_before_upgrade",
+    "Suite": "lp-interop--CNV--ACM+Virt--pytest",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--CNV",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--CNV",
+    "JIRAComponentID": "14663"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--CNV--ACM+Virt--pytest:04624044766b6d494eea3814487324b6",
+    "Name": "test_vm_creation_from_template_before_upgrade",
     "Suite": "lp-interop--CNV--ACM+Virt--pytest",
     "Product": "OpenShift",
     "Priority": 0,

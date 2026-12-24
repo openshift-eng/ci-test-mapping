@@ -1346,22 +1346,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "(OCP-84156 Network_Observability) StaticPlugin test:287c3c539b1e67068328832fc3db4663",
-    "Name": "(OCP-84156 Network_Observability) StaticPlugin test \"after all\" hook: Delete flowcollector for \"(OCP-84156, aramesha, Network_Observability) Edit flowcollector form view\"",
-    "Suite": "(OCP-84156 Network_Observability) StaticPlugin test",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "(OCP-84156 Network_Observability) StaticPlugin test:db9c1b104af9d4cfafc64930d96a0da4",
     "Name": "(OCP-84156 Network_Observability) StaticPlugin test \"before all\" hook: any test for \"(OCP-84156, aramesha, Network_Observability) Edit flowcollector form view\"",
     "Suite": "(OCP-84156 Network_Observability) StaticPlugin test",
@@ -6178,38 +6162,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Network_Observability flow dashboards tests:d182c8d26318f1c849adb44d82e8b95c",
-    "Name": "Network_Observability flow dashboards tests \"after all\" hook: delete flowcollector and NetObs Operator for \"(OCP-63790, memodi, Network_Observability), should have flow dashboards for bytes metrics\"",
-    "Suite": "Network_Observability flow dashboards tests",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Network_Observability flow dashboards tests:556b11b6f48ac417b0d361843d956ea6",
-    "Name": "Network_Observability flow dashboards tests \"after all\" hook: delete flowcollector and NetObs Operator for \"(OCP-63790, memodi, Network_Observability), should have flow dashboards for packets metrics\"",
-    "Suite": "Network_Observability flow dashboards tests",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Network_Observability flow dashboards tests:649ff503ddcff712af6df1cec727d030",
     "Name": "Network_Observability flow dashboards tests \"after all\" hook: delete flowcollector and NetObs Operator for \"(OCP-63790, memodi, Network_Observability), should have flow-based dashboards\"",
     "Suite": "Network_Observability flow dashboards tests",
@@ -6293,22 +6245,6 @@
     "ID": "Network_Observability health dashboards tests:e67b5f9d20c8ba66e72060e4b241d9d9",
     "Name": "Network_Observability health dashboards tests \"before all\" hook: any test for \"(OCP-61893, memodi, Network_Observability), should have health dashboards\"",
     "Suite": "Network_Observability health dashboards tests",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Network_Observability networking dashboards tests:5290d415746fd77cd4cccf2a22823c5b",
-    "Name": "Network_Observability networking dashboards tests \"before all\" hook: any test for \"(OCP-69944, aramesha, Network_Observability), should have OVN (Linux Subsystem Stats) dashboards\"",
-    "Suite": "Network_Observability networking dashboards tests",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -153485,22 +153421,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Operators Installed nonlatest operator test:0387d0a534a106d040eb45cdcab582ce",
-    "Name": "Operators Installed nonlatest operator test \"after all\" hook for \"(OCP-63222,xiyuzhao,UserInterface) Console supports installing non-latest Operator versions \"",
-    "Suite": "Operators Installed nonlatest operator test",
-    "Product": "OpenShift",
-    "Priority": -1,
-    "StaffApprovedObsolete": false,
-    "Component": "Management Console",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Management Console",
-    "JIRAComponentID": "14749"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Operators Installed nonlatest operator test:99436095103ad7c6400f172f800c7782",
     "Name": "Operators Installed nonlatest operator test \"before all\" hook for \"(OCP-63222,xiyuzhao,UserInterface) Console supports installing non-latest Operator versions \"",
     "Suite": "Operators Installed nonlatest operator test",
@@ -176160,22 +176080,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "console configs features:913dfe84fff4cf7bb5c150d8ac40a0db",
-    "Name": "console configs features \"before all\" hook for \"(OCP-53787,yanpzhan,UserInterface) Backend changes to add nodeArchitectures value to console-config file\"",
-    "Suite": "console configs features",
-    "Product": "OpenShift",
-    "Priority": -1,
-    "StaffApprovedObsolete": false,
-    "Component": "Management Console",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Management Console",
-    "JIRAComponentID": "14749"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "console configs features:e4c14bb599489e55c30292a640f83452",
     "Name": "console configs features (OCP-53787,yanpzhan,UserInterface) Backend changes to add nodeArchitectures value to console-config file",
     "Suite": "console configs features",
@@ -193178,22 +193082,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "user preferences related features:3a792d2f92b146d6d6ed5f3c056f864e",
-    "Name": "user preferences related features \"after all\" hook for \"(OCP-49134,yanpzhan,UserInterface) Support dark theme for admin console\"",
-    "Suite": "user preferences related features",
-    "Product": "OpenShift",
-    "Priority": -1,
-    "StaffApprovedObsolete": false,
-    "Component": "Management Console",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Management Console",
-    "JIRAComponentID": "14749"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "user preferences related features:22df9a39c9eb7ff4cc1293abb6c57fd1",
     "Name": "user preferences related features \"after all\" hook for \"(OCP-64002,yapei,UserInterface)) Implement strict search in console\"",
     "Suite": "user preferences related features",
@@ -193228,22 +193116,6 @@
     "Kind": "TestOwnership",
     "ID": "user preferences related features:eca3d44199d6b227a6c133f525bf8b13",
     "Name": "user preferences related features \"after all\" hook for \"(OCP-75494,yanpzhan,UserInterface) Show Lightspeed hover button on pages\"",
-    "Suite": "user preferences related features",
-    "Product": "OpenShift",
-    "Priority": -1,
-    "StaffApprovedObsolete": false,
-    "Component": "Management Console",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Management Console",
-    "JIRAComponentID": "14749"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "user preferences related features:990ac581fce0f2478a7d5d0fc2a318da",
-    "Name": "user preferences related features \"before all\" hook for \"(OCP-49134,yanpzhan,UserInterface) Support dark theme for admin console\"",
     "Suite": "user preferences related features",
     "Product": "OpenShift",
     "Priority": -1,
