@@ -96487,6 +96487,70 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:a5eda0b31ea11eeb1863dca7647146de",
+    "Name": "Spoke acm-spoke-08d83-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:22194db6b8f6886d53ef0c8b1e6d9ded",
+    "Name": "Spoke acm-spoke-08d83-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:a1af81d4eed723c80804ab06e1ad9ab3",
+    "Name": "Spoke acm-spoke-0ef7d-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:d387c42538645fd91150373068364bba",
+    "Name": "Spoke acm-spoke-0ef7d-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:86cee33d8a928dcd503c05caa064f243",
     "Name": "Spoke acm-spoke-11d3b-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
@@ -96697,6 +96761,70 @@
     "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:98e43879cde82ef0e64221a51101e4e6",
     "Name": "Spoke acm-spoke-31359-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:da8ac81a404c7a7f7bb49d29fc1f267e",
+    "Name": "Spoke acm-spoke-44eed-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:3f06f77a0fdcaa6f6832afac6d9d334e",
+    "Name": "Spoke acm-spoke-44eed-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:afca26a9957e68088035d10d1bddce36",
+    "Name": "Spoke acm-spoke-44eed-2: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:796d2276f3e2d185c91f968a0f69f125",
+    "Name": "Spoke acm-spoke-44eed-2: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
     "Product": "OpenShift",
     "Priority": 0,
@@ -96935,6 +97063,38 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:487571b6af679b88ef8d22975bcb3b59",
+    "Name": "Spoke acm-spoke-783f0-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:4f6251c568b0c2b6a7f71430791378d4",
+    "Name": "Spoke acm-spoke-783f0-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:0c7450617e8485e5cd9c2ab04ff7f1f7",
     "Name": "Spoke acm-spoke-7f64d-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
@@ -96953,6 +97113,70 @@
     "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:c6348c9e2a518211c707580ac5b63ba4",
     "Name": "Spoke acm-spoke-7f64d-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:88fdaf0cd8eb9aee58cf82b1d2c519c4",
+    "Name": "Spoke acm-spoke-7fbfb-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:152eabb655069d40d8581a3552642330",
+    "Name": "Spoke acm-spoke-7fbfb-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:b6c81d465f9937385ec81998fe408712",
+    "Name": "Spoke acm-spoke-7fbfb-2: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:e31db521563656711c32f968894d50fc",
+    "Name": "Spoke acm-spoke-7fbfb-2: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
     "Product": "OpenShift",
     "Priority": 0,
@@ -97049,6 +97273,38 @@
     "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:479be4f16c14e64ecb272d3a41f9ded9",
     "Name": "Spoke acm-spoke-91fd7-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:25609abef809cbeadc311a24f056b804",
+    "Name": "Spoke acm-spoke-92f36-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:02af9c27b92a67cbbab2da067f13c5ea",
+    "Name": "Spoke acm-spoke-92f36-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
     "Product": "OpenShift",
     "Priority": 0,
@@ -338119,6 +338375,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return:2e0acf9fc789f1e3fbb5d85e535d5fd8",
+    "Name": "Verification: Destination SSH Login",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke:2e0acf9fc789f1e3fbb5d85e535d5fd8",
     "Name": "Verification: Destination SSH Login",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke",
@@ -338154,6 +338426,22 @@
     "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return:4fa2e5dbd45da46a30ddc144318ac7cc",
     "Name": "Verification: Destination VM runStrategy",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return:4fa2e5dbd45da46a30ddc144318ac7cc",
+    "Name": "Verification: Destination VM runStrategy",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -338247,6 +338535,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return:3f4aca238285760aef0c23c63eadc839",
+    "Name": "Verification: Destination VMIs Running",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke:3f4aca238285760aef0c23c63eadc839",
     "Name": "Verification: Destination VMIs Running",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke",
@@ -338327,6 +338631,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return:9fbbdc63b663ed4656865e7fc6e27486",
+    "Name": "Verification: Guest Disk I/O",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke:9fbbdc63b663ed4656865e7fc6e27486",
     "Name": "Verification: Guest Disk I/O",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke",
@@ -338362,6 +338682,22 @@
     "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return:fc7ceb9848f202470d72b2d71c54fb5d",
     "Name": "Verification: Guest Network Reachability",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return:fc7ceb9848f202470d72b2d71c54fb5d",
+    "Name": "Verification: Guest Network Reachability",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -338423,6 +338759,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return:7119f6f7eae200cb370c8e74383b3c16",
+    "Name": "Verification: PVC Attachment",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke:7119f6f7eae200cb370c8e74383b3c16",
     "Name": "Verification: PVC Attachment",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke",
@@ -338471,6 +338823,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return:0a8a2421a254ff0c62659103cc56faee",
+    "Name": "Verification: PVC Integrity",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke:0a8a2421a254ff0c62659103cc56faee",
     "Name": "Verification: PVC Integrity",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke",
@@ -338506,6 +338874,22 @@
     "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return:ad76fb6761ea907aab6004b333d84d12",
     "Name": "Verification: Source VMIM Not Failed",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return:ad76fb6761ea907aab6004b333d84d12",
+    "Name": "Verification: Source VMIM Not Failed",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -338599,6 +338983,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return:e4afcfc4eb42e8b280e7f6e37ffdcdbe",
+    "Name": "Verification: VM Data Integrity",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke:e4afcfc4eb42e8b280e7f6e37ffdcdbe",
     "Name": "Verification: VM Data Integrity",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke",
@@ -338634,6 +339034,22 @@
     "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return:222fc8813f5ed9a810025bac0034f1b7",
     "Name": "Verification: VM SSH Port Probe",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return:222fc8813f5ed9a810025bac0034f1b7",
+    "Name": "Verification: VM SSH Port Probe",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return",
     "Product": "OpenShift",
     "Priority": 0,
     "StaffApprovedObsolete": false,
@@ -608281,6 +608697,38 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--hub-spoke-cclm-migration:75292585d1abc21ffec25105e46707bf",
+    "Name": "[hub-to-spoke-return] Cleanup source spoke VM resources",
+    "Suite": "lp-interop--ACM--ACM+Virt--hub-spoke-cclm-migration",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--hub-spoke-cclm-migration:d756658f367b4713d7e613f9f73a1eb0",
+    "Name": "[hub-to-spoke-return] Hub source VMs present for return",
+    "Suite": "lp-interop--ACM--ACM+Virt--hub-spoke-cclm-migration",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--hub-spoke-cclm-migration:8bec741708fc9bb124600e33ad2943fc",
     "Name": "[hub-to-spoke-return] Migration: Apply Migration",
     "Suite": "lp-interop--ACM--ACM+Virt--hub-spoke-cclm-migration",
@@ -726345,6 +726793,22 @@
     "Kind": "TestOwnership",
     "ID": "openshift-tests:34683532473719809120ee7e0bae5144",
     "Name": "[sig-mco][Suite:openshift/machine-config-operator/disruptive][Serial][Disruptive] MCO Bootimages [PolarionID:83998][OTP] Check in the boot image controller to work with multiple labels for annotation",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Machine Config Operator",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Machine Config Operator",
+    "JIRAComponentID": "14737"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:7c0d93573195bfcb6107df334c433fd8",
+    "Name": "[sig-mco][Suite:openshift/machine-config-operator/disruptive][Serial][Disruptive] MCO GRUB password [SUPPORTEX-32172] Set a GRUB bootloader password on RHCOS nodes via MachineConfig using KCS 7034104 [Disruptive] [apigroup:machineconfiguration.openshift.io] [apigroup:machine.openshift.io]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,
@@ -1046044,6 +1046508,102 @@
     "Kind": "TestOwnership",
     "ID": "openshift-tests:ed1ec047873374e5bed4823f484b60c5",
     "Name": "[sig-windows] Nodes should fail with invalid version annotation [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:9b52f7b89ceae745895f068ea388fe68",
+    "Name": "[sig-windows] Provisioner-supplied BYOH lifecycle Author:rrasouli-OCP-42496 BYOH host is configurable through a DNS registration [BYOHPool][Serial][Disruptive]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:c91a58aa0de56e04ba64eeaaf657135a",
+    "Name": "[sig-windows] Provisioner-supplied BYOH lifecycle Author:rrasouli-OCP-42516 BYOH host registers with both IP and DNS [BYOHPool][Serial][Disruptive]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:92f76387273e884cc03688d00f53bd76",
+    "Name": "[sig-windows] Provisioner-supplied BYOH lifecycle Author:rrasouli-OCP-44099 BYOH username annotation follows private key replacement [BYOHPool][Serial][Disruptive]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:337c116f779cd5c06c3297606e65741d",
+    "Name": "[sig-windows] Provisioner-supplied BYOH lifecycle Author:rrasouli-OCP-82694 BYOH deconfiguration removes the containerd directory [BYOHPool][Serial][Disruptive]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:be8a55c7ac3b455b869643fb1de12a73",
+    "Name": "[sig-windows] Provisioner-supplied BYOH lifecycle Author:rrasouli-OCP-91035 BYOH host lifecycle verification [BYOHPool][Serial][Disruptive]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Unknown",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Unknown",
+    "JIRAComponentID": "14832"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:d8e629918f6a0c584c6f3b1bd2f25ec2",
+    "Name": "[sig-windows] Provisioner-supplied BYOH lifecycle Author:rrasouli-OCP-91270 BYOH host reconfiguration via version annotation [BYOHPool][Serial][Disruptive]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,
