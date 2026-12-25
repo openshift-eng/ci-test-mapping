@@ -23256,6 +23256,22 @@
     "Suite": "lp-chaos--cnv--snapshot--kill--apiserver"
   },
   {
+    "Name": "Spoke acm-spoke-08d83-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-08d83-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-0ef7d-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-0ef7d-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
     "Name": "Spoke acm-spoke-11d3b-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
@@ -23309,6 +23325,22 @@
   },
   {
     "Name": "Spoke acm-spoke-31359-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-44eed-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-44eed-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-44eed-2: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-44eed-2: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
@@ -23368,11 +23400,35 @@
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
+    "Name": "Spoke acm-spoke-783f0-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-783f0-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
     "Name": "Spoke acm-spoke-7f64d-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
     "Name": "Spoke acm-spoke-7f64d-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-7fbfb-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-7fbfb-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-7fbfb-2: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-7fbfb-2: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
@@ -23397,6 +23453,14 @@
   },
   {
     "Name": "Spoke acm-spoke-91fd7-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-92f36-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-92f36-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
@@ -83665,6 +83729,10 @@
   },
   {
     "Name": "Verification: Destination SSH Login",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return"
+  },
+  {
+    "Name": "Verification: Destination SSH Login",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke"
   },
   {
@@ -83677,6 +83745,10 @@
   },
   {
     "Name": "Verification: Destination VM runStrategy",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return"
+  },
+  {
+    "Name": "Verification: Destination VM runStrategy",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke"
   },
   {
@@ -83694,6 +83766,10 @@
   {
     "Name": "Verification: Destination VMIs Running",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return"
+  },
+  {
+    "Name": "Verification: Destination VMIs Running",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return"
   },
   {
     "Name": "Verification: Destination VMIs Running",
@@ -83714,6 +83790,10 @@
   {
     "Name": "Verification: Guest Disk I/O",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return"
+  },
+  {
+    "Name": "Verification: Guest Disk I/O",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return"
   },
   {
     "Name": "Verification: Guest Disk I/O",
@@ -83726,6 +83806,10 @@
   {
     "Name": "Verification: Guest Network Reachability",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return"
+  },
+  {
+    "Name": "Verification: Guest Network Reachability",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return"
   },
   {
     "Name": "Verification: Guest Network Reachability",
@@ -83738,6 +83822,10 @@
   {
     "Name": "Verification: PVC Attachment",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return"
+  },
+  {
+    "Name": "Verification: PVC Attachment",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return"
   },
   {
     "Name": "Verification: PVC Attachment",
@@ -83750,6 +83838,10 @@
   {
     "Name": "Verification: PVC Integrity",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return"
+  },
+  {
+    "Name": "Verification: PVC Integrity",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return"
   },
   {
     "Name": "Verification: PVC Integrity",
@@ -83762,6 +83854,10 @@
   {
     "Name": "Verification: Source VMIM Not Failed",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return"
+  },
+  {
+    "Name": "Verification: Source VMIM Not Failed",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return"
   },
   {
     "Name": "Verification: Source VMIM Not Failed",
@@ -83782,6 +83878,10 @@
   {
     "Name": "Verification: VM Data Integrity",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return"
+  },
+  {
+    "Name": "Verification: VM Data Integrity",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return"
   },
   {
     "Name": "Verification: VM Data Integrity",
@@ -83794,6 +83894,10 @@
   {
     "Name": "Verification: VM SSH Port Probe",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-return"
+  },
+  {
+    "Name": "Verification: VM SSH Port Probe",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-migration-verify-hub-spoke-return"
   },
   {
     "Name": "Verification: VM SSH Port Probe",
@@ -151108,6 +151212,14 @@
     "Suite": "lp-ocp-compat--CNV--KubeVirt Tests Suite"
   },
   {
+    "Name": "[hub-to-spoke-return] Cleanup source spoke VM resources",
+    "Suite": "lp-interop--ACM--ACM+Virt--hub-spoke-cclm-migration"
+  },
+  {
+    "Name": "[hub-to-spoke-return] Hub source VMs present for return",
+    "Suite": "lp-interop--ACM--ACM+Virt--hub-spoke-cclm-migration"
+  },
+  {
     "Name": "[hub-to-spoke-return] Migration: Apply Migration",
     "Suite": "lp-interop--ACM--ACM+Virt--hub-spoke-cclm-migration"
   },
@@ -180561,6 +180673,10 @@
   },
   {
     "Name": "[sig-mco][Suite:openshift/machine-config-operator/disruptive][Serial][Disruptive] MCO Bootimages [PolarionID:83998][OTP] Check in the boot image controller to work with multiple labels for annotation",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-mco][Suite:openshift/machine-config-operator/disruptive][Serial][Disruptive] MCO GRUB password [SUPPORTEX-32172] Set a GRUB bootloader password on RHCOS nodes via MachineConfig using KCS 7034104 [Disruptive] [apigroup:machineconfiguration.openshift.io] [apigroup:machine.openshift.io]",
     "Suite": "openshift-tests"
   },
   {
@@ -259013,6 +259129,30 @@
   },
   {
     "Name": "[sig-windows] Nodes should fail with invalid version annotation [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-windows] Provisioner-supplied BYOH lifecycle Author:rrasouli-OCP-42496 BYOH host is configurable through a DNS registration [BYOHPool][Serial][Disruptive]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-windows] Provisioner-supplied BYOH lifecycle Author:rrasouli-OCP-42516 BYOH host registers with both IP and DNS [BYOHPool][Serial][Disruptive]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-windows] Provisioner-supplied BYOH lifecycle Author:rrasouli-OCP-44099 BYOH username annotation follows private key replacement [BYOHPool][Serial][Disruptive]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-windows] Provisioner-supplied BYOH lifecycle Author:rrasouli-OCP-82694 BYOH deconfiguration removes the containerd directory [BYOHPool][Serial][Disruptive]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-windows] Provisioner-supplied BYOH lifecycle Author:rrasouli-OCP-91035 BYOH host lifecycle verification [BYOHPool][Serial][Disruptive]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-windows] Provisioner-supplied BYOH lifecycle Author:rrasouli-OCP-91270 BYOH host reconfiguration via version annotation [BYOHPool][Serial][Disruptive]",
     "Suite": "openshift-tests"
   },
   {
