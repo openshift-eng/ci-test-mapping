@@ -96775,6 +96775,38 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:a3dfabda5d05320f47f5df526a7d71ae",
+    "Name": "Spoke acm-spoke-42ebb-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:3fdc99e24a31145d298a7d75848038db",
+    "Name": "Spoke acm-spoke-42ebb-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:da8ac81a404c7a7f7bb49d29fc1f267e",
     "Name": "Spoke acm-spoke-44eed-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
@@ -96889,6 +96921,38 @@
     "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:7c3b9917c946ab2b9e5ea16187fe08b7",
     "Name": "Spoke acm-spoke-54365-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:3e0b9f7c7b64d8f208ba3737fb465e70",
+    "Name": "Spoke acm-spoke-5b4eb-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:e4e8e00c27724b56cbc1728497fac4a2",
+    "Name": "Spoke acm-spoke-5b4eb-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
     "Product": "OpenShift",
     "Priority": 0,
@@ -97081,6 +97145,70 @@
     "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:4f6251c568b0c2b6a7f71430791378d4",
     "Name": "Spoke acm-spoke-783f0-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:1bc4a7b61d04447c1892d311197cf24e",
+    "Name": "Spoke acm-spoke-7dee8-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:8ae3e037c22d10be2ec562c1c33cb836",
+    "Name": "Spoke acm-spoke-7dee8-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:88e779e601ef2e3a88d4146fa954eae5",
+    "Name": "Spoke acm-spoke-7dee8-2: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:2ba5b3c4b11c7607da2c6636516e07fd",
+    "Name": "Spoke acm-spoke-7dee8-2: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
     "Product": "OpenShift",
     "Priority": 0,
@@ -97575,6 +97703,38 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:2df0f7bfd058a925c39bfb8450dc7574",
+    "Name": "Spoke acm-spoke-c761e-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:c5d517044ed7dda83afa4e6adfa61e89",
+    "Name": "Spoke acm-spoke-c761e-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:52b46bb2eb219bdaf92858904eea1178",
     "Name": "Spoke acm-spoke-cc2db-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
@@ -97657,6 +97817,70 @@
     "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:c32800192ee08bd0d20d65d51a3cc1e0",
     "Name": "Spoke acm-spoke-e070b-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:0794f1c30ce3764ed96f9ac4e5c02e49",
+    "Name": "Spoke acm-spoke-e7cf4-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:e18856500f0dde84f24954489cca6881",
+    "Name": "Spoke acm-spoke-e7cf4-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:89b2b05b8a2e394d998db049a133ecce",
+    "Name": "Spoke acm-spoke-e7cf4-2: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:75eca18cc4f5cfc243edb51e8ba9c5c6",
+    "Name": "Spoke acm-spoke-e7cf4-2: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
     "Product": "OpenShift",
     "Priority": 0,
@@ -597682,6 +597906,22 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:26e9b55d78525bfc392d7aeefa69797a",
+    "Name": "[Suite:openshift/nodes/isolated][sig-node] Kubelet TLS configuration should change kubelet TLS min version via KubeletConfig on a custom pool [apigroup:machineconfiguration.openshift.io]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Node / Kubelet",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Node / Kubelet",
+    "JIRAComponentID": "14851"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:a15b9ff899e0d8fe1bc61cbec6b14cea",
     "Name": "[Suite:openshift/nodes/isolated][sig-node] Kubelet TLS configuration should upgrade kubelet TLS from 1.2 to 1.3 on a custom pool [apigroup:machineconfiguration.openshift.io]",
     "Suite": "openshift-tests",
@@ -735117,8 +735357,40 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:adf17b8d0ee7ad79bb81c3a3d3fccf63",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route Canary daemonset can schedule pods to both worker and infra nodes [Disruptive]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:5796b0130d3514f461fde8dc8a267457",
     "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route HTTPS redirect happens even if there is a more specific http-only",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:d7edf7a7f986f440531e56c31c818b9a",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route Ingress should be in degraded status when canary route is not available [Disruptive]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,
@@ -735487,6 +735759,22 @@
     "Kind": "TestOwnership",
     "ID": "openshift-tests:e1361ff3f2d53baa341cbe66c5987d70",
     "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route Route spec path that have specail characters should not cause HaProxy error and ingress degraded [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:017af5338e6d87703f5fd5a5c979f204",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route Route status should updates accordingly when ingress routes cleaned up [Disruptive]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,
@@ -736031,6 +736319,22 @@
     "Kind": "TestOwnership",
     "ID": "openshift-tests:ce0e381145e824fc2a14636d50f949b1",
     "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-HSTS Global HSTS policy can be enforced strictly on a specific namespace using namespaceSelector for given domain pattern filtering [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:366a56d4acdafb5c4ff392fc1719bd46",
+    "Name": "[sig-network-edge][Feature:Router][OTP][Level0] Network_Edge Component_Route-HSTS The HSTS domain policy can be configured with multiple domainPatterns options [Disruptive]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,
@@ -737977,6 +738281,70 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:2c3a3391f990044ac0930e16f5db9a32",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS Configure logLevel for CoreDNS under DNS operator flag [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:78c6a0cd03a2994f474b7d5b3d8406c8",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS Configure operatorLogLevel under the default dns operator and check the logs flag [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:713a293451ed6e9b3ec313617e3dfae0",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS Configure upstream resolvers for CoreDNS flag [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:9a9704173dc9f00d294f086855f8ff28",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS Configuring CoreDNS caching and TTL parameters [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:55f3318b4d8ace3a2dd8f862e53e5883",
     "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS Confirm the coreDNS version and Kubernetes version of the oc client",
     "Suite": "openshift-tests",
@@ -737993,8 +738361,120 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:50b6c4c3accf750ff277c8d6961e3f5b",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS CoreDNS cache should use 900s for positive responses and 30s for negative responses [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:09e17c11dc60f1d97d00b4e29d06d036",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS CoreDNS forwarding DNS requests over TLS with CLEAR TEXT [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:8cca68cb8135828ea2212fbf08c4b210",
     "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS CoreDNS supports dual stack ClusterIP Services for OCP4.8 or higher",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:ee717bd8f6a4fad9e6bd143249e3f119",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS DNS controller pod placement by tolerations [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:ce11c498edf6eeb3a62e9e06c684a634",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS DNS controls pod placement by node selector [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:0c4432f0d788f3856eb0ed7622f3a56e",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS DNS operator should show clear error message when DNS service IP already allocated [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:ce443ef9b2348bb0265f4a204726f81a",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS DNS operator supports Random, RoundRobin and Sequential policy for servers.forwardPlugin [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:90a6f7d45f4ce10fd451b2a6f42081d5",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS DNS pod should not work on nodes with taint configured [Disruptive] [Serial]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 1,
@@ -738041,8 +738521,136 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:b5de4ec7c472e42f09c4b6a70159550b",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS Deleting the internal registry should not corrupt /etc/hosts [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:31065915bcbf5e37c5d75fde8c70ccba",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS Different LogLevel logging function of CoreDNS flag [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:6774c3f189406952ec7f3ef21297d7a6",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS Disabling the internal registry should not corrupt /etc/hosts [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:0c220186bf5b7b1b76d765452bc8b4d7",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS Enabling force_tcp for protocolStrategy field to allow DNS queries to send on TCP to upstream server [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:6e15b9f2ddc3dcdc0da3cd92c4dd696e",
     "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS Integrate DNS operator metrics with Prometheus",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:80e522170a4e399bda24e1a026a8bec8",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS Negative test for configuring logLevel and operatorLogLevel flag [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:3e75ef5253b0f5a09233990f6e26e0fd",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS Negative test of configuring upstream resolvers and policy flag [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:756f1ad3e174b442078e5c39a4cb1baf",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS Support CoreDNS forwarding DNS requests over TLS - using system CA [Disruptive] [Serial]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 1,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / DNS",
+    "Capabilities": [
+      "Other"
+    ],
+    "JIRAComponent": "Networking / DNS",
+    "JIRAComponentID": "14866"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:ee69f91891132c48031b4099d4f80fe0",
+    "Name": "[sig-network-edge][OTP][Level0] Network_Edge Component_DNS Support CoreDNS forwarding DNS requests over TLS using UpstreamResolvers [Disruptive] [Serial]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 1,
@@ -738107,6 +738715,22 @@
     "Kind": "TestOwnership",
     "ID": "openshift-tests:80aaa53fdeec94bee711817554a3ead5",
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress Azure external and internal load balancer services receive IPs [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:428502b5fcc410f868c997758cd5fab5",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress Deletion of default router service is recovered [Disruptive]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,
@@ -738329,6 +738953,38 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "openshift-tests:d47b1fc5500b4657db94a0e99f6307ca",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress-Operator Ingress Operator should not remain progressing after a clientca-configmap or service port change [Disruptive]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:18abbd10d0874a889fc2504327f2171c",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress-Operator Ingress Operator should not remain progressing from repeated internal service or router deployment updates [Disruptive]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "openshift-tests:89acae1bc293e112da0e145f3f96f490",
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress-Operator Ingress operator support for private hosted zones in Shared VPC clusters [Suite:openshift/conformance/parallel]",
     "Suite": "openshift-tests",
@@ -738395,6 +739051,22 @@
     "Kind": "TestOwnership",
     "ID": "openshift-tests:e22566e869d0101ee019177df752d16d",
     "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress-Operator The routeSelector of router is controlled by ingresscontroller [Suite:openshift/conformance/parallel]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Networking / router",
+    "Capabilities": [
+      "Router"
+    ],
+    "JIRAComponent": "Networking / router",
+    "JIRAComponentID": "14827"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:c942803105ac946b43780acff3674c15",
+    "Name": "[sig-network-edge][OTP][Level0][Feature:Router] Network_Edge Component_Ingress-Operator http2 connection coalescing component routing should not be broken with single certificate [Disruptive]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,
