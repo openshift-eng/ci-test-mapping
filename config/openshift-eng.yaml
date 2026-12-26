@@ -5,6 +5,7 @@ includeSuites:
   - Cluster upgrade
   - hypershift-e2e
   - cluster install
+  - ABI
   - Operator results
   - Symptom Detection
   - perfscale-cdv2
