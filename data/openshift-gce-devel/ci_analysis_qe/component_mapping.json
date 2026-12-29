@@ -183896,22 +183896,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Overall CI (test step):bf30a9c3bf733e0635d9feb302c0b372",
-    "Name": "ipi-conf-vsphere-windows-machineset",
-    "Suite": "Overall CI (test step)",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Overall CI (test step):031eaf6484a4a3d9ae54cf5d11d6b762",
     "Name": "ipi-conf-vsphere-zones",
     "Suite": "Overall CI (test step)",

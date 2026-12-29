@@ -45968,10 +45968,6 @@
     "Suite": "Overall CI (test step)"
   },
   {
-    "Name": "ipi-conf-vsphere-windows-machineset",
-    "Suite": "Overall CI (test step)"
-  },
-  {
     "Name": "ipi-conf-vsphere-zones",
     "Suite": "Overall CI (test step)"
   },
