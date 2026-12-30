@@ -137033,22 +137033,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Cluster_Observability:03d418fcfa70937b4718a7e9a08c29fa",
-    "Name": "OCP-73834:tagao:Cluster_Observability:trigger PrometheusOperatorRejectedResources alert [Serial]",
-    "Suite": "Cluster_Observability",
-    "Product": "OpenShift",
-    "Priority": 1,
-    "StaffApprovedObsolete": false,
-    "Component": "Monitoring",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Monitoring",
-    "JIRAComponentID": "14802"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "MCO:abec5052442eb4effa131368601ddba8",
     "Name": "OCP-73841:sregidor:MCO:[sig-mco] MCO alerts KubeletHealthState alert [Disruptive] [Serial]",
     "Suite": "MCO",
@@ -177728,22 +177712,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Overall CI (test step):cd47a744a767ea0f6e1987d95c4d2e5b",
-    "Name": "cucushift-installer-check-ibmcloud-dedicatedhost",
-    "Suite": "Overall CI (test step)",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Overall CI (test step):d1e34bdca192926cc8f56e07f915df7f",
     "Name": "cucushift-installer-check-ibmcloud-destroy",
     "Suite": "Overall CI (test step)",
@@ -180696,22 +180664,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Overall CI (test step):dc41a61346847d77ddf7d16c9217f0fe",
-    "Name": "ibmcloud-deprovision-dedicatedhost-static",
-    "Suite": "Overall CI (test step)",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Overall CI (test step):19de02ddf2a160c10170d52b34d6ae45",
     "Name": "ibmcloud-deprovision-iamservice-minimal-permission",
     "Suite": "Overall CI (test step)",
@@ -180794,22 +180746,6 @@
     "Kind": "TestOwnership",
     "ID": "Overall CI (test step):92c04c04850ce884647b22a5b4dd6439",
     "Name": "ibmcloud-provision-bastionhost",
-    "Suite": "Overall CI (test step)",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Overall CI (test step):0a7d0f1a578b2f98c375017b41f5ce0e",
-    "Name": "ibmcloud-provision-dedicatedhost-static",
     "Suite": "Overall CI (test step)",
     "Product": "OpenShift",
     "Priority": 0,
@@ -183130,22 +183066,6 @@
     "Kind": "TestOwnership",
     "ID": "Overall CI (test step):142ba662041c06741db80efde83bb4ab",
     "Name": "ipi-conf-ibmcloud-custom-endpoints",
-    "Suite": "Overall CI (test step)",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Overall CI (test step):04e56f78e697552682796a6f919052d6",
-    "Name": "ipi-conf-ibmcloud-dedicatedhost",
     "Suite": "Overall CI (test step)",
     "Product": "OpenShift",
     "Priority": 0,
