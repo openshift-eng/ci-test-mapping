@@ -98824,6 +98824,38 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:ea2e61aca94c295b137662ec7e67a40b",
+    "Name": "Spoke acm-spoke-77b38-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:0f7bfefc5ae14d5b3f30eb8668308a91",
+    "Name": "Spoke acm-spoke-77b38-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:487571b6af679b88ef8d22975bcb3b59",
     "Name": "Spoke acm-spoke-783f0-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
@@ -99034,6 +99066,38 @@
     "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:7b1b8b0623445d61894f97040279c261",
     "Name": "Spoke acm-spoke-81265-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:5d6975aedcbad707049b71123455d28b",
+    "Name": "Spoke acm-spoke-828b3-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:fc9bb58c52217fdc1d97c7c5b9f908af",
+    "Name": "Spoke acm-spoke-828b3-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
     "Product": "OpenShift",
     "Priority": 0,
@@ -99834,6 +99898,38 @@
     "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:ac6d4185bc502c66128faadc2157d487",
     "Name": "Spoke acm-spoke-f401f-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:67946c99c30d31777135a25887a7a28e",
+    "Name": "Spoke acm-spoke-f8e4a-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:46917799224753575cf222cc4394f33a",
+    "Name": "Spoke acm-spoke-f8e4a-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
     "Product": "OpenShift",
     "Priority": 0,
@@ -396029,22 +396125,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "lp-ocp-compat--Gitops--Parallel Test Suite:be634d536d12b16e043d67ed599b71ee",
-    "Name": "[It] GitOps Operator Parallel E2E Tests 1-095_validate_dex_clientsecret verifies that Dex serviceaccount token secret is not leaked, and is correctly set in Argo CD argocd-secret Secret",
-    "Suite": "lp-ocp-compat--Gitops--Parallel Test Suite",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Gitops",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Gitops",
-    "JIRAComponentID": "14692"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Gitops--Parallel Test Suite:872f08af61a6814f3285a7ee288a79f0",
     "Name": "[It] GitOps Operator Parallel E2E Tests 1-095_validate_dex_clientsecret verifies that the Dex client secret is sourced from a short-lived TokenRequest token and is correctly set in argocd-secret",
     "Suite": "lp-ocp-compat--Gitops--Parallel Test Suite",
@@ -396095,22 +396175,6 @@
     "Kind": "TestOwnership",
     "ID": "lp-ocp-compat--Gitops--Parallel Test Suite:2d25856487273ea8561e0045d7beba3b",
     "Name": "[It] GitOps Operator Parallel E2E Tests 1-095_validate_dex_clientsecret verifies the operator deletes legacy non-expiring Dex kubernetes.io/service-account-token Secrets and drops them from the Dex SA [openshift]",
-    "Suite": "lp-ocp-compat--Gitops--Parallel Test Suite",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "LP--Gitops",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "LP--Gitops",
-    "JIRAComponentID": "14692"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "lp-ocp-compat--Gitops--Parallel Test Suite:596ddbcd8845a4e42bf984437d543edf",
-    "Name": "[It] GitOps Operator Parallel E2E Tests 1-096-validate_home_env_argocd_controller verifies openshift-gitops app controller StatefulSet container has expected HOME and REDIS_PASSWORD values",
     "Suite": "lp-ocp-compat--Gitops--Parallel Test Suite",
     "Product": "OpenShift",
     "Priority": 0,

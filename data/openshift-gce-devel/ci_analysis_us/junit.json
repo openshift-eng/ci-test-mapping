@@ -23820,6 +23820,14 @@
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
+    "Name": "Spoke acm-spoke-77b38-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-77b38-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
     "Name": "Spoke acm-spoke-783f0-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
@@ -23873,6 +23881,14 @@
   },
   {
     "Name": "Spoke acm-spoke-81265-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-828b3-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-828b3-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
@@ -24073,6 +24089,14 @@
   },
   {
     "Name": "Spoke acm-spoke-f401f-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-f8e4a-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-f8e4a-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
@@ -98036,10 +98060,6 @@
     "Suite": "lp-ocp-compat--Gitops--Parallel Test Suite"
   },
   {
-    "Name": "[It] GitOps Operator Parallel E2E Tests 1-095_validate_dex_clientsecret verifies that Dex serviceaccount token secret is not leaked, and is correctly set in Argo CD argocd-secret Secret",
-    "Suite": "lp-ocp-compat--Gitops--Parallel Test Suite"
-  },
-  {
     "Name": "[It] GitOps Operator Parallel E2E Tests 1-095_validate_dex_clientsecret verifies that the Dex client secret is sourced from a short-lived TokenRequest token and is correctly set in argocd-secret",
     "Suite": "lp-ocp-compat--Gitops--Parallel Test Suite"
   },
@@ -98053,10 +98073,6 @@
   },
   {
     "Name": "[It] GitOps Operator Parallel E2E Tests 1-095_validate_dex_clientsecret verifies the operator deletes legacy non-expiring Dex kubernetes.io/service-account-token Secrets and drops them from the Dex SA [openshift]",
-    "Suite": "lp-ocp-compat--Gitops--Parallel Test Suite"
-  },
-  {
-    "Name": "[It] GitOps Operator Parallel E2E Tests 1-096-validate_home_env_argocd_controller verifies openshift-gitops app controller StatefulSet container has expected HOME and REDIS_PASSWORD values",
     "Suite": "lp-ocp-compat--Gitops--Parallel Test Suite"
   },
   {

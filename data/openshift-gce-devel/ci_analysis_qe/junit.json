@@ -34256,10 +34256,6 @@
     "Suite": "Cluster_Observability"
   },
   {
-    "Name": "OCP-73834:tagao:Cluster_Observability:trigger PrometheusOperatorRejectedResources alert [Serial]",
-    "Suite": "Cluster_Observability"
-  },
-  {
     "Name": "OCP-73841:sregidor:MCO:[sig-mco] MCO alerts KubeletHealthState alert [Disruptive] [Serial]",
     "Suite": "MCO"
   },
@@ -44428,10 +44424,6 @@
     "Suite": "Overall CI (test step)"
   },
   {
-    "Name": "cucushift-installer-check-ibmcloud-dedicatedhost",
-    "Suite": "Overall CI (test step)"
-  },
-  {
     "Name": "cucushift-installer-check-ibmcloud-destroy",
     "Suite": "Overall CI (test step)"
   },
@@ -45168,10 +45160,6 @@
     "Suite": "Overall CI (test step)"
   },
   {
-    "Name": "ibmcloud-deprovision-dedicatedhost-static",
-    "Suite": "Overall CI (test step)"
-  },
-  {
     "Name": "ibmcloud-deprovision-iamservice-minimal-permission",
     "Suite": "Overall CI (test step)"
   },
@@ -45193,10 +45181,6 @@
   },
   {
     "Name": "ibmcloud-provision-bastionhost",
-    "Suite": "Overall CI (test step)"
-  },
-  {
-    "Name": "ibmcloud-provision-dedicatedhost-static",
     "Suite": "Overall CI (test step)"
   },
   {
@@ -45777,10 +45761,6 @@
   },
   {
     "Name": "ipi-conf-ibmcloud-custom-endpoints",
-    "Suite": "Overall CI (test step)"
-  },
-  {
-    "Name": "ipi-conf-ibmcloud-dedicatedhost",
     "Suite": "Overall CI (test step)"
   },
   {
