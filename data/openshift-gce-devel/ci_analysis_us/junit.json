@@ -23708,11 +23708,35 @@
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
+    "Name": "Spoke acm-spoke-1edac-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-1edac-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
     "Name": "Spoke acm-spoke-291de-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
     "Name": "Spoke acm-spoke-291de-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-2da92-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-2da92-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-2da92-2: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-2da92-2: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
@@ -23988,11 +24012,43 @@
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
+    "Name": "Spoke acm-spoke-aa2a9-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-aa2a9-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-b623c-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-b623c-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-b623c-2: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-b623c-2: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
     "Name": "Spoke acm-spoke-b7fb7-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
     "Name": "Spoke acm-spoke-b7fb7-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-b9f4d-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-b9f4d-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
@@ -181577,6 +181633,10 @@
   },
   {
     "Name": "[sig-mco][Suite:openshift/machine-config-operator/longduration][Disruptive][OCPFeatureGate:OSStreams] Machines, MachineSets, and ControlPlaneMachineSets (if applicable) are labeled with OSStream [apigroup:machineconfiguration.openshift.io]",
+    "Suite": "openshift-tests"
+  },
+  {
+    "Name": "[sig-mco][Suite:openshift/machine-config-operator/longduration][Disruptive][OCPFeatureGate:OSStreams] VAP allows rhel-9 custom MCP creation on rhel-10 cluster [apigroup:machineconfiguration.openshift.io]",
     "Suite": "openshift-tests"
   },
   {

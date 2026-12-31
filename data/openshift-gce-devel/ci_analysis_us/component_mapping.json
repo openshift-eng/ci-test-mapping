@@ -98376,6 +98376,38 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:16bf4cff583263e5a5ec2d3ec3eeb2e9",
+    "Name": "Spoke acm-spoke-1edac-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:6aacb67d8a547d2b71918825755af4af",
+    "Name": "Spoke acm-spoke-1edac-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:95ee1d7221bf5e3bd0e83915013ad552",
     "Name": "Spoke acm-spoke-291de-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
@@ -98394,6 +98426,70 @@
     "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:b8335bbe3816b5779524622b5fd854f7",
     "Name": "Spoke acm-spoke-291de-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:e37fa76e198fe61e3553552d68d9eedd",
+    "Name": "Spoke acm-spoke-2da92-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:5e1c78230b44d31e16c53a044bdf12c9",
+    "Name": "Spoke acm-spoke-2da92-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:2acdb969d2099119eb34a3d29397f768",
+    "Name": "Spoke acm-spoke-2da92-2: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:eea069af75b46bb32e360430a86c1960",
+    "Name": "Spoke acm-spoke-2da92-2: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
     "Product": "OpenShift",
     "Priority": 0,
@@ -99496,6 +99592,102 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:3283faef22e891dfc2967e8ac798bdd9",
+    "Name": "Spoke acm-spoke-aa2a9-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:2247baf7501f522d8d35a2776bd24606",
+    "Name": "Spoke acm-spoke-aa2a9-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:f3d0598f8623fabc1d59218973092f5c",
+    "Name": "Spoke acm-spoke-b623c-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:bad061710d6e7168d328150a18dbb554",
+    "Name": "Spoke acm-spoke-b623c-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:493aa3001f0f1cfcf263fd9760695bb1",
+    "Name": "Spoke acm-spoke-b623c-2: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:d7da9d0f7768c2e4306d05eacd54f6f1",
+    "Name": "Spoke acm-spoke-b623c-2: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:7f64a9268647ef17f3c5f9207d4ead0b",
     "Name": "Spoke acm-spoke-b7fb7-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
@@ -99514,6 +99706,38 @@
     "Kind": "TestOwnership",
     "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:bfe4862062455bc56fe6df6159ff3ba8",
     "Name": "Spoke acm-spoke-b7fb7-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:41623ab0c37b2acc8109603b93702a5f",
+    "Name": "Spoke acm-spoke-b9f4d-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "LP--ACM",
+    "Capabilities": [
+      "ACM-Virt"
+    ],
+    "JIRAComponent": "LP--ACM",
+    "JIRAComponentID": "85914"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install:cce95d95255616443ccbd5227a2cd156",
+    "Name": "Spoke acm-spoke-b9f4d-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install",
     "Product": "OpenShift",
     "Priority": 0,
@@ -730490,6 +730714,22 @@
     "Kind": "TestOwnership",
     "ID": "openshift-tests:a310ee0f8f519f09d35ab397ef168286",
     "Name": "[sig-mco][Suite:openshift/machine-config-operator/longduration][Disruptive][OCPFeatureGate:OSStreams] Machines, MachineSets, and ControlPlaneMachineSets (if applicable) are labeled with OSStream [apigroup:machineconfiguration.openshift.io]",
+    "Suite": "openshift-tests",
+    "Product": "OpenShift",
+    "Priority": 0,
+    "StaffApprovedObsolete": false,
+    "Component": "Machine Config Operator",
+    "Capabilities": [
+      "OCPFeatureGate:OSStreams"
+    ],
+    "JIRAComponent": "Machine Config Operator",
+    "JIRAComponentID": "14737"
+  },
+  {
+    "APIVersion": "v1",
+    "Kind": "TestOwnership",
+    "ID": "openshift-tests:3d6c2d6c46618bd9f66c6f6fc66b428f",
+    "Name": "[sig-mco][Suite:openshift/machine-config-operator/longduration][Disruptive][OCPFeatureGate:OSStreams] VAP allows rhel-9 custom MCP creation on rhel-10 cluster [apigroup:machineconfiguration.openshift.io]",
     "Suite": "openshift-tests",
     "Product": "OpenShift",
     "Priority": 0,

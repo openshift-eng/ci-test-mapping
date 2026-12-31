@@ -33892,10 +33892,6 @@
     "Suite": "ETCD"
   },
   {
-    "Name": "OCP-73539:memodi:Network_Observability:Create custom metrics and charts [Serial]",
-    "Suite": "Network_Observability"
-  },
-  {
     "Name": "OCP-73539:memodi:Network_Observability:[sig-netobserv] Network_Observability Create custom metrics and charts [Serial]",
     "Suite": "Network_Observability"
   },

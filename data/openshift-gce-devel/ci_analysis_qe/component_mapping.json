@@ -135577,22 +135577,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "Network_Observability:a359beedf547832f8446f9ff00c4f16e",
-    "Name": "OCP-73539:memodi:Network_Observability:Create custom metrics and charts [Serial]",
-    "Suite": "Network_Observability",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Networking / NetObserv",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Networking / NetObserv",
-    "JIRAComponentID": "14957"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Network_Observability:2d0431088c9a845dc1eea31d6e247aef",
     "Name": "OCP-73539:memodi:Network_Observability:[sig-netobserv] Network_Observability Create custom metrics and charts [Serial]",
     "Suite": "Network_Observability",
