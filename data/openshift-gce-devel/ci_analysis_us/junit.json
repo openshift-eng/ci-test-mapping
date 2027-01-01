@@ -23748,6 +23748,14 @@
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
+    "Name": "Spoke acm-spoke-3acfe-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-3acfe-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
     "Name": "Spoke acm-spoke-3b0c8-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
@@ -23796,6 +23804,14 @@
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
+    "Name": "Spoke acm-spoke-56e6b-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-56e6b-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
     "Name": "Spoke acm-spoke-5b4eb-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
@@ -23833,6 +23849,38 @@
   },
   {
     "Name": "Spoke acm-spoke-6fd56-2: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-6ffb7-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-6ffb7-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-6ffb7-2: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-6ffb7-2: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-73881-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-73881-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-73881-2: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-73881-2: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
@@ -24033,6 +24081,14 @@
   },
   {
     "Name": "Spoke acm-spoke-b623c-2: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-b7648-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-b7648-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {

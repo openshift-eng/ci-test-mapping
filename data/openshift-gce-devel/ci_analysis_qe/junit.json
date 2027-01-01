@@ -28520,10 +28520,6 @@
     "Suite": "MCO"
   },
   {
-    "Name": "OCP-63866:sregidor:MCO:[sig-mco] MCO alerts MCDPivotError alert[Disruptive] [Serial]",
-    "Suite": "MCO"
-  },
-  {
     "Name": "OCP-63867:heli:Hypershift:[sig-hypershift] Hypershift [AWS]-awsendpointservice uses the default security group for the VPC Endpoint",
     "Suite": "Hypershift"
   },
