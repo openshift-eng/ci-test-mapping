@@ -114087,22 +114087,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "MCO:5a7ebfd626c716e245e18bb2798bdac7",
-    "Name": "OCP-63866:sregidor:MCO:[sig-mco] MCO alerts MCDPivotError alert[Disruptive] [Serial]",
-    "Suite": "MCO",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Machine Config Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Machine Config Operator",
-    "JIRAComponentID": "14737"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:f22ffe198cf94d6e1c1c1ed61463ac7c",
     "Name": "OCP-63867:heli:Hypershift:[sig-hypershift] Hypershift [AWS]-awsendpointservice uses the default security group for the VPC Endpoint",
     "Suite": "Hypershift",
