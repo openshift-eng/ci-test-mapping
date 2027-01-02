@@ -16,7 +16,10 @@ var AgentBasedInstallationComponent = Component{
 		DefaultJiraComponent: "Installer / Agent based installation",
 		Matchers: []config.ComponentMatcher{
 			{
-				IncludeAny: []string{"[Feature:NoRegistryClusterInstall]"},
+				IncludeAny: []string{
+					"[Feature:AgentBasedInstallation]",
+					"[Feature:NoRegistryClusterInstall]",
+				},
 			},
 		},
 	},
