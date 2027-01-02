@@ -29852,10 +29852,6 @@
     "Suite": "Network_Edge"
   },
   {
-    "Name": "OCP-66573:sregidor:MCO:[sig-mco] MCO ocb OCB configure image builder type for config map on-cluster-build-config [Disruptive] [Serial]",
-    "Suite": "MCO"
-  },
-  {
     "Name": "OCP-66652:rbrattai:SDN:Verify IPsec encapsulation is enabled for NAT-T",
     "Suite": "SDN"
   },
@@ -31460,10 +31456,6 @@
     "Suite": "Workloads"
   },
   {
-    "Name": "OCP-69216:rioliu:MCO:[sig-mco] MCO MachineConfigNode MachineConfigNode UpdateCompatible is Unknown when MC contains kernel argument in ignition section [Disruptive] [Serial]",
-    "Suite": "MCO"
-  },
-  {
     "Name": "OCP-69222:heli:Hypershift:[sig-hypershift] Hypershift [HyperShiftINSTALL] Test embargoed cluster upgrades imperceptibly [Serial]",
     "Suite": "Hypershift"
   },
@@ -32510,10 +32502,6 @@
   {
     "Name": "OCP-71560:ropatil:STORAGE:[sig-storage] STORAGE [CSI-Driver] [nfs] support noresvport as the default mount option if not specified",
     "Suite": "STORAGE"
-  },
-  {
-    "Name": "OCP-71611:sregidor:MCO:[sig-mco] MCO scale ManagedBootImages on GCP. Restore MachineSet image[Disruptive] [Serial]",
-    "Suite": "MCO"
   },
   {
     "Name": "OCP-71695:miyadav:Cluster_Infrastructure:[CAPI] Core CAPI CRDs not deployed on unsupported platforms even when explicitly needed by other operators",
@@ -34330,10 +34318,6 @@
   {
     "Name": "OCP-73965:zzhao:SDN:[sig-networking] SDN sriov pods with sriov VF created and deleted 10 times [Disruptive] [Serial]",
     "Suite": "SDN"
-  },
-  {
-    "Name": "OCP-74047:zhsun:Cluster_Infrastructure:[CCM] The cloud-provider and cloud-config flags should be removed from KCM/KAS",
-    "Suite": "Cluster_Infrastructure"
   },
   {
     "Name": "OCP-74047:zhsun:Cluster_Infrastructure:[sig-cluster-lifecycle] Cluster_Infrastructure CCM The cloud-provider and cloud-config flags should be removed from KCM/KAS",
@@ -38401,10 +38385,6 @@
   },
   {
     "Name": "Operators related features \"after all\" hook for \"(OCP-50400,xiyuan,Security_and_Compliance) Install the Security Profiles Operator through GUI and check metrics on GUI\"",
-    "Suite": "Operators related features"
-  },
-  {
-    "Name": "Operators related features \"after all\" hook for \"(OCP-56081),xiyuzhao) Check opt out when console deletes operands\"",
     "Suite": "Operators related features"
   },
   {
