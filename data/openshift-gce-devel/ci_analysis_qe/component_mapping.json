@@ -119415,22 +119415,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "MCO:5ef8e79b2fc57c91e1f7e3f42a014076",
-    "Name": "OCP-66573:sregidor:MCO:[sig-mco] MCO ocb OCB configure image builder type for config map on-cluster-build-config [Disruptive] [Serial]",
-    "Suite": "MCO",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Machine Config Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Machine Config Operator",
-    "JIRAComponentID": "14737"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "SDN:6f5b5e8ba720d28c87d1698f277c3eca",
     "Name": "OCP-66652:rbrattai:SDN:Verify IPsec encapsulation is enabled for NAT-T",
     "Suite": "SDN",
@@ -125847,22 +125831,6 @@
   {
     "APIVersion": "v1",
     "Kind": "TestOwnership",
-    "ID": "MCO:27cb8c3a3bc4a37a13188f7da01a1af0",
-    "Name": "OCP-69216:rioliu:MCO:[sig-mco] MCO MachineConfigNode MachineConfigNode UpdateCompatible is Unknown when MC contains kernel argument in ignition section [Disruptive] [Serial]",
-    "Suite": "MCO",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Machine Config Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Machine Config Operator",
-    "JIRAComponentID": "14737"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
     "ID": "Hypershift:43bd39b2a3c03b263f42db4794e3436b",
     "Name": "OCP-69222:heli:Hypershift:[sig-hypershift] Hypershift [HyperShiftINSTALL] Test embargoed cluster upgrades imperceptibly [Serial]",
     "Suite": "Hypershift",
@@ -130053,22 +130021,6 @@
     ],
     "JIRAComponent": "Storage",
     "JIRAComponentID": "14799"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "MCO:f08cf1b5d8d16a4f4eed224ec9a8bebe",
-    "Name": "OCP-71611:sregidor:MCO:[sig-mco] MCO scale ManagedBootImages on GCP. Restore MachineSet image[Disruptive] [Serial]",
-    "Suite": "MCO",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Machine Config Operator",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Machine Config Operator",
-    "JIRAComponentID": "14737"
   },
   {
     "APIVersion": "v1",
@@ -137333,22 +137285,6 @@
     ],
     "JIRAComponent": "Networking / openshift-sdn",
     "JIRAComponentID": "14763"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Cluster_Infrastructure:bca251df0ab92703af492cf1cb71a06f",
-    "Name": "OCP-74047:zhsun:Cluster_Infrastructure:[CCM] The cloud-provider and cloud-config flags should be removed from KCM/KAS",
-    "Suite": "Cluster_Infrastructure",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
   },
   {
     "APIVersion": "v1",
@@ -153615,22 +153551,6 @@
     "Kind": "TestOwnership",
     "ID": "Operators related features:13e64c632c869cb4127384b52f18c905",
     "Name": "Operators related features \"after all\" hook for \"(OCP-50400,xiyuan,Security_and_Compliance) Install the Security Profiles Operator through GUI and check metrics on GUI\"",
-    "Suite": "Operators related features",
-    "Product": "OpenShift",
-    "Priority": 0,
-    "StaffApprovedObsolete": false,
-    "Component": "Unknown",
-    "Capabilities": [
-      "Other"
-    ],
-    "JIRAComponent": "Unknown",
-    "JIRAComponentID": "14832"
-  },
-  {
-    "APIVersion": "v1",
-    "Kind": "TestOwnership",
-    "ID": "Operators related features:82b95a8d2b55e5a979b549f5737cfb61",
-    "Name": "Operators related features \"after all\" hook for \"(OCP-56081),xiyuzhao) Check opt out when console deletes operands\"",
     "Suite": "Operators related features",
     "Product": "OpenShift",
     "Priority": 0,

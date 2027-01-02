@@ -23668,6 +23668,22 @@
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
+    "Name": "Spoke acm-spoke-10aa8-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-10aa8-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-10aa8-2: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-10aa8-2: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
     "Name": "Spoke acm-spoke-11d3b-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
@@ -23681,6 +23697,14 @@
   },
   {
     "Name": "Spoke acm-spoke-12a05-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-14b0c-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-14b0c-1: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
@@ -23836,6 +23860,14 @@
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
+    "Name": "Spoke acm-spoke-6e27a-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-6e27a-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
     "Name": "Spoke acm-spoke-6fd56-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
@@ -23964,6 +23996,14 @@
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
+    "Name": "Spoke acm-spoke-85832-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-85832-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
     "Name": "Spoke acm-spoke-8f15e-1: Mon AZ diversity (DFBUGS-13020)",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
@@ -24049,6 +24089,22 @@
   },
   {
     "Name": "Spoke acm-spoke-a60ce-2: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-a6789-1: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-a6789-1: ODF install",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-a6789-2: Mon AZ diversity (DFBUGS-13020)",
+    "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
+  },
+  {
+    "Name": "Spoke acm-spoke-a6789-2: ODF install",
     "Suite": "lp-interop--ACM--ACM+Virt--cclm-odf-spokes-install"
   },
   {
@@ -263732,6 +263788,14 @@
     "Suite": "cluster install"
   },
   {
+    "Name": "test 'install should succeed: overall' has required number of successful passes across payload jobs for platform:libvirt including:ibvirt-multi-p-p,4.20",
+    "Suite": "cluster install"
+  },
+  {
+    "Name": "test 'install should succeed: overall' has required number of successful passes across payload jobs for platform:libvirt including:ibvirt-multi-p-p,4.21",
+    "Suite": "cluster install"
+  },
+  {
     "Name": "test 'install should succeed: overall' has required number of successful passes across payload jobs for platform:libvirt including:ibvirt-multi-p-p,4.22",
     "Suite": "cluster install"
   },
@@ -263745,6 +263809,14 @@
   },
   {
     "Name": "test 'install should succeed: overall' has required number of successful passes across payload jobs for platform:libvirt including:ibvirt-multi-p-p,5.2",
+    "Suite": "cluster install"
+  },
+  {
+    "Name": "test 'install should succeed: overall' has required number of successful passes across payload jobs for platform:libvirt including:libvirt-ppc64le,4.20",
+    "Suite": "cluster install"
+  },
+  {
+    "Name": "test 'install should succeed: overall' has required number of successful passes across payload jobs for platform:libvirt including:libvirt-ppc64le,4.21",
     "Suite": "cluster install"
   },
   {
@@ -263765,6 +263837,14 @@
   },
   {
     "Name": "test 'install should succeed: overall' has required number of successful passes across payload jobs for platform:libvirt including:libvirt-ppc64le,5.2",
+    "Suite": "cluster install"
+  },
+  {
+    "Name": "test 'install should succeed: overall' has required number of successful passes across payload jobs for platform:libvirt including:libvirt-s390x,4.20",
+    "Suite": "cluster install"
+  },
+  {
+    "Name": "test 'install should succeed: overall' has required number of successful passes across payload jobs for platform:libvirt including:libvirt-s390x,4.21",
     "Suite": "cluster install"
   },
   {
